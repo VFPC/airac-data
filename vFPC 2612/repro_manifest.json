@@ -1,0 +1,201 @@
+{
+  "schema": "vfpc-airac-repro-bundle.v1",
+  "airac": "2612",
+  "generatedAtUtc": "2026-11-27T14:24:33+00:00",
+  "hub": {
+    "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub",
+    "gitSha": "e99b686",
+    "gitRef": "main",
+    "dirty": true
+  },
+  "dataRoot": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local",
+  "sourceRoot": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612",
+  "files": [
+    {
+      "label": "Authoritative AIRAC in.json source for live data work",
+      "role": "source-input",
+      "path": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\in.json",
+      "required": true,
+      "exists": true,
+      "sizeBytes": 106341,
+      "sha256": "FEF4E1B4D7593A8D70FCFA05F046725144F8D501204F21233025CA69732B32E9"
+    },
+    {
+      "label": "Authoritative AIRAC Routes.csv source",
+      "role": "source-input",
+      "path": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv",
+      "required": true,
+      "exists": true,
+      "sizeBytes": 2675227,
+      "sha256": "F3F7EA0247896982B3B2ECC2870501800E118C5C5A1CFF1829319BA6311FACDA"
+    },
+    {
+      "label": "Authoritative AIRAC Notes.csv source",
+      "role": "source-input",
+      "path": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Notes.csv",
+      "required": true,
+      "exists": true,
+      "sizeBytes": 31676871,
+      "sha256": "914F48423085D700B21C828931BD8E9D1224E9E9CF64F5A3078D4187F2C647BA"
+    },
+    {
+      "label": "Promoted out.json candidate for API upload",
+      "role": "promoted-production-output",
+      "path": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\out.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 5753139,
+      "sha256": "DA350B5E718AF542B6157CBBAB779D4662341D22A9CCF8E15E51B03B7DE34C20"
+    },
+    {
+      "label": "Authoritative AIRAC sector-file source",
+      "role": "source-input",
+      "path": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\UK_2026_12.sct",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 11477601,
+      "sha256": "FDD2247E18F164FD656F62D6140266D270F9063B98DA1F36E1067409D5EEA70B"
+    },
+    {
+      "label": "SRD out.json used by Hub route-check diagnostics",
+      "role": "diagnostic-srd-output",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\routes\\out.json",
+      "required": true,
+      "exists": true,
+      "sizeBytes": 5753139,
+      "sha256": "DA350B5E718AF542B6157CBBAB779D4662341D22A9CCF8E15E51B03B7DE34C20"
+    },
+    {
+      "label": "Assembled runtime bundle manifest",
+      "role": "diagnostic-runtime-bundle",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\bundle\\manifest.json",
+      "required": true,
+      "exists": true,
+      "sizeBytes": 1200,
+      "sha256": "52DADCB05AB76D3BF2CD82708511664C9EEEAB9108DB67130CD61EEE10D7FFF5"
+    },
+    {
+      "label": "Assembled RAD runtime rules",
+      "role": "diagnostic-runtime-bundle",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\bundle\\runtime_rules.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 7808527,
+      "sha256": "9A602B0AD29B053C49911B553BF531C72BCC3910AE01F27340CE8A87274A8B99"
+    },
+    {
+      "label": "Assembled selection indexes",
+      "role": "diagnostic-runtime-bundle",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\bundle\\selection_indexes.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 2276814,
+      "sha256": "5639BC10325B60FE0CCBCAB1F94966034CD5162CA3BCB54DC48EB1CE5B694233"
+    },
+    {
+      "label": "Assembled route-network facts",
+      "role": "diagnostic-runtime-bundle",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\bundle\\route_network_facts.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 386937,
+      "sha256": "53F6C0FC84BFBECFA9D457261B3F226FC25E1C13BAF823F0CBE2AF9C3679A64E"
+    },
+    {
+      "label": "Assembled airspace facts",
+      "role": "diagnostic-runtime-bundle",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\bundle\\airspace_facts.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 951641,
+      "sha256": "99E2085C3529147DF396266078AAAC76780DD3B0765A2728562BC7CC07B1D09E"
+    },
+    {
+      "label": "Tracked human-reviewed IFPUV evidence ledger",
+      "role": "review-ledger",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\evidence\\airac\\2612\\srd_ifpuv_evidence.json",
+      "required": false,
+      "exists": false,
+      "sizeBytes": null,
+      "sha256": null
+    },
+    {
+      "label": "Legacy data/local IFPUV evidence ledger fallback",
+      "role": "legacy-review-ledger",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\srd_ifpuv_evidence.json",
+      "required": false,
+      "exists": false,
+      "sizeBytes": null,
+      "sha256": null
+    },
+    {
+      "label": "RAD runtime export manifest",
+      "role": "rad-export",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\rad\\rad_runtime_manifest.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 2367,
+      "sha256": "ADB0C61A67867D6A551782A8965F145111ED34FB9C46AB4FD7A479F03C150F51"
+    },
+    {
+      "label": "AIP diagnostic artifact aip/aip_airspaces.json",
+      "role": "aip-output",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\aip\\aip_airspaces.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 397215,
+      "sha256": "284E71177EF3CD9BB8ED8FC1674F287E452E27FD1E3537AF3525A1E5AEF21121"
+    },
+    {
+      "label": "AIP diagnostic artifact aip/aip_airports.json",
+      "role": "aip-output",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\aip\\aip_airports.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 22871,
+      "sha256": "76DD24D6F7EA9B1997511A88118B2341455544FBA2497FD8851D2351A8153304"
+    },
+    {
+      "label": "AIP diagnostic artifact aip/aip_navaids.json",
+      "role": "aip-output",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\aip\\aip_navaids.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 12213,
+      "sha256": "05B359C3D6ECFC8AB2190BBC366D4C6E6D3CD16EFF4904F3246EA4F11AFD6EFE"
+    },
+    {
+      "label": "AIP diagnostic artifact aip/aip_restricted_areas.json",
+      "role": "aip-output",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\aip\\aip_restricted_areas.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 929588,
+      "sha256": "AC26785172F08618F9E78D52A0999A1FF422566C4F47B75E6C3285AE49D905A8"
+    },
+    {
+      "label": "AIP diagnostic artifact aip/aip_segments.json",
+      "role": "aip-output",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\aip\\aip_segments.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 935013,
+      "sha256": "E87C0D29309D4CD1CC946FA2785AA9B9A0E55404332FB0C2DF649DB42132C32F"
+    },
+    {
+      "label": "AIP diagnostic artifact aip/enr44_points.json",
+      "role": "aip-output",
+      "path": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2612\\aip\\enr44_points.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 888840,
+      "sha256": "A3ECC2CA4AC2C7071F41F3ADC759D6749B56EAD93131DD0F061254E418171FDF"
+    }
+  ],
+  "summary": {
+    "fileCount": 20,
+    "existingCount": 18,
+    "requiredMissingCount": 0,
+    "requiredMissing": []
+  }
+}

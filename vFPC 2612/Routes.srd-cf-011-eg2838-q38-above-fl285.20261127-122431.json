@@ -1,0 +1,22 @@
+{
+  "tag": "srd-cf-011-eg2838-q38-above-fl285",
+  "timestamp": "20261127-122431",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv.pre-srd-cf-011-eg2838-q38-above-fl285.20261127-122431.bak",
+  "removal_spec": "data\\local\\2612\\tmp\\cf011_remove_2612.json",
+  "rows_before": 32181,
+  "rows_after": 32180,
+  "removed_count": 1,
+  "removed_rows": [
+    {
+      "ADEP/Entry": "EGAE",
+      "SID": "",
+      "Min": "255",
+      "Max": "335",
+      "Route": "DCT BELZU L10 DUFFY <FRA> MAKUX DCT SOSIM Q38 MALUD L15 RISLA N862 KARNO DCT ALHUP DCT WEVBE DCT ABWIV N862 PACSE N92 EXMOR DCT TIVER DCT",
+      "STAR": "",
+      "ADES/Exit": "EGTE",
+      "Remarks": "Notes: 453 - 489"
+    }
+  ]
+}

@@ -1,0 +1,762 @@
+{
+  "tag": "srd-cf-002-confirmed-rad-denial-family",
+  "timestamp": "20261127-122330",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv.pre-srd-cf-002-confirmed-rad-denial-family.20261127-122330.bak",
+  "removal_spec": "data\\local\\2612\\tmp\\cf002_remove_2612.json",
+  "rows_before": 32544,
+  "rows_after": 32469,
+  "removed_count": 75,
+  "removed_rows": [
+    {
+      "ADEP/Entry": "EGAA",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT LISBO L603 PEPOD Q38 MAKUX DCT SOSIM Q38 MALUD L15 RISLA N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 453"
+    },
+    {
+      "ADEP/Entry": "EGAA",
+      "SID": "",
+      "Min": "285",
+      "Max": "315",
+      "Route": "DCT LISBO DCT RINGA Q39 ETIGA DCT INKOB Q39 NOMSU UQ4 WAL N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 453 - 503"
+    },
+    {
+      "ADEP/Entry": "EGAA",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT LISBO L603 PEPOD Q38 MAKUX DCT SOSIM Q38 MALUD L15 RISLA N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 453"
+    },
+    {
+      "ADEP/Entry": "EGAA",
+      "SID": "",
+      "Min": "285",
+      "Max": "315",
+      "Route": "DCT LISBO DCT RINGA Q39 ETIGA DCT INKOB Q39 NOMSU UQ4 WAL N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 453 - 503"
+    },
+    {
+      "ADEP/Entry": "EGAC",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT DUFFY L15 PEPOD Q38 MAKUX DCT SOSIM Q38 MALUD L15 RISLA N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 453"
+    },
+    {
+      "ADEP/Entry": "EGAC",
+      "SID": "",
+      "Min": "285",
+      "Max": "315",
+      "Route": "DCT DUFFY L10 RINGA Q39 ETIGA DCT INKOB Q39 NOMSU UQ4 WAL N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 453 - 503"
+    },
+    {
+      "ADEP/Entry": "EGAC",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT DUFFY L15 PEPOD Q38 MAKUX DCT SOSIM Q38 MALUD L15 RISLA N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 453"
+    },
+    {
+      "ADEP/Entry": "EGAC",
+      "SID": "",
+      "Min": "285",
+      "Max": "315",
+      "Route": "DCT DUFFY L10 RINGA Q39 ETIGA DCT INKOB Q39 NOMSU UQ4 WAL N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 453 - 503"
+    },
+    {
+      "ADEP/Entry": "EGAE",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT BELZU L10 DUFFY <FRA> MAKUX DCT SOSIM Q38 MALUD L15 RISLA N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 453 - 489"
+    },
+    {
+      "ADEP/Entry": "EGAE",
+      "SID": "",
+      "Min": "285",
+      "Max": "315",
+      "Route": "DCT BELZU L10 DUFFY <FRA> INKOB Q39 NOMSU UQ4 WAL N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 453 - 489"
+    },
+    {
+      "ADEP/Entry": "EGAE",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT BELZU L10 DUFFY <FRA> MAKUX DCT SOSIM Q38 MALUD L15 RISLA N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 453 - 489"
+    },
+    {
+      "ADEP/Entry": "EGAE",
+      "SID": "",
+      "Min": "285",
+      "Max": "315",
+      "Route": "DCT BELZU L10 DUFFY <FRA> INKOB Q39 NOMSU UQ4 WAL N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 453 - 489"
+    },
+    {
+      "ADEP/Entry": "EGBB",
+      "SID": "",
+      "Min": "MC",
+      "Max": "195",
+      "Route": "DCT HON L10 LAM DCT",
+      "STAR": "",
+      "ADES/Exit": "EGTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGJJ",
+      "SID": "SKERY",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "L22 EMWIP P16 FIMCA N22 BHD N864 WAL L10 IOM DCT BLACA",
+      "STAR": "BLACA1P",
+      "ADES/Exit": "EGPK",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGNL",
+      "SID": "",
+      "Min": "245",
+      "Max": "295",
+      "Route": "DCT WAL N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGNT",
+      "SID": "",
+      "Min": "245",
+      "Max": "295",
+      "Route": "DCT NATEB P18 GASKO P16 RIBEL UP16 NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 25 - 452"
+    },
+    {
+      "ADEP/Entry": "EGNT",
+      "SID": "GIRLI",
+      "Min": "245",
+      "Max": "295",
+      "Route": "P18 GASKO P16 RIBEL UP16 NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 25 - 463 - 453"
+    },
+    {
+      "ADEP/Entry": "EGNT",
+      "SID": "",
+      "Min": "245",
+      "Max": "295",
+      "Route": "DCT NATEB P18 GASKO P16 RIBEL UP16 NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 25 - 452"
+    },
+    {
+      "ADEP/Entry": "EGNT",
+      "SID": "GIRLI",
+      "Min": "245",
+      "Max": "295",
+      "Route": "P18 GASKO P16 RIBEL UP16 NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 25 - 463 - 453"
+    },
+    {
+      "ADEP/Entry": "EGNV",
+      "SID": "",
+      "Min": "245",
+      "Max": "295",
+      "Route": "DCT GASKO P16 RIBEL UP16 NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 25"
+    },
+    {
+      "ADEP/Entry": "EGNV",
+      "SID": "",
+      "Min": "245",
+      "Max": "295",
+      "Route": "DCT GASKO P16 RIBEL UP16 NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 25"
+    },
+    {
+      "ADEP/Entry": "EGPD",
+      "SID": "",
+      "Min": "245",
+      "Max": "255",
+      "Route": "DCT GLESK P600 FENIK L612 DCS N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPD",
+      "SID": "",
+      "Min": "255",
+      "Max": "335",
+      "Route": "DCT NAXIL P600 PTH DCT ZOFAT <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPD",
+      "SID": "",
+      "Min": "245",
+      "Max": "255",
+      "Route": "DCT GLESK P600 FENIK L612 DCS N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPD",
+      "SID": "",
+      "Min": "265",
+      "Max": "335",
+      "Route": "DCT NAXIL P600 PTH DCT ZOFAT <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPE",
+      "SID": "",
+      "Min": "255",
+      "Max": "335",
+      "Route": "DCT GUSSI DCT NESDI N560 ERSON <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPE",
+      "SID": "",
+      "Min": "255",
+      "Max": "335",
+      "Route": "DCT GUSSI DCT NESDI N560 ERSON <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPF",
+      "SID": "LUSIV",
+      "Min": "245",
+      "Max": "255",
+      "Route": "L612 CROFT P16 NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPF",
+      "SID": "NORBO",
+      "Min": "245",
+      "Max": "255",
+      "Route": "T256 DCS N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPF",
+      "SID": "NORBO",
+      "Min": "255",
+      "Max": "335",
+      "Route": "T256 RIPNO <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 79"
+    },
+    {
+      "ADEP/Entry": "EGPF",
+      "SID": "LUSIV",
+      "Min": "245",
+      "Max": "255",
+      "Route": "L612 CROFT P16 NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPF",
+      "SID": "NORBO",
+      "Min": "245",
+      "Max": "255",
+      "Route": "T256 DCS N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPF",
+      "SID": "NORBO",
+      "Min": "255",
+      "Max": "335",
+      "Route": "T256 RIPNO <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 79"
+    },
+    {
+      "ADEP/Entry": "EGPH",
+      "SID": "TLA",
+      "Min": "245",
+      "Max": "255",
+      "Route": "N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPH",
+      "SID": "TLA",
+      "Min": "255",
+      "Max": "335",
+      "Route": "N864 DCS <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 105"
+    },
+    {
+      "ADEP/Entry": "EGPH",
+      "SID": "GOSAM",
+      "Min": "255",
+      "Max": "335",
+      "Route": "P600 FENIK L612 NAVSO <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 21"
+    },
+    {
+      "ADEP/Entry": "EGPH",
+      "SID": "GOSAM",
+      "Min": "255",
+      "Max": "660",
+      "Route": "P600 FENIK L612 NAVSO <FRA> ADZOP DCT EGTOC DCT NOKIN KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 21"
+    },
+    {
+      "ADEP/Entry": "EGPH",
+      "SID": "TLA",
+      "Min": "245",
+      "Max": "255",
+      "Route": "N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPH",
+      "SID": "TLA",
+      "Min": "255",
+      "Max": "335",
+      "Route": "N864 DCS <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 105"
+    },
+    {
+      "ADEP/Entry": "EGPH",
+      "SID": "GOSAM",
+      "Min": "255",
+      "Max": "335",
+      "Route": "P600 FENIK L612 NAVSO <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 21"
+    },
+    {
+      "ADEP/Entry": "EGPH",
+      "SID": "GOSAM",
+      "Min": "255",
+      "Max": "660",
+      "Route": "P600 FENIK L612 NAVSO <FRA> ADZOP DCT EGTOC DCT NOKIN KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 21"
+    },
+    {
+      "ADEP/Entry": "EGPK",
+      "SID": "LUCCO",
+      "Min": "245",
+      "Max": "255",
+      "Route": "Z248 OSMEG T256 DCS N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPK",
+      "SID": "SUDBY",
+      "Min": "245",
+      "Max": "255",
+      "Route": "Z249 OSMEG T256 DCS N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPK",
+      "SID": "LUCCO",
+      "Min": "255",
+      "Max": "335",
+      "Route": "Z248 OSMEG T256 DCS <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 453"
+    },
+    {
+      "ADEP/Entry": "EGPK",
+      "SID": "SUDBY",
+      "Min": "255",
+      "Max": "335",
+      "Route": "Z249 OSMEG T256 DCS <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 453"
+    },
+    {
+      "ADEP/Entry": "EGPK",
+      "SID": "LUCCO",
+      "Min": "245",
+      "Max": "255",
+      "Route": "Z248 OSMEG T256 DCS N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPK",
+      "SID": "SUDBY",
+      "Min": "245",
+      "Max": "255",
+      "Route": "Z249 OSMEG T256 DCS N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPK",
+      "SID": "LUCCO",
+      "Min": "255",
+      "Max": "335",
+      "Route": "Z248 OSMEG T256 DCS <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 453"
+    },
+    {
+      "ADEP/Entry": "EGPK",
+      "SID": "SUDBY",
+      "Min": "255",
+      "Max": "335",
+      "Route": "Z249 OSMEG T256 DCS <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 453"
+    },
+    {
+      "ADEP/Entry": "EGPN",
+      "SID": "",
+      "Min": "245",
+      "Max": "255",
+      "Route": "DCT PTH P600 FENIK L612 DCS N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPN",
+      "SID": "",
+      "Min": "255",
+      "Max": "335",
+      "Route": "DCT PTH P600 FENIK <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPN",
+      "SID": "",
+      "Min": "245",
+      "Max": "255",
+      "Route": "DCT PTH P600 FENIK L612 DCS N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPN",
+      "SID": "",
+      "Min": "255",
+      "Max": "335",
+      "Route": "DCT PTH P600 FENIK <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPT",
+      "SID": "",
+      "Min": "245",
+      "Max": "255",
+      "Route": "PTH P600 FENIK L612 DCS N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPT",
+      "SID": "",
+      "Min": "255",
+      "Max": "335",
+      "Route": "PTH P600 FENIK <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPT",
+      "SID": "",
+      "Min": "245",
+      "Max": "255",
+      "Route": "PTH P600 FENIK L612 DCS N864 EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGPT",
+      "SID": "",
+      "Min": "255",
+      "Max": "335",
+      "Route": "PTH P600 FENIK <FRA> ADZOP DCT EGTOC DCT NOKIN N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGQS",
+      "SID": "",
+      "Min": "255",
+      "Max": "335",
+      "Route": "DCT FINDO <FRA> ADZOP DCT EGTOC DCT NOKIN N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGSY",
+      "Remarks": "Notes: 489"
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT MONTY UN864 BILVO UP6 TUPEM DCT REMSI DCT UVPOK M147 ROBOP M146 IPSET P6 BELZU DCT",
+      "STAR": "",
+      "ADES/Exit": "EGAA",
+      "Remarks": "Notes: 453"
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT MONTY UN864 BILVO UP6 TUPEM DCT REMSI DCT NINEB M148 MAGEE DCT",
+      "STAR": "",
+      "ADES/Exit": "EGAC",
+      "Remarks": "Notes: 453"
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL DCT KEFTE <FRA> GRICE DCT FINDO P600 NAXIL DCT",
+      "STAR": "",
+      "ADES/Exit": "EGPD",
+      "Remarks": "Notes: 447"
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL DCT KEFTE <FRA> MADAD DCT NEXUS P18 EPCAN DCT",
+      "STAR": "",
+      "ADES/Exit": "EGPD",
+      "Remarks": "Notes: 225"
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP16 RIBEL <FRA> GRICE DCT FINDO P600 NAXIL DCT",
+      "STAR": "",
+      "ADES/Exit": "EGPD",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "285",
+      "Max": "660",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL UP18 LEHOC <FRA> MADAD DCT NEXUS P18 EPCAN DCT",
+      "STAR": "",
+      "ADES/Exit": "EGPD",
+      "Remarks": "Notes: 225"
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP16 RIBEL <FRA> FOYLE <FRA> ERSON N560 NESDI DCT GUSSI DCT",
+      "STAR": "",
+      "ADES/Exit": "EGPE",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL DCT KEFTE <FRA> ASLIB",
+      "STAR": "ASLIB1G",
+      "ADES/Exit": "EGPF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL UN601 RIBEL <FRA> ASLIB",
+      "STAR": "ASLIB1G",
+      "ADES/Exit": "EGPF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP16 RIBEL <FRA> ASLIB",
+      "STAR": "ASLIB1G",
+      "ADES/Exit": "EGPF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL DCT KEFTE <FRA> INPIP",
+      "STAR": "INPIP1E",
+      "ADES/Exit": "EGPH",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL UN601 RIBEL <FRA> INPIP",
+      "STAR": "INPIP1E",
+      "ADES/Exit": "EGPH",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP16 RIBEL <FRA> INPIP",
+      "STAR": "INPIP1E",
+      "ADES/Exit": "EGPH",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL DCT KEFTE <FRA> ASLIB",
+      "STAR": "ASLIB1P",
+      "ADES/Exit": "EGPK",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL UN601 RIBEL <FRA> ASLIB",
+      "STAR": "ASLIB1P",
+      "ADES/Exit": "EGPK",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL UN601 RIBEL DCT ASLIB",
+      "STAR": "ASLIB1P",
+      "ADES/Exit": "EGPK",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EXMOR DCT CARWI N864 ETNAH DCT AZCAL DCT DIZIM DCT AVTIC DCT ANJAK N38 NOKIN UP16 RIBEL <FRA> ASLIB",
+      "STAR": "ASLIB1P",
+      "ADES/Exit": "EGPK",
+      "Remarks": ""
+    }
+  ]
+}

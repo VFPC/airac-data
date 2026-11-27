@@ -1,0 +1,129 @@
+{
+  "schema": "vfpc-airac-cycle-manifest.v1",
+  "airac": "2612",
+  "generatedAtUtc": "2026-11-27T14:24:33+00:00",
+  "sourceRoot": "C:\\Users\\jkino\\Dropbox\\Vatsim\\VFPC Desktop\\vFPC files\\Historical Files\\vFPC 2612",
+  "purpose": "Human-auditable receipt for the current AIRAC production folder. It records co-presence, not causal provenance; the output/input association is meaningful only when this manifest is written immediately after generating or promoting out.json.",
+  "inputs": [
+    {
+      "name": "in.json",
+      "role": "production-input",
+      "path": "C:\\Users\\jkino\\Dropbox\\Vatsim\\VFPC Desktop\\vFPC files\\Historical Files\\vFPC 2612\\in.json",
+      "required": true,
+      "exists": true,
+      "sizeBytes": 106341,
+      "modifiedLocal": "2026-11-27T13:22:13+01:00",
+      "sha256": "FEF4E1B4D7593A8D70FCFA05F046725144F8D501204F21233025CA69732B32E9"
+    },
+    {
+      "name": "Routes.csv",
+      "role": "production-input",
+      "path": "C:\\Users\\jkino\\Dropbox\\Vatsim\\VFPC Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv",
+      "required": true,
+      "exists": true,
+      "sizeBytes": 2675227,
+      "modifiedLocal": "2026-11-27T13:52:09+01:00",
+      "sha256": "F3F7EA0247896982B3B2ECC2870501800E118C5C5A1CFF1829319BA6311FACDA"
+    },
+    {
+      "name": "Notes.csv",
+      "role": "production-input",
+      "path": "C:\\Users\\jkino\\Dropbox\\Vatsim\\VFPC Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Notes.csv",
+      "required": true,
+      "exists": true,
+      "sizeBytes": 31676871,
+      "modifiedLocal": "2026-11-27T13:16:08+01:00",
+      "sha256": "914F48423085D700B21C828931BD8E9D1224E9E9CF64F5A3078D4187F2C647BA"
+    },
+    {
+      "name": "UK_2026_12.sct",
+      "role": "production-input",
+      "path": "C:\\Users\\jkino\\Dropbox\\Vatsim\\VFPC Desktop\\vFPC files\\Historical Files\\vFPC 2612\\UK_2026_12.sct",
+      "required": true,
+      "exists": true,
+      "sizeBytes": 11477601,
+      "modifiedLocal": "2026-11-27T13:16:21+01:00",
+      "sha256": "FDD2247E18F164FD656F62D6140266D270F9063B98DA1F36E1067409D5EEA70B"
+    }
+  ],
+  "sidecars": [
+    {
+      "name": "aip_airports.json",
+      "role": "supporting-sidecar",
+      "path": "C:\\Users\\jkino\\Dropbox\\Vatsim\\VFPC Desktop\\vFPC files\\Historical Files\\vFPC 2612\\aip_airports.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 22871,
+      "modifiedLocal": "2026-11-27T13:17:01+01:00",
+      "sha256": "76DD24D6F7EA9B1997511A88118B2341455544FBA2497FD8851D2351A8153304"
+    },
+    {
+      "name": "aip_airspaces.json",
+      "role": "supporting-sidecar",
+      "path": "C:\\Users\\jkino\\Dropbox\\Vatsim\\VFPC Desktop\\vFPC files\\Historical Files\\vFPC 2612\\aip_airspaces.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 397215,
+      "modifiedLocal": "2026-11-27T13:16:59+01:00",
+      "sha256": "284E71177EF3CD9BB8ED8FC1674F287E452E27FD1E3537AF3525A1E5AEF21121"
+    },
+    {
+      "name": "aip_navaids.json",
+      "role": "supporting-sidecar",
+      "path": "C:\\Users\\jkino\\Dropbox\\Vatsim\\VFPC Desktop\\vFPC files\\Historical Files\\vFPC 2612\\aip_navaids.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 12213,
+      "modifiedLocal": "2026-11-27T13:16:59+01:00",
+      "sha256": "05B359C3D6ECFC8AB2190BBC366D4C6E6D3CD16EFF4904F3246EA4F11AFD6EFE"
+    },
+    {
+      "name": "aip_restricted_areas.json",
+      "role": "supporting-sidecar",
+      "path": "C:\\Users\\jkino\\Dropbox\\Vatsim\\VFPC Desktop\\vFPC files\\Historical Files\\vFPC 2612\\aip_restricted_areas.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 929588,
+      "modifiedLocal": "2026-11-27T13:17:00+01:00",
+      "sha256": "AC26785172F08618F9E78D52A0999A1FF422566C4F47B75E6C3285AE49D905A8"
+    },
+    {
+      "name": "aip_segments.json",
+      "role": "supporting-sidecar",
+      "path": "C:\\Users\\jkino\\Dropbox\\Vatsim\\VFPC Desktop\\vFPC files\\Historical Files\\vFPC 2612\\aip_segments.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 935013,
+      "modifiedLocal": "2026-11-27T13:16:58+01:00",
+      "sha256": "E87C0D29309D4CD1CC946FA2785AA9B9A0E55404332FB0C2DF649DB42132C32F"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "out.json",
+      "role": "production-output",
+      "path": "C:\\Users\\jkino\\Dropbox\\Vatsim\\VFPC Desktop\\vFPC files\\Historical Files\\vFPC 2612\\out.json",
+      "required": false,
+      "exists": true,
+      "sizeBytes": 5753139,
+      "modifiedLocal": "2026-11-27T13:52:15+01:00",
+      "sha256": "DA350B5E718AF542B6157CBBAB779D4662341D22A9CCF8E15E51B03B7DE34C20"
+    }
+  ],
+  "outputInputCoSnapshot": {
+    "note": "These input hashes coexisted with out.json when the manifest was written. Treat them as the generating inputs only if the manifest was written immediately after producing or promoting out.json.",
+    "out.json": {
+      "in.json": "FEF4E1B4D7593A8D70FCFA05F046725144F8D501204F21233025CA69732B32E9",
+      "Routes.csv": "F3F7EA0247896982B3B2ECC2870501800E118C5C5A1CFF1829319BA6311FACDA",
+      "Notes.csv": "914F48423085D700B21C828931BD8E9D1224E9E9CF64F5A3078D4187F2C647BA",
+      "UK_2026_12.sct": "FDD2247E18F164FD656F62D6140266D270F9063B98DA1F36E1067409D5EEA70B"
+    }
+  },
+  "summary": {
+    "requiredMissingCount": 0,
+    "requiredMissing": [],
+    "inputCount": 4,
+    "sidecarCount": 5,
+    "outputCount": 1
+  }
+}

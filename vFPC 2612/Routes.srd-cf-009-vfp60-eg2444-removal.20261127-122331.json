@@ -1,0 +1,42 @@
+{
+  "tag": "srd-cf-009-vfp60-eg2444-removal",
+  "timestamp": "20261127-122331",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv.pre-srd-cf-009-vfp60-eg2444-removal.20261127-122331.bak",
+  "removal_spec": "data\\local\\2612\\tmp\\cf009_remove_2612.json",
+  "rows_before": 32213,
+  "rows_after": 32210,
+  "removed_count": 3,
+  "removed_rows": [
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "245",
+      "Max": "295",
+      "Route": "N27 ICTAM Q63 CPT DCT MID Y803 SFD UM605",
+      "STAR": "",
+      "ADES/Exit": "XIDIL",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "N27 ICTAM Q63 CPT DCT MID Y803 SFD M605",
+      "STAR": "",
+      "ADES/Exit": "XIDIL",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT MID Y803 SFD M605",
+      "STAR": "",
+      "ADES/Exit": "XIDIL",
+      "Remarks": ""
+    }
+  ]
+}

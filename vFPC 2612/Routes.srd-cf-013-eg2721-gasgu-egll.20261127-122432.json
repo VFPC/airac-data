@@ -1,0 +1,32 @@
+{
+  "tag": "srd-cf-013-eg2721-gasgu-egll",
+  "timestamp": "20261127-122432",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv.pre-srd-cf-013-eg2721-gasgu-egll.20261127-122432.bak",
+  "removal_spec": "data\\local\\2612\\tmp\\cf013_remove_2612.json",
+  "rows_before": 32180,
+  "rows_after": 32178,
+  "removed_count": 2,
+  "removed_rows": [
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "65",
+      "Max": "75",
+      "Route": "DCT SAM DCT BIA",
+      "STAR": "",
+      "ADES/Exit": "EGHH",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "65",
+      "Max": "75",
+      "Route": "DCT SAM DCT",
+      "STAR": "",
+      "ADES/Exit": "EGHI",
+      "Remarks": ""
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "tag": "srd-cf-010-eg2768-nicxi-q63-rsa-gated",
+  "timestamp": "20261127-122431",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv.pre-srd-cf-010-eg2768-nicxi-q63-rsa-gated.20261127-122431.bak",
+  "removal_spec": "data\\local\\2612\\tmp\\cf010_remove_2612.json",
+  "rows_before": 32210,
+  "rows_after": 32181,
+  "removed_count": 29,
+  "removed_rows": [
+    {
+      "ADEP/Entry": "EGBJ",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT BCN P4 FELCA DCT NICXI DCT LANPI DCT TIBGA Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 439"
+    },
+    {
+      "ADEP/Entry": "EGBJ",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT BCN P4 FELCA L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGFF",
+      "SID": "BCN",
+      "Min": "245",
+      "Max": "660",
+      "Route": "P4 FELCA DCT NICXI DCT LANPI DCT TIBGA Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 439"
+    },
+    {
+      "ADEP/Entry": "EGFF",
+      "SID": "BCN",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "P4 FELCA L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGGD",
+      "SID": "BCN",
+      "Min": "245",
+      "Max": "660",
+      "Route": "P4 FELCA DCT NICXI DCT LANPI DCT TIBGA Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 439"
+    },
+    {
+      "ADEP/Entry": "EGGD",
+      "SID": "BCN",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "P4 FELCA L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGHH",
+      "SID": "",
+      "Min": "245",
+      "Max": "345",
+      "Route": "DCT SAM Q41 PEPIS Y321 NUBRI N14 HEKXA Q63 OZZIL DCT ARPAK DCT FELCA DCT NICXI DCT LANPI DCT TIBGA Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 439"
+    },
+    {
+      "ADEP/Entry": "EGHH",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT BCN P4 FELCA L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGHH",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT SAM Q41 PEPIS Y321 NUBRI N14 HEKXA Q63 OZZIL N80 ARPAK L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGHI",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT SAM Q41 PEPIS Y321 NUBRI N14 HEKXA Q63 OZZIL DCT ARPAK DCT FELCA DCT NICXI DCT LANPI DCT TIBGA Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 439"
+    },
+    {
+      "ADEP/Entry": "EGHI",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT SAM Q41 PEPIS Y321 NUBRI N14 HEKXA Q63 OZZIL N80 ARPAK L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGHO",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT CPT Q63 OZZIL DCT ARPAK DCT FELCA DCT NICXI DCT LANPI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 439"
+    },
+    {
+      "ADEP/Entry": "EGHO",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT CPT Q63 OZZIL N80 ARPAK L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGJJ",
+      "SID": "SKERY",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L22 EMWIP P16 FIMCA DCT TOJAQ DCT UNFIT DCT PENWU DCT NICXI DCT LANPI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 439"
+    },
+    {
+      "ADEP/Entry": "EGJJ",
+      "SID": "SKERY",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "L22 EMWIP P16 FIMCA N22 BHD N864 TIGWE L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKA",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT GWC DCT PEPIS Y321 NUBRI N14 HEKXA Q63 OZZIL N80 ARPAK L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLF",
+      "SID": "HAZEL",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L620 SAM Q41 PEPIS Y321 NUBRI N14 HEKXA Q63 OZZIL DCT ARPAK DCT FELCA DCT NICXI DCT LANPI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 439  - 477"
+    },
+    {
+      "ADEP/Entry": "EGLF",
+      "SID": "",
+      "Min": "MC",
+      "Max": "175",
+      "Route": "DCT HAZEL L620 SAM Q41 PEPIS Y321 NUBRI DCT KENET DCT OZZIL DCT BCN DCT FIFAH DCT NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 493 - 452"
+    },
+    {
+      "ADEP/Entry": "EGLF",
+      "SID": "HAZEL",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "L620 SAM Q41 PEPIS Y321 NUBRI N14 HEKXA Q63 OZZIL N80 ARPAK L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLK",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT CPT Q63 OZZIL DCT ARPAK DCT FELCA DCT NICXI DCT PEMOB DCT LANPI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 439 - 478"
+    },
+    {
+      "ADEP/Entry": "EGLK",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT CPT Q63 OZZIL N80 ARPAK L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT EXMOR DCT BCN P4 FELCA L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTK",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT CONKO Q63 OZZIL DCT ARPAK DCT FELCA DCT NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 439 - 506"
+    },
+    {
+      "ADEP/Entry": "EGTK",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT CONKO Q63 OZZIL N80 ARPAK L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTR",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT HEN N27 ICTAM L179 SAWPE Q63 OZZIL N80 ARPAK L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGVA",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT CONKO Q63 OZZIL N80 ARPAK DCT FELCA DCT NICXI DCT LANPI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 439"
+    },
+    {
+      "ADEP/Entry": "EGVA",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT CONKO Q63 OZZIL N80 ARPAK L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGVN",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT CONKO Q63 OZZIL N80 ARPAK DCT FELCA DCT NICXI DCT LANPI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 439"
+    },
+    {
+      "ADEP/Entry": "EGVN",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT CONKO Q63 OZZIL N80 ARPAK L9 NICXI Q63 VATRY",
+      "STAR": "VATRY4L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    }
+  ]
+}

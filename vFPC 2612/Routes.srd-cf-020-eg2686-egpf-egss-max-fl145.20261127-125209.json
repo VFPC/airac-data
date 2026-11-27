@@ -1,0 +1,33 @@
+{
+  "tag": "srd-cf-020-eg2686-egpf-egss-max-fl145",
+  "timestamp": "20261127-125209",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv.pre-srd-cf-020-eg2686-egpf-egss-max-fl145.20261127-125209.bak",
+  "edit_spec": "data\\local\\2612\\tmp\\edit_cf020_eg2686_egpf_egss.json",
+  "rows_total": 32166,
+  "applied_count": 1,
+  "applied_edits": [
+    {
+      "before": {
+        "ADEP/Entry": "EGPF",
+        "SID": "LUSIV",
+        "Min": "125",
+        "Max": "195",
+        "Route": "L612 DCS N57 POL P17 BARTN L612 HON L15 FINMA",
+        "STAR": "FINMA1L",
+        "ADES/Exit": "EGSS",
+        "Remarks": "Notes: 22"
+      },
+      "after": {
+        "ADEP/Entry": "EGPF",
+        "SID": "LUSIV",
+        "Min": "125",
+        "Max": "145",
+        "Route": "L612 DCS N57 POL P17 BARTN L612 HON L15 FINMA",
+        "STAR": "FINMA1L",
+        "ADES/Exit": "EGSS",
+        "Remarks": "Notes: 22"
+      }
+    }
+  ]
+}

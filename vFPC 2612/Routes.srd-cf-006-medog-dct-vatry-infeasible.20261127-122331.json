@@ -1,0 +1,1382 @@
+{
+  "tag": "srd-cf-006-medog-dct-vatry-infeasible",
+  "timestamp": "20261127-122331",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2612\\Routes.csv.pre-srd-cf-006-medog-dct-vatry-infeasible.20261127-122331.bak",
+  "removal_spec": "data\\local\\2612\\tmp\\cf006_remove_2612.json",
+  "rows_before": 32350,
+  "rows_after": 32213,
+  "removed_count": 137,
+  "removed_rows": [
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "255",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "255",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> AMLAD DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "255",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "DOGAL",
+      "Remarks": "Notes: 498"
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "MOLAK",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "255",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "RESNO",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "255",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> AMLAD DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "DOGAL",
+      "Remarks": "Notes: 498"
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "MOLAK",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "RESNO",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> APSOV DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "255",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "255",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "DOGAL",
+      "Remarks": "Notes: 498"
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "255",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "MOLAK",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "255",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "RESNO",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "255",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> AMLAD DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "255",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "255",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 ELNIF DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> KUGUR DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> LUTOV DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> KUGUR DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> LUTOV DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "MOLAK",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "MOLAK",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 ELNIF DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "RESNO",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 ELNIF DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "RESNO",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "RESNO",
+      "Remarks": "Notes: 495 - 502"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> AMLAD DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> AMLAD DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": "Notes: 495"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "VENER",
+      "Remarks": "Notes: 495 - 500"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 ELNIF DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "VENER",
+      "Remarks": "Notes: 495 - 500"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "VENER",
+      "Remarks": "Notes: 495 - 500"
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "MOLAK",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "RESNO",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> AMLAD DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> APSOV DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EBOTO DCT DTY DCT SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSC",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EBOTO DCT DTY DCT SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EBOTO DCT DTY DCT SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSC",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EBOTO DCT DTY DCT SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EBOTO DCT DTY DCT SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGSC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EBOTO DCT DTY DCT SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "MOLAK",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EBOTO DCT DTY DCT SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGSC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EBOTO DCT DTY DCT SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "RESNO",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGSC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EBOTO DCT DTY DCT SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSC",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EBOTO DCT DTY DCT SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> AMLAD DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSC",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EBOTO DCT DTY DCT SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSC",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT EBOTO DCT DTY DCT SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "245",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "255",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "245",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "255",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "255",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "245",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "255",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> KUGUR DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "255",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> LUTOV DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "255",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "245",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "MOLAK",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "245",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "245",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "RESNO",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "245",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "255",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> AMLAD DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "255",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "255",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "AGORI",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "BILTO",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "ETARI",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "MOLAK",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "PIKIL",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT",
+      "STAR": "",
+      "ADES/Exit": "RESNO",
+      "Remarks": "Notes: 502"
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT REVNU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> AMLAD DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> APSOV DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> MIMKU DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "255",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT VATRY DCT ERNAN <FRA> NIBOG DCT",
+      "STAR": "",
+      "ADES/Exit": "SUNOT",
+      "Remarks": ""
+    }
+  ]
+}
