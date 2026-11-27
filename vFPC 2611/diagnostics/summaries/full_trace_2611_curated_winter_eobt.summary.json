@@ -1,0 +1,187 @@
+{
+  "ablation": {
+    "accepted": 14770,
+    "compatibility_guards_enabled": true,
+    "evidence_enabled": true,
+    "pass_by_engine": 14770,
+    "rescued_by_evidence": 0,
+    "rescued_by_guard": 0
+  },
+  "airac": "2611",
+  "comparison_context": {
+    "ablation": {
+      "compatibility_guards_enabled": true,
+      "evidence_enabled": true
+    },
+    "airac": "2611",
+    "current_utc": "2026-11-10T08:30:00Z",
+    "families": [
+      "rad_annex2a_level_cap",
+      "rad_annex2b_route_logic",
+      "rad_annex2c_fua_flow",
+      "rad_annex3a_arr",
+      "rad_annex3a_dep",
+      "rad_annex3b_dct"
+    ],
+    "policies": {
+      "assume_notams_inactive": true,
+      "restricted_area_policy": "vfpc-current",
+      "srd_point_evidence": true
+    },
+    "profile": {
+      "aircraft_category": null,
+      "capability_codes": [],
+      "capability_codes_known": false,
+      "current_utc": "2026-11-10T08:30:00Z",
+      "declared_sid": null,
+      "declared_star": null,
+      "engine_type": null,
+      "flight_type": null,
+      "icao_aircraft_type": null,
+      "name": "unprofiled",
+      "procedure_keys": []
+    },
+    "profile_name": "unprofiled",
+    "route_view": {
+      "dep": null,
+      "route_subset": null,
+      "selected_population_total": 15397,
+      "subset_slice": "all"
+    },
+    "schema_version": 1,
+    "srd_input": {
+      "kind": "out-json",
+      "path": "data/local/2611/routes/out.json"
+    }
+  },
+  "eval_errors": 0,
+  "passed": 14770,
+  "profile_eligibility": {
+    "ambiguous_profile": null,
+    "applied": false,
+    "eligible": null,
+    "evaluated_population_total": 15397,
+    "full_population_total": 15397,
+    "ineligible": null,
+    "mode": "not_available",
+    "profile": "unprofiled",
+    "reason": "production_out_json_has_no_note_ids",
+    "selected_population_total": 15397,
+    "skipped_population_total": 0
+  },
+  "profile_eligibility_outcomes": null,
+  "raw_unexpected": 11,
+  "referred": 102,
+  "run_provenance": {
+    "code_revision": {
+      "dirty": true,
+      "dirty_path_count": 2,
+      "dirty_paths": [
+        "comparison_report.json",
+        "config/rad/restricted_areas_active.2611.json"
+      ],
+      "git_branch": "main",
+      "git_sha": "5b0f4237f2cd5c67b1980f8806ded499af8e3a1e",
+      "git_short_sha": "5b0f423",
+      "repo_path": "."
+    },
+    "runtime_bundle": {
+      "components": {
+        "airspace_facts": {
+          "file": {
+            "exists": true,
+            "path": "data/local/2611/bundle/airspace_facts.json",
+            "sha256": "87c66e124606d679f317ac416f710379aafd8151acffe9abc898c7fe2f6bbe64",
+            "size_bytes": 950890
+          },
+          "format": "json",
+          "locator": "airspace_facts.json",
+          "revision": "local-2611"
+        },
+        "procedure_facts": {
+          "file": {
+            "exists": true,
+            "path": "data/local/2611/bundle/procedure_facts.json",
+            "sha256": "b769d6deafdf1f351e207ec66dd0d6635dde8de9681c427df43e5036271a8600",
+            "size_bytes": 2012
+          },
+          "format": "json",
+          "locator": "procedure_facts.json",
+          "revision": "local-2611"
+        },
+        "restricted_area_facts": {
+          "file": {
+            "exists": true,
+            "path": "data/local/2611/bundle/restricted_area_facts.json",
+            "sha256": "b75e050e186fd9874ea305983d2b37e0de2034b6451c3d841602ab4fa6f86c1e",
+            "size_bytes": 46
+          },
+          "format": "json",
+          "locator": "restricted_area_facts.json",
+          "revision": "local-2611"
+        },
+        "route_network_facts": {
+          "file": {
+            "exists": true,
+            "path": "data/local/2611/bundle/route_network_facts.json",
+            "sha256": "5fd3b6517e2302df2c4e86403f356e5d8d2e286ccd5167c6365787f0b81ed5c0",
+            "size_bytes": 385947
+          },
+          "format": "json",
+          "locator": "route_network_facts.json",
+          "revision": "local-2611"
+        },
+        "runtime_rules": {
+          "file": {
+            "exists": true,
+            "path": "data/local/2611/bundle/runtime_rules.json",
+            "sha256": "656216c6a4f4a7b734490615bed7f096f7927b04e67159b7f37fafcc0faae525",
+            "size_bytes": 7767941
+          },
+          "format": "json",
+          "locator": "runtime_rules.json",
+          "revision": "local-2611"
+        },
+        "selection_indexes": {
+          "file": {
+            "exists": true,
+            "path": "data/local/2611/bundle/selection_indexes.json",
+            "sha256": "ea202dde5efe4f058450adbbd3481542d060177dfaabea8f571f3e1de161afa9",
+            "size_bytes": 2268910
+          },
+          "format": "json",
+          "locator": "selection_indexes.json",
+          "revision": "local-2611"
+        }
+      },
+      "fingerprint": "727dd7060186e2970e201308866db1058d0e6613cc2a19b1e08143fd8a2d5a26",
+      "manifest": {
+        "build_revision": "local-2611",
+        "component_revisions": {
+          "airspace_facts": "local-2611",
+          "procedure_facts": "local-2611",
+          "restricted_area_facts": "local-2611",
+          "route_network_facts": "local-2611",
+          "runtime_rules": "local-2611",
+          "selection_indexes": "local-2611"
+        },
+        "cycle": "2611",
+        "file": {
+          "exists": true,
+          "path": "data/local/2611/bundle/manifest.json",
+          "sha256": "305f980c43203001aedde7784d3acc68f4d467b1f94cc2f88ab495c4beac1fe8",
+          "size_bytes": 1200
+        },
+        "manifest_version": "runtime-bundle-v1",
+        "route_contract_version": "srd-v1",
+        "runtime_rule_model_version": "runtime-rule-v1",
+        "source_revisions": {}
+      },
+      "path": "data/local/2611/bundle",
+      "rule_count": 2618
+    },
+    "schema_version": 1
+  },
+  "total": 15397,
+  "unreviewed_unexpected": 11
+}

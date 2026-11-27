@@ -1,0 +1,269 @@
+2026-10-22 09:46:22  INFO      src.cli  === airac-data-fetcher run started ===
+2026-10-22 09:46:22  INFO      src.cli  Cycle: AIRAC 2611 (2026-10-29 – 2026-11-25)
+2026-10-22 09:46:22  INFO      src.cli  Directory: C:\Users\jkino\Dropbox\Vatsim\VFPC Desktop\vFPC files\Historical Files\vFPC 2611
+2026-10-22 09:46:22  INFO      src.cli  in.json copied forward from previous cycle to C:\Users\jkino\Dropbox\Vatsim\VFPC Desktop\vFPC files\Historical Files\vFPC 2611\in.json
+2026-10-22 09:46:22  INFO      src.sources.eaip_html  Fetching AIP index page: https://nats-uk.ead-it.com/cms-nats/opencms/en/Publications/AIP/
+2026-10-22 09:46:23  INFO      src.sources.eaip_html  AIP index page fetched (20009 bytes)
+2026-10-22 09:46:23  INFO      src.sources.eaip_html  Resolved eAIP zip URL: https://nats-uk.ead-it.com/cms-nats/export/sites/default/en/Publications/AIP/HTML_AIP/AIRAC-11-26.zip
+2026-10-22 09:47:38  INFO      src.sources.eaip_html  eAIP zip downloaded (864123686 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-ENR-2.1-en-GB.html (2536422 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-ENR-2.2-en-GB.html (512759 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-ENR-3.2-en-GB.html (6321068 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-ENR-3.3-en-GB.html (38323 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-ENR-4.1-en-GB.html (148226 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-ENR-4.2-en-GB.html (2343 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-ENR-4.4-en-GB.html (1215662 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-ENR-5.1-en-GB.html (4870647 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-ENR-5.2-en-GB.html (393504 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGAA-en-GB.html (360688 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGAB-en-GB.html (123419 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGAC-en-GB.html (367229 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGAD-en-GB.html (168240 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGAE-en-GB.html (195958 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGBB-en-GB.html (421235 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGBD-en-GB.html (95849 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGBG-en-GB.html (131362 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGBJ-en-GB.html (252650 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGBM-en-GB.html (92172 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGBN-en-GB.html (126856 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGBO-en-GB.html (136481 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGBP-en-GB.html (157803 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGBS-en-GB.html (109305 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGBW-en-GB.html (136890 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGCB-en-GB.html (258770 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGCC-en-GB.html (494904 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGCJ-en-GB.html (165425 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGCK-en-GB.html (109045 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGCL-en-GB.html (96609 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGCM-en-GB.html (187068 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGCV-en-GB.html (114461 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGCW-en-GB.html (106992 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGEC-en-GB.html (186501 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGED-en-GB.html (73308 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGEF-en-GB.html (94956 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGEL-en-GB.html (91277 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGEN-en-GB.html (144592 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGEO-en-GB.html (185436 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGEP-en-GB.html (113306 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGER-en-GB.html (135493 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGES-en-GB.html (154569 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGET-en-GB.html (168544 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGEW-en-GB.html (138525 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGEY-en-GB.html (104729 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGFA-en-GB.html (100352 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGFE-en-GB.html (128405 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGFF-en-GB.html (250918 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGFH-en-GB.html (129295 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGGD-en-GB.html (242329 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGGP-en-GB.html (430957 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGGW-en-GB.html (326250 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGHA-en-GB.html (94553 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGHC-en-GB.html (182073 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGHE-en-GB.html (156925 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGHF-en-GB.html (122981 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGHG-en-GB.html (99924 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGHH-en-GB.html (325779 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGHI-en-GB.html (284268 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGHO-en-GB.html (135971 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGHQ-en-GB.html (188792 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGHR-en-GB.html (150014 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGJA-en-GB.html (209520 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGJB-en-GB.html (199452 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGJJ-en-GB.html (323728 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGKA-en-GB.html (258045 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGKB-en-GB.html (199482 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGKH-en-GB.html (77326 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGKK-en-GB.html (615788 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGKR-en-GB.html (209542 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGLC-en-GB.html (292001 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGLD-en-GB.html (121495 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGLF-en-GB.html (322504 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGLJ-en-GB.html (84154 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGLK-en-GB.html (180760 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGLL-en-GB.html (735969 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGLM-en-GB.html (153634 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGMC-en-GB.html (236964 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGMD-en-GB.html (190915 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGNE-en-GB.html (127809 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGNF-en-GB.html (111299 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGNH-en-GB.html (204911 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGNJ-en-GB.html (304237 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGNL-en-GB.html (217134 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGNM-en-GB.html (251492 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGNO-en-GB.html (278657 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGNR-en-GB.html (288308 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGNS-en-GB.html (229035 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGNT-en-GB.html (287479 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGNV-en-GB.html (185445 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGNW-en-GB.html (97565 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGNX-en-GB.html (344062 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPA-en-GB.html (213087 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPB-en-GB.html (295606 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPC-en-GB.html (206213 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPD-en-GB.html (287344 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPE-en-GB.html (233092 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPF-en-GB.html (311595 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPG-en-GB.html (123833 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPH-en-GB.html (300541 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPI-en-GB.html (132352 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPK-en-GB.html (374523 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPL-en-GB.html (137310 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPN-en-GB.html (189468 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPO-en-GB.html (276615 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPR-en-GB.html (111022 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPT-en-GB.html (125578 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGPU-en-GB.html (146311 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGSC-en-GB.html (275246 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGSG-en-GB.html (110379 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGSH-en-GB.html (262158 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGSL-en-GB.html (101121 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGSR-en-GB.html (121288 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGSS-en-GB.html (377331 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGSU-en-GB.html (104364 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGSV-en-GB.html (121318 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGSY-en-GB.html (223908 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGTB-en-GB.html (150144 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGTC-en-GB.html (139234 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGTE-en-GB.html (212259 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGTF-en-GB.html (177792 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGTH-en-GB.html (149748 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGTK-en-GB.html (251619 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGTO-en-GB.html (225970 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGTR-en-GB.html (95341 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted EG-AD-2.EGTU-en-GB.html (123162 bytes)
+2026-10-22 09:47:39  INFO      src.sources.eaip_html  Extracted 116 AD 2.2 aerodrome pages into C:\Users\jkino\Dropbox\Vatsim\VFPC Desktop\vFPC files\Historical Files\vFPC 2611/ad2/
+2026-10-22 09:47:40  INFO      src.sources.eaip_html  Validated effective date for EG-ENR-2.1-en-GB.html: 2026-10-29
+2026-10-22 09:47:40  INFO      src.sources.eaip_html  Validated effective date for EG-ENR-2.2-en-GB.html: 2026-10-29
+2026-10-22 09:47:46  INFO      src.sources.eaip_html  Validated effective date for EG-ENR-3.2-en-GB.html: 2026-10-29
+2026-10-22 09:47:46  INFO      src.sources.eaip_html  Validated effective date for EG-ENR-3.3-en-GB.html: 2026-10-29
+2026-10-22 09:47:46  INFO      src.sources.eaip_html  Validated effective date for EG-ENR-4.1-en-GB.html: 2026-10-29
+2026-10-22 09:47:46  INFO      src.sources.eaip_html  Validated effective date for EG-ENR-4.2-en-GB.html: 2026-10-29
+2026-10-22 09:47:47  INFO      src.sources.eaip_html  Validated effective date for EG-ENR-4.4-en-GB.html: 2026-10-29
+2026-10-22 09:47:51  INFO      src.sources.eaip_html  Validated effective date for EG-ENR-5.1-en-GB.html: 2026-10-29
+2026-10-22 09:47:51  INFO      src.sources.eaip_html  Validated effective date for EG-ENR-5.2-en-GB.html: 2026-10-29
+2026-10-22 09:47:51  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGAA-en-GB.html: 2026-10-29
+2026-10-22 09:47:51  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGAB-en-GB.html: 2026-10-29
+2026-10-22 09:47:51  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGAC-en-GB.html: 2026-10-29
+2026-10-22 09:47:51  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGAD-en-GB.html: 2026-10-29
+2026-10-22 09:47:52  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGAE-en-GB.html: 2026-10-29
+2026-10-22 09:47:52  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGBB-en-GB.html: 2026-10-29
+2026-10-22 09:47:52  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGBD-en-GB.html: 2026-10-29
+2026-10-22 09:47:52  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGBG-en-GB.html: 2026-10-29
+2026-10-22 09:47:52  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGBJ-en-GB.html: 2026-10-29
+2026-10-22 09:47:52  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGBM-en-GB.html: 2026-10-29
+2026-10-22 09:47:52  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGBN-en-GB.html: 2026-10-29
+2026-10-22 09:47:53  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGBO-en-GB.html: 2026-10-29
+2026-10-22 09:47:53  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGBP-en-GB.html: 2026-10-29
+2026-10-22 09:47:53  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGBS-en-GB.html: 2026-10-29
+2026-10-22 09:47:53  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGBW-en-GB.html: 2026-10-29
+2026-10-22 09:47:53  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGCB-en-GB.html: 2026-10-29
+2026-10-22 09:47:53  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGCC-en-GB.html: 2026-10-29
+2026-10-22 09:47:53  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGCJ-en-GB.html: 2026-10-29
+2026-10-22 09:47:53  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGCK-en-GB.html: 2026-10-29
+2026-10-22 09:47:53  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGCL-en-GB.html: 2026-10-29
+2026-10-22 09:47:53  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGCM-en-GB.html: 2026-10-29
+2026-10-22 09:47:53  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGCV-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGCW-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGEC-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGED-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGEF-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGEL-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGEN-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGEO-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGEP-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGER-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGES-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGET-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGEW-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGEY-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGFA-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGFE-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGFF-en-GB.html: 2026-10-29
+2026-10-22 09:47:54  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGFH-en-GB.html: 2026-10-29
+2026-10-22 09:47:55  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGGD-en-GB.html: 2026-10-29
+2026-10-22 09:47:55  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGGP-en-GB.html: 2026-10-29
+2026-10-22 09:47:55  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGGW-en-GB.html: 2026-10-29
+2026-10-22 09:47:55  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGHA-en-GB.html: 2026-10-29
+2026-10-22 09:47:55  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGHC-en-GB.html: 2026-10-29
+2026-10-22 09:47:55  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGHE-en-GB.html: 2026-10-29
+2026-10-22 09:47:55  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGHF-en-GB.html: 2026-10-29
+2026-10-22 09:47:55  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGHG-en-GB.html: 2026-10-29
+2026-10-22 09:47:55  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGHH-en-GB.html: 2026-10-29
+2026-10-22 09:47:55  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGHI-en-GB.html: 2026-10-29
+2026-10-22 09:47:56  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGHO-en-GB.html: 2026-10-29
+2026-10-22 09:47:56  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGHQ-en-GB.html: 2026-10-29
+2026-10-22 09:47:56  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGHR-en-GB.html: 2026-10-29
+2026-10-22 09:47:56  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGJA-en-GB.html: 2026-10-29
+2026-10-22 09:47:56  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGJB-en-GB.html: 2026-10-29
+2026-10-22 09:47:56  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGJJ-en-GB.html: 2026-10-29
+2026-10-22 09:47:56  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGKA-en-GB.html: 2026-10-29
+2026-10-22 09:47:56  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGKB-en-GB.html: 2026-10-29
+2026-10-22 09:47:56  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGKH-en-GB.html: 2026-10-29
+2026-10-22 09:47:56  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGKK-en-GB.html: 2026-10-29
+2026-10-22 09:47:56  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGKR-en-GB.html: 2026-10-29
+2026-10-22 09:47:57  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGLC-en-GB.html: 2026-10-29
+2026-10-22 09:47:57  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGLD-en-GB.html: 2026-10-29
+2026-10-22 09:47:57  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGLF-en-GB.html: 2026-10-29
+2026-10-22 09:47:57  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGLJ-en-GB.html: 2026-10-29
+2026-10-22 09:47:57  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGLK-en-GB.html: 2026-10-29
+2026-10-22 09:47:57  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGLL-en-GB.html: 2026-10-29
+2026-10-22 09:47:57  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGLM-en-GB.html: 2026-10-29
+2026-10-22 09:47:57  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGMC-en-GB.html: 2026-10-29
+2026-10-22 09:47:57  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGMD-en-GB.html: 2026-10-29
+2026-10-22 09:47:57  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGNE-en-GB.html: 2026-10-29
+2026-10-22 09:47:58  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGNF-en-GB.html: 2026-10-29
+2026-10-22 09:47:58  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGNH-en-GB.html: 2026-10-29
+2026-10-22 09:47:58  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGNJ-en-GB.html: 2026-10-29
+2026-10-22 09:47:58  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGNL-en-GB.html: 2026-10-29
+2026-10-22 09:47:58  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGNM-en-GB.html: 2026-10-29
+2026-10-22 09:47:58  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGNO-en-GB.html: 2026-10-29
+2026-10-22 09:47:58  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGNR-en-GB.html: 2026-10-29
+2026-10-22 09:47:58  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGNS-en-GB.html: 2026-10-29
+2026-10-22 09:47:58  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGNT-en-GB.html: 2026-10-29
+2026-10-22 09:47:59  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGNV-en-GB.html: 2026-10-29
+2026-10-22 09:47:59  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGNW-en-GB.html: 2026-10-29
+2026-10-22 09:47:59  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGNX-en-GB.html: 2026-10-29
+2026-10-22 09:47:59  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPA-en-GB.html: 2026-10-29
+2026-10-22 09:47:59  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPB-en-GB.html: 2026-10-29
+2026-10-22 09:47:59  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPC-en-GB.html: 2026-10-29
+2026-10-22 09:47:59  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPD-en-GB.html: 2026-10-29
+2026-10-22 09:47:59  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPE-en-GB.html: 2026-10-29
+2026-10-22 09:47:59  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPF-en-GB.html: 2026-10-29
+2026-10-22 09:48:00  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPG-en-GB.html: 2026-10-29
+2026-10-22 09:48:00  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPH-en-GB.html: 2026-10-29
+2026-10-22 09:48:00  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPI-en-GB.html: 2026-10-29
+2026-10-22 09:48:00  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPK-en-GB.html: 2026-10-29
+2026-10-22 09:48:00  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPL-en-GB.html: 2026-10-29
+2026-10-22 09:48:00  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPN-en-GB.html: 2026-10-29
+2026-10-22 09:48:00  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPO-en-GB.html: 2026-10-29
+2026-10-22 09:48:00  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPR-en-GB.html: 2026-10-29
+2026-10-22 09:48:00  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPT-en-GB.html: 2026-10-29
+2026-10-22 09:48:00  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGPU-en-GB.html: 2026-10-29
+2026-10-22 09:48:00  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGSC-en-GB.html: 2026-10-29
+2026-10-22 09:48:00  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGSG-en-GB.html: 2026-10-29
+2026-10-22 09:48:01  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGSH-en-GB.html: 2026-10-29
+2026-10-22 09:48:01  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGSL-en-GB.html: 2026-10-29
+2026-10-22 09:48:01  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGSR-en-GB.html: 2026-10-29
+2026-10-22 09:48:01  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGSS-en-GB.html: 2026-10-29
+2026-10-22 09:48:01  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGSU-en-GB.html: 2026-10-29
+2026-10-22 09:48:01  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGSV-en-GB.html: 2026-10-29
+2026-10-22 09:48:01  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGSY-en-GB.html: 2026-10-29
+2026-10-22 09:48:01  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGTB-en-GB.html: 2026-10-29
+2026-10-22 09:48:01  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGTC-en-GB.html: 2026-10-29
+2026-10-22 09:48:01  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGTE-en-GB.html: 2026-10-29
+2026-10-22 09:48:01  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGTF-en-GB.html: 2026-10-29
+2026-10-22 09:48:01  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGTH-en-GB.html: 2026-10-29
+2026-10-22 09:48:01  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGTK-en-GB.html: 2026-10-29
+2026-10-22 09:48:02  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGTO-en-GB.html: 2026-10-29
+2026-10-22 09:48:02  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGTR-en-GB.html: 2026-10-29
+2026-10-22 09:48:02  INFO      src.sources.eaip_html  Validated effective date for EG-AD-2.EGTU-en-GB.html: 2026-10-29
+2026-10-22 09:48:02  INFO      src.sources.nats_srd  Fetching SRD zip: https://nats-uk.ead-it.com/cms-nats/export/sites/default/en/Publications/digital-datasets/SRD/AIRAC-11-2026.zip
+2026-10-22 09:48:03  INFO      src.sources.nats_srd  SRD zip downloaded (1675783 bytes)
+2026-10-22 09:48:03  INFO      src.sources.nats_srd  Extracted UK and Ireland SRD_29 October 2026 Excel and Notes.xlsx (1807238 bytes)
+2026-10-22 09:48:03  INFO      src.processing.excel_to_csv  Opening SRD workbook: UK and Ireland SRD_29 October 2026 Excel and Notes.xlsx
+2026-10-22 09:48:03  INFO      src.processing.excel_to_csv  Sheets found: ['Introduction', "What's New", 'Routes', 'Notes', 'West S8 OEP']
+2026-10-22 09:48:03  INFO      src.processing.excel_to_csv  What's New date validated for cycle 2611
+2026-10-22 09:48:05  INFO      src.processing.excel_to_csv  Exported Routes → Routes.csv (2713721 bytes)
+2026-10-22 09:48:07  INFO      src.processing.excel_to_csv  Exported Notes → Notes.csv (31676686 bytes)
+2026-10-22 09:48:07  INFO      src.sources.vatsim_sct  Fetching GitHub releases: https://api.github.com/repos/VATSIM-UK/uk-controller-pack/releases
+2026-10-22 09:48:07  INFO      src.sources.vatsim_sct  Received 30 releases

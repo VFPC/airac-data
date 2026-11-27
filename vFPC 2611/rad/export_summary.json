@@ -1,0 +1,11 @@
+{
+  "airac": "2611",
+  "family": "rad_annex2b_route_logic",
+  "total_rows": 1093,
+  "compiled": 1091,
+  "skipped": 2,
+  "skipped_rule_ids": [
+    "LG2214",
+    "LL2048"
+  ]
+}
