@@ -181,7 +181,7 @@
 | `diagnostics/summaries/full_trace_2611_rc_noeobt.summary.json` | `f4e98f7c47e3aa2aee531922ab65740881f50066f648beae20c89f153befbfdc` |
 | `diagnostics/summaries/full_trace_2611_rc_winter.summary.json` | `651466c95cfa7c332797030bb8805e28d77be7d47fe8b9a2322bfb46fe7abe2a` |
 | `fetcher_log_20261022_094622.txt` | `4efba2c06874fb6e015a4246ace64f87c59515834086b5e757e83ade36f92c9d` |
-| `ifpuv_probes_2611_residuals.txt` | `ac723a413f8d182978d3050994bd08075aad74223654f291c2f4f01235769d9f` |
+| `ifpuv_probes_2611_residuals.txt` | `7f14a2fe25cb65481cf27d5034e1452bec82f146cdb3ae1c1c2cc83d3d54b233` |
 | `in.json` | `9a6be50e7a46ae9531f4f85e6fa6855ed1eb3a729e8a107894caa3f108d8dac5` |
 | `in.json.pre-utfav-odd-2611.20261127-114542.bak` | `9ff4d545bb97605a5303126dbd10d5fa231b515dee01860a2f8bd21feaa255f8` |
 | `nats/nats_sectors.json` | `46470eaed4d3ef0a77db56de7beefdc635da5eca1904c4a57f1edc105796ea22` |

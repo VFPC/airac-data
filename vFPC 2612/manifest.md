@@ -177,7 +177,7 @@
 | `curation_notes.md` | `41c65bb1dd2111b59afc130015e998c45b348b656392d67e831464e0cf2c13f0` |
 | `discord_announcement.md` | `04615e07a1fae64018b551040df2b36f03b3ae491597cf9cbfff3a1622b8b37d` |
 | `fetcher_log_20261127_131518.txt` | `cb599425d86594d8148a680d1f4a3c82f8f4d2683c62997b14f4174b2897421d` |
-| `ifpuv_probes_2612_residuals.txt` | `129dabe0d39d10be5bd31b692d5d513467043866575ffd3279cf9da8c5ebb209` |
+| `ifpuv_probes_2612_residuals.txt` | `0f2ebcab2b3d6d00e7621534ba2b41ba83a302351e71d841ccc94848d7efc8a4` |
 | `in.json` | `fef4e1b4d7593a8d70fcfa05f046725144f8d501204f21233025ca69732b32e9` |
 | `in.json.pre-notes-527-529-2612.20261127-132207.bak` | `9a6be50e7a46ae9531f4f85e6fa6855ed1eb3a729e8a107894caa3f108d8dac5` |
 | `nats/nats_sectors.json` | `46470eaed4d3ef0a77db56de7beefdc635da5eca1904c4a57f1edc105796ea22` |
