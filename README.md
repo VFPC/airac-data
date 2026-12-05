@@ -23,8 +23,6 @@ vFPC 2603/
   manifest.md
 vFPC 2604/               ← added each cycle
   ...
-srd_carry_forward_patches.json  ← active cross-cycle manual patch ledger
-srd_patch_carry_forward.md      ← carry-forward review workflow
 ```
 
 ---
@@ -120,18 +118,18 @@ The `archive` command copies flat files and manifest and runs `git add`, but nev
 
 ## Carry-forward SRD/data patches
 
-Manual curation that may need to survive a new AIRAC cycle is tracked in:
+Manual curation that may need to survive a new AIRAC cycle is tracked in the
+vFPC-Hub curation ledger, `Documentation/butler/airac_curation_ledger.md`: the
+`SRD-CF` classes applied each cycle and a watch list of known SRD problems not
+yet curated. Each cycle folder here keeps the `Routes.srd-cf-*.json` audits that
+the next cycle replays.
 
-```text
-srd_carry_forward_patches.json
-```
+Before the first production parser run for a new cycle, apply only classes whose
+source conditions still hold, and record the applied/skipped/retired decision in
+the new cycle's `curation_notes.md`.
 
-Before the first production parser run for a new cycle, review every non-retired
-entry in that ledger. Apply only patches whose source conditions still hold, and
-record the applied/skipped/retired decision in the new cycle's
-`curation_notes.md`.
-
-The workflow is documented in `srd_patch_carry_forward.md`.
+The older `srd_carry_forward_patches.json` ledger (last reviewed 2605) was
+removed on 2026-12-05; see git history.
 
 ---
 
