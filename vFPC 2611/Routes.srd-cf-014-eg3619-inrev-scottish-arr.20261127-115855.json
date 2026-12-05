@@ -1,0 +1,32 @@
+{
+  "tag": "srd-cf-014-eg3619-inrev-scottish-arr",
+  "timestamp": "20261127-115855",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2611\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2611\\Routes.csv.pre-srd-cf-014-eg3619-inrev-scottish-arr.20261127-115855.bak",
+  "removal_spec": "data\\local\\2611\\tmp\\remove_cf014_eg3619_inrev.json",
+  "rows_before": 32355,
+  "rows_after": 32353,
+  "removed_count": 2,
+  "removed_rows": [
+    {
+      "ADEP/Entry": "EGGD",
+      "SID": "BCN",
+      "Min": "255",
+      "Max": "285",
+      "Route": "P69 DIZIM N864 KISWO DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL DCT KEFTE <FRA> INREV N601 TLA DCT EDN DCT",
+      "STAR": "",
+      "ADES/Exit": "EGPT",
+      "Remarks": "Notes: 447"
+    },
+    {
+      "ADEP/Entry": "EGNM",
+      "SID": "NELSA",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT IPSIR P17 MEJAC DCT TIPTA <FRA> INREV DCT EDN",
+      "STAR": "",
+      "ADES/Exit": "EGPT",
+      "Remarks": ""
+    }
+  ]
+}

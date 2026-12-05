@@ -1,0 +1,132 @@
+{
+  "tag": "srd-cf-005-illegal-ats-batli-y250-oboxa",
+  "timestamp": "20261127-102918",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2611\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2611\\Routes.csv.pre-srd-cf-005-illegal-ats-batli-y250-oboxa.20261127-102918.bak",
+  "removal_spec": "data\\local\\2610\\tmp\\removal_spec_batli_y250_oboxa.json",
+  "rows_before": 32539,
+  "rows_after": 32527,
+  "removed_count": 12,
+  "removed_rows": [
+    {
+      "ADEP/Entry": "EGNJ",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT GOLES Y70 BATLI Y250 OBOXA P17 MEJAC <FRA> SURAT DCT",
+      "STAR": "",
+      "ADES/Exit": "GOREV",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGNJ",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT GOLES Y70 BATLI Y250 OBOXA P17 MEJAC <FRA> LAMRO DCT",
+      "STAR": "",
+      "ADES/Exit": "NIVUN",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGNJ",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT GOLES Y70 BATLI Y250 OBOXA P17 MEJAC <FRA>",
+      "STAR": "",
+      "ADES/Exit": "OSBON",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGNJ",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT GOLES Y70 BATLI Y250 OBOXA P17 MEJAC <FRA>",
+      "STAR": "",
+      "ADES/Exit": "PEMOS",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGNJ",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT GOLES Y70 BATLI Y250 OBOXA P17 MEJAC <FRA> SURAT DCT",
+      "STAR": "",
+      "ADES/Exit": "PETIL",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGNJ",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT GOLES Y70 BATLI Y250 OBOXA P17 MEJAC <FRA> ITSUX DCT",
+      "STAR": "",
+      "ADES/Exit": "TINAC",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGNJ",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT GOLES Y70 BATLI Y250 OBOXA P17 MEJAC <FRA> REKNA DCT",
+      "STAR": "",
+      "ADES/Exit": "VAXIT",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGXW",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "GOLES Y70 BATLI Y250 OBOXA P17 MEJAC <FRA> SURAT DCT",
+      "STAR": "",
+      "ADES/Exit": "GOREV",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGXW",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "GOLES Y70 BATLI Y250 OBOXA P17 MEJAC <FRA> LAMRO DCT",
+      "STAR": "",
+      "ADES/Exit": "NIVUN",
+      "Remarks": "Notes: 396"
+    },
+    {
+      "ADEP/Entry": "EGXW",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "GOLES Y70 BATLI Y250 OBOXA P17 MEJAC <FRA> SURAT DCT",
+      "STAR": "",
+      "ADES/Exit": "PETIL",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGXW",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "GOLES Y70 BATLI Y250 OBOXA P17 MEJAC <FRA> ITSUX DCT",
+      "STAR": "",
+      "ADES/Exit": "TINAC",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGXW",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "GOLES Y70 BATLI Y250 OBOXA P17 MEJAC <FRA> REKNA DCT",
+      "STAR": "",
+      "ADES/Exit": "VAXIT",
+      "Remarks": ""
+    }
+  ]
+}

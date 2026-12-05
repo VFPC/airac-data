@@ -3,7 +3,7 @@
 **Cycle:** 2611  
 **Effective:** 2026-10-29  
 **Expires:** 2026-11-26  
-**Archived:** 2026-11-27 12:14:34 UTC  
+**Archived:** 2026-12-05 11:45:59 UTC  
 **Archived by:** jkino  
 
 ## Files
@@ -24,6 +24,24 @@
 | `Notes.csv` | `822d86a68f11eac1f6f04213829ae57973e551ca2d3c6ee7a9cf77d56ca8e76b` |
 | `RAD_2611_v1_12.xlsx` | `6eb19a64c97290326482e9eddef6dcc035dbeaeca0a92c4287375d05d234f624` |
 | `Routes.csv` | `2dd4e16c113d44c7b4c020b7d63a1e04faff673bb647a90ba1b6946a168b1826` |
+| `Routes.srd-cf-002-confirmed-rad-denial-family.20261127-102917.json` | `0bc48ffb4799db4640255be8061b14c1f89b1e476175a8c62df40a96c5af925d` |
+| `Routes.srd-cf-003-eg2983-dublin-group-q63-entry.20261127-102917.json` | `b8e33d6215a00f2c411b69600d8d831afba91836d65b68d3cb5578a847f225d6` |
+| `Routes.srd-cf-004-eg2269-nirif-evtol.20261127-102917.json` | `0df1ad516096164e24590442df53b7c69ffc663f996f4b3f765be24243ad7877` |
+| `Routes.srd-cf-005-illegal-ats-batli-y250-oboxa.20261127-102918.json` | `97e8fb604c218e45de4693393dfd812fa8a8d163df5fa7978d34dd41b3384a83` |
+| `Routes.srd-cf-006-medog-dct-vatry-infeasible.20261127-102918.json` | `37cbba1b43d4dc49a00da5c7890faaa8d684572df31e03bea9d8474f29496d40` |
+| `Routes.srd-cf-007-pemob-m17-vatry-repair.20261127-102918.json` | `972467aee129a22548cd61d485c84d9353e5ba8c81429861aba3e67d6df7d135` |
+| `Routes.srd-cf-008-annex2a-city-pair-cap.20261127-102939.json` | `5054d4bba7130eed7d9aa73000bb66e6d56f713bfce24b4eb56a47ca038ec339` |
+| `Routes.srd-cf-009-vfp60-eg2444-removal.20261127-102918.json` | `b599d614c0bf71dbd68c6ff83d41965ab99750d1ef2514fcd40f7101e8cafb80` |
+| `Routes.srd-cf-010-eg2768-nicxi-q63-rsa-gated.20261127-112127.json` | `acb7bde0758dd071d6469cc6a0ed95d86f7d02e9b88073d82396867fb49a1066` |
+| `Routes.srd-cf-011-eg2838-q38-above-fl285.20261127-112127.json` | `66703a5748f0356ecc598ba6ae9f5d3fa98e01422a60e24852925a16e6d97b89` |
+| `Routes.srd-cf-012-eg5512-egss-bky-max-fl075.20261127-112127.json` | `f173fc54b5860925865eb04623d38650f6a4c77a10b4fee1030c69f310854767` |
+| `Routes.srd-cf-013-eg2721-gasgu-egll.20261127-115855.json` | `5e9d67b918ac1b72c288447d8bab42244bdf0b71e6ec4cdeb0005d73bb0cb072` |
+| `Routes.srd-cf-014-eg3619-inrev-scottish-arr.20261127-115855.json` | `21558d5492f4dbf1cf911d9cc855ee79cea59a67699f991ca41c15d38d1fae41` |
+| `Routes.srd-cf-015-eg2328-maruk-m195-lorku.20261127-115855.json` | `b0c7679ad9cc4167053d29487a465695ef204f14eccbb03d883e7ec9301b86fb` |
+| `Routes.srd-cf-016-eg3577-egva-n864-compulsory.20261127-115855.json` | `0d74a605a95bed4fed6a8a05e0ef23f6b23e42399d2f2f20b41a02361088c88d` |
+| `Routes.srd-cf-017-eg3502-t420-hemel.20261127-115845.json` | `e44828d5ae66f949dc5f047d4f5f7760de2de87e806652a596540f453e2e4ed7` |
+| `Routes.srd-cf-018-eg3639-kefte-scottish-arr.20261127-120228.json` | `1a682c810dd7a1a6d4d7571bf82423f416e5c4b7d95b68a3a6c987b1d3eec090` |
+| `Routes.srd-cf-019-eg2328-egtc-sam-n866-lorku.20261127-120228.json` | `a33a9b9acf07c8580417079a2813f2fe0feafc8aa280a98bd555918b68e0e338` |
 | `UK_2026_11.sct` | `4ce5c280bdacd23399b1552f8492b5dfbba1e74b1566e06f40df9ef77c3a0996` |
 | `ad2/EG-AD-2.EGAA-en-GB.html` | `1ca758715a104bdf4acfef3d758f63c3eeb37862d12a6ab35f01981abb4cdaee` |
 | `ad2/EG-AD-2.EGAB-en-GB.html` | `78754f24f083bcfda5512429708446a443164c3fa967d9816aedd558c383dc17` |
@@ -163,8 +181,10 @@
 | `diagnostics/summaries/full_trace_2611_rc_noeobt.summary.json` | `f4e98f7c47e3aa2aee531922ab65740881f50066f648beae20c89f153befbfdc` |
 | `diagnostics/summaries/full_trace_2611_rc_winter.summary.json` | `651466c95cfa7c332797030bb8805e28d77be7d47fe8b9a2322bfb46fe7abe2a` |
 | `fetcher_log_20261022_094622.txt` | `4efba2c06874fb6e015a4246ace64f87c59515834086b5e757e83ade36f92c9d` |
+| `ifpuv_probes_2611_residuals.txt` | `ac723a413f8d182978d3050994bd08075aad74223654f291c2f4f01235769d9f` |
 | `in.json` | `9a6be50e7a46ae9531f4f85e6fa6855ed1eb3a729e8a107894caa3f108d8dac5` |
 | `in.json.pre-utfav-odd-2611.20261127-114542.bak` | `9ff4d545bb97605a5303126dbd10d5fa231b515dee01860a2f8bd21feaa255f8` |
+| `nats/nats_sectors.json` | `46470eaed4d3ef0a77db56de7beefdc635da5eca1904c4a57f1edc105796ea22` |
 | `out.2611.json` | `c572a8e57132ed7da7d74a162f911c825fc13fea37c88bdee949867b54d679f7` |
 | `rad/annex1_export_summary.json` | `2c0776fc692e179093476dc1e0588accd6086f653da483775b78468743b3b077` |
 | `rad/annex1_groups.json` | `90739b3adb64516e048cc1847879d70439ead88efc645841f1b98d63d5a67ae2` |

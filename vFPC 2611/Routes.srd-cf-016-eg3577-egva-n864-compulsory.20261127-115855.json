@@ -1,0 +1,42 @@
+{
+  "tag": "srd-cf-016-eg3577-egva-n864-compulsory",
+  "timestamp": "20261127-115855",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2611\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2611\\Routes.csv.pre-srd-cf-016-eg3577-egva-n864-compulsory.20261127-115855.bak",
+  "removal_spec": "data\\local\\2611\\tmp\\remove_cf016_eg3577_egva_givpo.json",
+  "rows_before": 32352,
+  "rows_after": 32349,
+  "removed_count": 3,
+  "removed_rows": [
+    {
+      "ADEP/Entry": "EGVA",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT CONKO L18 UNZIB L607 ALHAD P72 IPRIL M197 BRAIN Q295 PAAVO M604 GIVPO <FRA> LARGA DCT",
+      "STAR": "",
+      "ADES/Exit": "INBOB",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGVA",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT CONKO L18 UNZIB L607 ALHAD P72 IPRIL M197 BRAIN Q295 PAAVO M604 GIVPO <FRA> LARGA DCT",
+      "STAR": "",
+      "ADES/Exit": "PENUN",
+      "Remarks": "Notes: 378"
+    },
+    {
+      "ADEP/Entry": "EGVA",
+      "SID": "",
+      "Min": "255",
+      "Max": "660",
+      "Route": "DCT CONKO L18 UNZIB L607 ALHAD P72 IPRIL M197 BRAIN Q295 PAAVO M604 GIVPO <FRA> LARGA DCT",
+      "STAR": "",
+      "ADES/Exit": "SOPTO",
+      "Remarks": "Notes: 378"
+    }
+  ]
+}
