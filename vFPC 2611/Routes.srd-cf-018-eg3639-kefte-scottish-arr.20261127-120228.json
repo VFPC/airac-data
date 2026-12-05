@@ -1,0 +1,72 @@
+{
+  "tag": "srd-cf-018-eg3639-kefte-scottish-arr",
+  "timestamp": "20261127-120228",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2611\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2611\\Routes.csv.pre-srd-cf-018-eg3639-kefte-scottish-arr.20261127-120228.bak",
+  "removal_spec": "data\\local\\2611\\tmp\\remove_cf018_eg3639_kefte.json",
+  "rows_before": 32349,
+  "rows_after": 32343,
+  "removed_count": 6,
+  "removed_rows": [
+    {
+      "ADEP/Entry": "EGFF",
+      "SID": "BCN",
+      "Min": "255",
+      "Max": "285",
+      "Route": "P69 DIZIM N864 KISWO DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL DCT KEFTE <FRA> BARKU DCT",
+      "STAR": "",
+      "ADES/Exit": "RATSU",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGGD",
+      "SID": "BCN",
+      "Min": "255",
+      "Max": "285",
+      "Route": "P69 DIZIM N864 KISWO DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL DCT KEFTE <FRA> FOYLE <FRA> ERSON N560 NESDI DCT GUSSI DCT",
+      "STAR": "",
+      "ADES/Exit": "EGPE",
+      "Remarks": "Notes: 447"
+    },
+    {
+      "ADEP/Entry": "EGGD",
+      "SID": "BCN",
+      "Min": "255",
+      "Max": "285",
+      "Route": "P69 DIZIM N864 KISWO DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL DCT KEFTE <FRA> BARKU DCT",
+      "STAR": "",
+      "ADES/Exit": "RATSU",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGJJ",
+      "SID": "SKERY",
+      "Min": "255",
+      "Max": "285",
+      "Route": "L22 EMWIP P16 FIMCA DCT BHD DCT WIGGU DCT AZCAL DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL DCT KEFTE <FRA> ASLIB",
+      "STAR": "ASLIB1G",
+      "ADES/Exit": "EGPF",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGJJ",
+      "SID": "SKERY",
+      "Min": "255",
+      "Max": "285",
+      "Route": "L22 EMWIP P16 FIMCA DCT BHD DCT WIGGU DCT AZCAL DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL DCT KEFTE <FRA> INPIP",
+      "STAR": "INPIP1E",
+      "ADES/Exit": "EGPH",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGJJ",
+      "SID": "SKERY",
+      "Min": "255",
+      "Max": "285",
+      "Route": "L22 EMWIP P16 FIMCA DCT BHD DCT WIGGU DCT AZCAL DCT AVTIC DCT ANJAK N38 NOKIN UP17 POL DCT KEFTE <FRA> ASLIB",
+      "STAR": "ASLIB1P",
+      "ADES/Exit": "EGPK",
+      "Remarks": ""
+    }
+  ]
+}

@@ -1,0 +1,7295 @@
+{
+  "source": "nats_sector_xml",
+  "source_file": "EG_LAC_PC_SECTOR_DS_FULL_20260319.xml",
+  "sectors": [
+    {
+      "designator": "EGTT02LUE3",
+      "operational_stem": "EGTT02LUE",
+      "name": "SWANWICK AC S02_3",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 35500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL355",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.984473056,
+            "lon": 0.02338575
+          },
+          {
+            "lat": 51.0437667,
+            "lon": 0.8153861
+          },
+          {
+            "lat": 50.9784139,
+            "lon": 0.9651306
+          },
+          {
+            "lat": 50.949020361,
+            "lon": 1.032203583
+          },
+          {
+            "lat": 50.9250778,
+            "lon": 1.0867111
+          },
+          {
+            "lat": 50.662194444,
+            "lon": 1.454758333
+          },
+          {
+            "lat": 50.7713861,
+            "lon": 0.9805361
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT13CLW1",
+      "operational_stem": "EGTT13CLW",
+      "name": "SWANWICK AC S13_1",
+      "local_type": "LAG EAST",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 24500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL245",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.5,
+            "lon": 2.0
+          },
+          {
+            "lat": 51.3833333,
+            "lon": 2.0
+          },
+          {
+            "lat": 51.4083333,
+            "lon": 1.6119444
+          },
+          {
+            "lat": 51.4138139,
+            "lon": 1.5219583
+          },
+          {
+            "lat": 51.4316778,
+            "lon": 1.2175861
+          },
+          {
+            "lat": 51.4494444,
+            "lon": 0.9252778
+          },
+          {
+            "lat": 51.7380139,
+            "lon": 0.6018389
+          },
+          {
+            "lat": 51.755266667,
+            "lon": 0.84125
+          },
+          {
+            "lat": 51.8075,
+            "lon": 1.6119444
+          },
+          {
+            "lat": 51.9386111,
+            "lon": 1.8505556
+          },
+          {
+            "lat": 51.950553167,
+            "lon": 2.356247
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT34DTN2",
+      "operational_stem": "EGTT34DTN",
+      "name": "SWANWICK AC S34_2",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 29500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL295",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.9091139,
+            "lon": -0.2401778
+          },
+          {
+            "lat": 52.0799,
+            "lon": -0.6373972
+          },
+          {
+            "lat": 52.1609083,
+            "lon": -0.8283667
+          },
+          {
+            "lat": 52.1008333,
+            "lon": -0.9705556
+          },
+          {
+            "lat": 51.9833778,
+            "lon": -0.8675028
+          },
+          {
+            "lat": 51.8972222,
+            "lon": -0.7605556
+          },
+          {
+            "lat": 51.8005556,
+            "lon": -0.6411111
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT19HRE1",
+      "operational_stem": "EGTT19HRE",
+      "name": "SWANWICK AC S19_1",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 25500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL255",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.92,
+            "lon": -0.9855556
+          },
+          {
+            "lat": 50.883541667,
+            "lon": -1.248822611
+          },
+          {
+            "lat": 50.824444444,
+            "lon": -1.287222222
+          },
+          {
+            "lat": 50.6902139,
+            "lon": -1.3875944
+          },
+          {
+            "lat": 50.694133972,
+            "lon": -1.051960972
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXPEN1",
+      "operational_stem": "EGPXPEN",
+      "name": "PRESTWICK PENNINE_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 35500,
+      "lower_limit_ft": 25500,
+      "raw_upper_limit": "FL355",
+      "raw_lower_limit": "FL255",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 55.598333333,
+            "lon": -3.496085861
+          },
+          {
+            "lat": 55.45,
+            "lon": -1.173055556
+          },
+          {
+            "lat": 55.099260528,
+            "lon": -0.760665639
+          },
+          {
+            "lat": 55.0,
+            "lon": -0.645557111
+          },
+          {
+            "lat": 54.028055556,
+            "lon": 0.455277778
+          },
+          {
+            "lat": 54.028888889,
+            "lon": 0.246311111
+          },
+          {
+            "lat": 54.030235889,
+            "lon": -0.830236528
+          },
+          {
+            "lat": 54.021066417,
+            "lon": -1.662161444
+          },
+          {
+            "lat": 54.020103944,
+            "lon": -1.743185556
+          },
+          {
+            "lat": 54.019984028,
+            "lon": -1.803234889
+          },
+          {
+            "lat": 54.986481167,
+            "lon": -2.550928444
+          },
+          {
+            "lat": 55.431118472,
+            "lon": -3.468906861
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT10NOR1",
+      "operational_stem": "EGTT10NOR",
+      "name": "SWANWICK AC S10_1",
+      "local_type": "LAG EAST",
+      "airspace_class": "",
+      "upper_limit_ft": 35500,
+      "lower_limit_ft": 28500,
+      "raw_upper_limit": "FL355",
+      "raw_lower_limit": "FL285",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.89,
+            "lon": 0.7719444
+          },
+          {
+            "lat": 53.4822222,
+            "lon": 0.9525
+          },
+          {
+            "lat": 53.5416667,
+            "lon": 0.8458333
+          },
+          {
+            "lat": 53.5941667,
+            "lon": 0.4655556
+          },
+          {
+            "lat": 54.029637194,
+            "lon": 0.100156056
+          },
+          {
+            "lat": 54.030235889,
+            "lon": -0.830236528
+          },
+          {
+            "lat": 54.022196806,
+            "lon": -1.582286194
+          },
+          {
+            "lat": 53.944681583,
+            "lon": -1.503444056
+          },
+          {
+            "lat": 53.719877778,
+            "lon": -1.276733333
+          },
+          {
+            "lat": 53.31,
+            "lon": -0.9566667
+          },
+          {
+            "lat": 53.1116667,
+            "lon": -0.7741667
+          },
+          {
+            "lat": 53.0738889,
+            "lon": -0.7394444
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXHUW1",
+      "operational_stem": "EGPXHUW",
+      "name": "PRESTWICK HUMBER WEST_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 55.23474775,
+            "lon": 3.886031556
+          },
+          {
+            "lat": 54.963,
+            "lon": 3.2305
+          },
+          {
+            "lat": 54.028055556,
+            "lon": 0.455277778
+          },
+          {
+            "lat": 55.0,
+            "lon": -0.645557111
+          },
+          {
+            "lat": 55.099260528,
+            "lon": -0.760665639
+          },
+          {
+            "lat": 55.385,
+            "lon": 0.374444444
+          },
+          {
+            "lat": 55.429753083,
+            "lon": 3.765946056
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT10NOR2",
+      "operational_stem": "EGTT10NOR",
+      "name": "SWANWICK AC S10_2",
+      "local_type": "LAG EAST",
+      "airspace_class": "",
+      "upper_limit_ft": 35500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL355",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 54.028055556,
+            "lon": 0.455277778
+          },
+          {
+            "lat": 53.3838889,
+            "lon": 2.6683333
+          },
+          {
+            "lat": 53.303583917,
+            "lon": 2.733355306
+          },
+          {
+            "lat": 53.244747222,
+            "lon": 3.183961111
+          },
+          {
+            "lat": 53.174622222,
+            "lon": 3.366172222
+          },
+          {
+            "lat": 52.471950972,
+            "lon": 2.778681944
+          },
+          {
+            "lat": 52.4783333,
+            "lon": 2.5705556
+          },
+          {
+            "lat": 52.57,
+            "lon": 1.902777778
+          },
+          {
+            "lat": 52.419722222,
+            "lon": 1.471388889
+          },
+          {
+            "lat": 52.426177444,
+            "lon": 1.115912917
+          },
+          {
+            "lat": 52.432657222,
+            "lon": 0.67847125
+          },
+          {
+            "lat": 52.605,
+            "lon": 0.306111111
+          },
+          {
+            "lat": 53.059310444,
+            "lon": -0.726120472
+          },
+          {
+            "lat": 53.0738889,
+            "lon": -0.7394444
+          },
+          {
+            "lat": 52.89,
+            "lon": 0.7719444
+          },
+          {
+            "lat": 53.4822222,
+            "lon": 0.9525
+          },
+          {
+            "lat": 53.5416667,
+            "lon": 0.8458333
+          },
+          {
+            "lat": 53.5941667,
+            "lon": 0.4655556
+          },
+          {
+            "lat": 54.029637194,
+            "lon": 0.100156056
+          },
+          {
+            "lat": 54.028888889,
+            "lon": 0.246311111
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXTNT3",
+      "operational_stem": "EGPXTNT",
+      "name": "PRESTWICK TRENT_3",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 19500,
+      "lower_limit_ft": 13500,
+      "raw_upper_limit": "FL195",
+      "raw_lower_limit": "FL135",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.5497222,
+            "lon": -1.5069444
+          },
+          {
+            "lat": 52.756407306,
+            "lon": -0.927171611
+          },
+          {
+            "lat": 52.801704972,
+            "lon": -0.972332583
+          },
+          {
+            "lat": 52.668460556,
+            "lon": -1.546987472
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXIOM1",
+      "operational_stem": "EGPXIOM",
+      "name": "PRESTWICK ISLE OF MAN_1",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 53.794916444,
+            "lon": -5.18590525
+          },
+          {
+            "lat": 53.7713889,
+            "lon": -4.52
+          },
+          {
+            "lat": 53.871163056,
+            "lon": -4.404008889
+          },
+          {
+            "lat": 53.9052778,
+            "lon": -4.3641667
+          },
+          {
+            "lat": 53.9100556,
+            "lon": -4.1280167
+          },
+          {
+            "lat": 53.697313889,
+            "lon": -3.614725
+          },
+          {
+            "lat": 53.691024,
+            "lon": -3.459565389
+          },
+          {
+            "lat": 53.837936111,
+            "lon": -3.481902778
+          },
+          {
+            "lat": 53.887880556,
+            "lon": -3.489763889
+          },
+          {
+            "lat": 53.929991667,
+            "lon": -3.496405556
+          },
+          {
+            "lat": 53.999822889,
+            "lon": -3.509750111
+          },
+          {
+            "lat": 54.049166667,
+            "lon": -3.517777778
+          },
+          {
+            "lat": 54.25,
+            "lon": -3.551388889
+          },
+          {
+            "lat": 54.503054111,
+            "lon": -3.593055306
+          },
+          {
+            "lat": 54.0,
+            "lon": -4.6794444
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT23BRS5",
+      "operational_stem": "EGTT23BRS",
+      "name": "SWANWICK AC S23_5",
+      "local_type": "LAG WEST",
+      "airspace_class": "",
+      "upper_limit_ft": 21500,
+      "lower_limit_ft": 15500,
+      "raw_upper_limit": "FL215",
+      "raw_lower_limit": "FL155",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.653055556,
+            "lon": -1.441388889
+          },
+          {
+            "lat": 51.649280556,
+            "lon": -1.428402778
+          },
+          {
+            "lat": 51.623772222,
+            "lon": -1.350994444
+          },
+          {
+            "lat": 51.5923375,
+            "lon": -1.3508325
+          },
+          {
+            "lat": 51.600121361,
+            "lon": -1.4147155
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXTYN1",
+      "operational_stem": "EGPXTYN",
+      "name": "PRESTWICK TYNE_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 57.164444444,
+            "lon": -1.896388889
+          },
+          {
+            "lat": 56.601381667,
+            "lon": 3.608597778
+          },
+          {
+            "lat": 56.509722222,
+            "lon": 3.5
+          },
+          {
+            "lat": 55.854444444,
+            "lon": 3.5
+          },
+          {
+            "lat": 55.429753083,
+            "lon": 3.765946028
+          },
+          {
+            "lat": 55.385,
+            "lon": 0.3744444
+          },
+          {
+            "lat": 55.099260528,
+            "lon": -0.760665639
+          },
+          {
+            "lat": 55.45,
+            "lon": -1.173055556
+          },
+          {
+            "lat": 56.245555556,
+            "lon": -1.552222222
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT21HRL1",
+      "operational_stem": "EGTT21HRL",
+      "name": "SWANWICK AC S21_1",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 12500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL125",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.465,
+            "lon": -1.544444444
+          },
+          {
+            "lat": 50.5322222,
+            "lon": -1.7833333
+          },
+          {
+            "lat": 50.676423333,
+            "lon": -1.683761667
+          },
+          {
+            "lat": 50.829399167,
+            "lon": -1.577376389
+          },
+          {
+            "lat": 50.8244444,
+            "lon": -1.2872222
+          },
+          {
+            "lat": 50.6902139,
+            "lon": -1.3875944
+          },
+          {
+            "lat": 50.6166667,
+            "lon": -1.4390194
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT23BRS4",
+      "operational_stem": "EGTT23BRS",
+      "name": "SWANWICK AC S23_4",
+      "local_type": "LAG WEST",
+      "airspace_class": "",
+      "upper_limit_ft": 26500,
+      "lower_limit_ft": 11500,
+      "raw_upper_limit": "FL265",
+      "raw_lower_limit": "FL115",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.5923375,
+            "lon": -1.3508325
+          },
+          {
+            "lat": 51.422619028,
+            "lon": -1.349956222
+          },
+          {
+            "lat": 51.2713889,
+            "lon": -1.3491667
+          },
+          {
+            "lat": 51.230546722,
+            "lon": -1.36633525
+          },
+          {
+            "lat": 51.218427667,
+            "lon": -1.508660972
+          },
+          {
+            "lat": 51.3102778,
+            "lon": -1.4702778
+          },
+          {
+            "lat": 51.44,
+            "lon": -1.4925
+          },
+          {
+            "lat": 51.618471556,
+            "lon": -1.563929722
+          },
+          {
+            "lat": 51.611111111,
+            "lon": -1.503055556
+          },
+          {
+            "lat": 51.601944444,
+            "lon": -1.429722222
+          },
+          {
+            "lat": 51.600121361,
+            "lon": -1.4147155
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT09LND1",
+      "operational_stem": "EGTT09LND",
+      "name": "SWANWICK AC S09_1",
+      "local_type": "LAG WEST",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 48.8333333,
+            "lon": -8.0
+          },
+          {
+            "lat": 51.0,
+            "lon": -8.0
+          },
+          {
+            "lat": 51.665332889,
+            "lon": -6.783382
+          },
+          {
+            "lat": 51.650716139,
+            "lon": -6.594977278
+          },
+          {
+            "lat": 51.353969417,
+            "lon": -3.712276917
+          },
+          {
+            "lat": 50.462881944,
+            "lon": -3.879642028
+          },
+          {
+            "lat": 49.621838611,
+            "lon": -4.161352361
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT04LKS1",
+      "operational_stem": "EGTT04LKS",
+      "name": "SWANWICK AC S04_1",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 33500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL335",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 53.804722222,
+            "lon": -5.5
+          },
+          {
+            "lat": 53.196985556,
+            "lon": -5.5
+          },
+          {
+            "lat": 53.186507139,
+            "lon": -5.1493835
+          },
+          {
+            "lat": 52.928333333,
+            "lon": -4.246388889
+          },
+          {
+            "lat": 52.910053639,
+            "lon": -3.447180833
+          },
+          {
+            "lat": 52.696732611,
+            "lon": -2.629761056
+          },
+          {
+            "lat": 52.8461111,
+            "lon": -2.7580556
+          },
+          {
+            "lat": 53.174711417,
+            "lon": -2.099206722
+          },
+          {
+            "lat": 53.2069444,
+            "lon": -1.9788889
+          },
+          {
+            "lat": 53.0086111,
+            "lon": -1.7936111
+          },
+          {
+            "lat": 53.1713889,
+            "lon": -1.3452778
+          },
+          {
+            "lat": 53.141241722,
+            "lon": -1.053512667
+          },
+          {
+            "lat": 53.111666667,
+            "lon": -0.774166667
+          },
+          {
+            "lat": 53.31,
+            "lon": -0.956666667
+          },
+          {
+            "lat": 53.719877778,
+            "lon": -1.276733333
+          },
+          {
+            "lat": 53.944681583,
+            "lon": -1.503444056
+          },
+          {
+            "lat": 54.022196806,
+            "lon": -1.582286194
+          },
+          {
+            "lat": 54.021066417,
+            "lon": -1.662161444
+          },
+          {
+            "lat": 54.020103944,
+            "lon": -1.743185556
+          },
+          {
+            "lat": 54.019465722,
+            "lon": -1.977633
+          },
+          {
+            "lat": 54.018911833,
+            "lon": -2.018911833
+          },
+          {
+            "lat": 54.016111111,
+            "lon": -2.289655556
+          },
+          {
+            "lat": 54.0124,
+            "lon": -2.435752778
+          },
+          {
+            "lat": 54.002777778,
+            "lon": -2.808888889
+          },
+          {
+            "lat": 54.0,
+            "lon": -3.227081111
+          },
+          {
+            "lat": -357023.496645142,
+            "lon": 6011252.502836772
+          },
+          {
+            "lat": -388334.26478222036,
+            "lon": 6011232.786930439
+          },
+          {
+            "lat": 53.999822889,
+            "lon": -3.509750111
+          },
+          {
+            "lat": 53.929991667,
+            "lon": -3.496405556
+          },
+          {
+            "lat": 53.887880556,
+            "lon": -3.489763889
+          },
+          {
+            "lat": 53.837936111,
+            "lon": -3.481902778
+          },
+          {
+            "lat": 53.796247583,
+            "lon": -3.475546
+          },
+          {
+            "lat": 53.9100556,
+            "lon": -4.1280167
+          },
+          {
+            "lat": 53.9052778,
+            "lon": -4.3641667
+          },
+          {
+            "lat": 53.871163056,
+            "lon": -4.404008889
+          },
+          {
+            "lat": 53.7713889,
+            "lon": -4.52
+          },
+          {
+            "lat": 53.794916444,
+            "lon": -5.18590525
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT21HRL3",
+      "operational_stem": "EGTT21HRL",
+      "name": "SWANWICK AC S21_3",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 22500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL225",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.0,
+            "lon": -1.716944444
+          },
+          {
+            "lat": 50.0,
+            "lon": -2.0
+          },
+          {
+            "lat": 50.0,
+            "lon": -2.0
+          },
+          {
+            "lat": 50.465,
+            "lon": -1.5444444
+          },
+          {
+            "lat": 50.270911889,
+            "lon": -1.678466167
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT01LUW2",
+      "operational_stem": "EGTT01LUW",
+      "name": "SWANWICK AC S01_2",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 29500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL295",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.909195139,
+            "lon": 0.121068833
+          },
+          {
+            "lat": 50.558369444,
+            "lon": 0.571136111
+          },
+          {
+            "lat": 50.401339611,
+            "lon": 0.769785083
+          },
+          {
+            "lat": 50.0,
+            "lon": -0.25
+          },
+          {
+            "lat": 50.0,
+            "lon": -0.25
+          },
+          {
+            "lat": 50.0,
+            "lon": -0.532819528
+          },
+          {
+            "lat": 50.0,
+            "lon": -0.532819528
+          },
+          {
+            "lat": 50.4991472,
+            "lon": -0.5359028
+          },
+          {
+            "lat": 50.6166667,
+            "lon": -0.6605556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXHUN1",
+      "operational_stem": "EGPXHUN",
+      "name": "PRESTWICK HEBRIDES HIGH_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 25500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL255",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 61.0,
+            "lon": -7.0
+          },
+          {
+            "lat": 60.666666667,
+            "lon": -10.0
+          },
+          {
+            "lat": 59.3333333,
+            "lon": -10.0
+          },
+          {
+            "lat": 58.887222222,
+            "lon": -8.266111111
+          },
+          {
+            "lat": 58.283471083,
+            "lon": -7.023234861
+          },
+          {
+            "lat": 57.658211472,
+            "lon": -6.271990889
+          },
+          {
+            "lat": 57.442005278,
+            "lon": -4.187671639
+          },
+          {
+            "lat": 57.529722222,
+            "lon": -4.200833333
+          },
+          {
+            "lat": 59.2772222,
+            "lon": -4.5
+          },
+          {
+            "lat": 61.0,
+            "lon": -5.5
+          },
+          {
+            "lat": 61.0,
+            "lon": -5.5
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXTLS2",
+      "operational_stem": "EGPXTLS",
+      "name": "PRESTWICK TALLA SOUTH_2",
+      "local_type": "PCLA",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 54.25,
+            "lon": -2.5572222
+          },
+          {
+            "lat": 54.25,
+            "lon": -2.166171667
+          },
+          {
+            "lat": 54.25,
+            "lon": -2.166171667
+          },
+          {
+            "lat": 54.9066667,
+            "lon": -2.4027778
+          },
+          {
+            "lat": 55.208244806,
+            "lon": -2.505195583
+          },
+          {
+            "lat": 55.149444444,
+            "lon": -3.0
+          },
+          {
+            "lat": 55.094049889,
+            "lon": -3.199467
+          },
+          {
+            "lat": 55.1844444,
+            "lon": -3.6447222
+          },
+          {
+            "lat": 55.0172222,
+            "lon": -3.4872222
+          },
+          {
+            "lat": 55.0,
+            "lon": -3.4697222
+          },
+          {
+            "lat": 54.8544444,
+            "lon": -3.3330556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT02LUE1",
+      "operational_stem": "EGTT02LUE",
+      "name": "SWANWICK AC S02_1",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 30500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL305",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.0,
+            "lon": -1.2072222
+          },
+          {
+            "lat": 52.088723778,
+            "lon": -0.999012
+          },
+          {
+            "lat": 52.1008333,
+            "lon": -0.9705556
+          },
+          {
+            "lat": 52.1609083,
+            "lon": -0.8283667
+          },
+          {
+            "lat": 52.0799,
+            "lon": -0.6373972
+          },
+          {
+            "lat": 51.9091139,
+            "lon": -0.2401778
+          },
+          {
+            "lat": 51.9389611,
+            "lon": -0.1298667
+          },
+          {
+            "lat": 52.0411111,
+            "lon": 0.2566667
+          },
+          {
+            "lat": 51.7380139,
+            "lon": 0.6018389
+          },
+          {
+            "lat": 51.4494444,
+            "lon": 0.9252778
+          },
+          {
+            "lat": 51.451163056,
+            "lon": 0.799462028
+          },
+          {
+            "lat": 51.0181,
+            "lon": 1.3088222
+          },
+          {
+            "lat": 50.904524222,
+            "lon": 1.466666667
+          },
+          {
+            "lat": 50.7122222,
+            "lon": 1.7347222
+          },
+          {
+            "lat": 50.601666667,
+            "lon": 1.538336111
+          },
+          {
+            "lat": 50.662194444,
+            "lon": 1.454758333
+          },
+          {
+            "lat": 50.9250778,
+            "lon": 1.0867111
+          },
+          {
+            "lat": 50.949020361,
+            "lon": 1.032203583
+          },
+          {
+            "lat": 50.9784139,
+            "lon": 0.9651306
+          },
+          {
+            "lat": 51.0437667,
+            "lon": 0.8153861
+          },
+          {
+            "lat": 50.984473056,
+            "lon": 0.02338575
+          },
+          {
+            "lat": 51.148055556,
+            "lon": -0.190277778
+          },
+          {
+            "lat": 51.845641667,
+            "lon": -0.954225
+          },
+          {
+            "lat": 51.8530556,
+            "lon": -0.9625
+          },
+          {
+            "lat": 51.9058333,
+            "lon": -1.0491667
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT25LMW2",
+      "operational_stem": "EGTT25LMW",
+      "name": "SWANWICK AC S25_2",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 21500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL215",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.1480556,
+            "lon": -0.1902778
+          },
+          {
+            "lat": 50.8710306,
+            "lon": -0.6453611
+          },
+          {
+            "lat": 50.9272222,
+            "lon": -0.9316667
+          },
+          {
+            "lat": 51.1880556,
+            "lon": -1.11
+          },
+          {
+            "lat": 51.230546722,
+            "lon": -1.36633525
+          },
+          {
+            "lat": 51.2713889,
+            "lon": -1.3491667
+          },
+          {
+            "lat": 51.422619028,
+            "lon": -1.349956222
+          },
+          {
+            "lat": 51.5923375,
+            "lon": -1.3508325
+          },
+          {
+            "lat": 51.600121361,
+            "lon": -1.4147155
+          },
+          {
+            "lat": 51.653055556,
+            "lon": -1.441388889
+          },
+          {
+            "lat": 51.662447139,
+            "lon": -1.446184361
+          },
+          {
+            "lat": 51.7219444,
+            "lon": -1.4769444
+          },
+          {
+            "lat": 51.9058333,
+            "lon": -1.0491667
+          },
+          {
+            "lat": 51.853055556,
+            "lon": -0.9625
+          },
+          {
+            "lat": 51.8456417,
+            "lon": -0.954225
+          },
+          {
+            "lat": 51.218872694,
+            "lon": -0.266527611
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT01LUW1",
+      "operational_stem": "EGTT01LUW",
+      "name": "SWANWICK AC S01_1",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 30500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL305",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.1741667,
+            "lon": -2.0
+          },
+          {
+            "lat": 51.218872694,
+            "lon": -0.266527611
+          },
+          {
+            "lat": 51.148055556,
+            "lon": -0.190277778
+          },
+          {
+            "lat": 50.984473056,
+            "lon": 0.02338575
+          },
+          {
+            "lat": 50.909195139,
+            "lon": 0.121068833
+          },
+          {
+            "lat": 50.6166667,
+            "lon": -0.6605556
+          },
+          {
+            "lat": 50.6980389,
+            "lon": -0.7472222
+          },
+          {
+            "lat": 50.694133972,
+            "lon": -1.051960972
+          },
+          {
+            "lat": 50.690213889,
+            "lon": -1.387594444
+          },
+          {
+            "lat": 50.676423333,
+            "lon": -1.683761667
+          },
+          {
+            "lat": 50.673360944,
+            "lon": -2.0
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXCNS1",
+      "operational_stem": "EGPXCNS",
+      "name": "PRESTWICK CENTRAL SOUTH_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 25500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL255",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 56.585,
+            "lon": -10.0
+          },
+          {
+            "lat": 57.3333333,
+            "lon": -10.0
+          },
+          {
+            "lat": 56.267421222,
+            "lon": -5.593941472
+          },
+          {
+            "lat": 55.947387694,
+            "lon": -5.445275556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT12CLE3",
+      "operational_stem": "EGTT12CLE",
+      "name": "SWANWICK AC S12_3",
+      "local_type": "LAG EAST",
+      "airspace_class": "",
+      "upper_limit_ft": 27500,
+      "lower_limit_ft": 21500,
+      "raw_upper_limit": "FL275",
+      "raw_lower_limit": "FL215",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.938611111,
+            "lon": 1.850555556
+          },
+          {
+            "lat": 51.8075,
+            "lon": 1.611944444
+          },
+          {
+            "lat": 51.869731917,
+            "lon": 1.464781861
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXCNN1",
+      "operational_stem": "EGPXCNN",
+      "name": "PRESTWICK CENTRAL NORTH_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 25500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL255",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 58.6666667,
+            "lon": -10.0
+          },
+          {
+            "lat": 59.3333333,
+            "lon": -10.0
+          },
+          {
+            "lat": 58.887222222,
+            "lon": -8.266111111
+          },
+          {
+            "lat": 58.283471083,
+            "lon": -7.023234861
+          },
+          {
+            "lat": 57.658211472,
+            "lon": -6.271990889
+          },
+          {
+            "lat": 57.252575667,
+            "lon": -6.068226
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT17LYD3",
+      "operational_stem": "EGTT17LYD",
+      "name": "SWANWICK AC S17_3",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.7052083,
+            "lon": 0.9613806
+          },
+          {
+            "lat": 50.7713861,
+            "lon": 0.9805361
+          },
+          {
+            "lat": 50.984473056,
+            "lon": 0.02338575
+          },
+          {
+            "lat": 50.909195139,
+            "lon": 0.121068833
+          },
+          {
+            "lat": 50.5583694,
+            "lon": 0.5711361
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT28DTN2",
+      "operational_stem": "EGTT28DTN",
+      "name": "SWANWICK AC S28_2",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 29500,
+      "lower_limit_ft": 21500,
+      "raw_upper_limit": "FL295",
+      "raw_lower_limit": "FL215",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.442347222,
+            "lon": -0.617102778
+          },
+          {
+            "lat": 52.441919,
+            "lon": -0.458124444
+          },
+          {
+            "lat": 52.439258111,
+            "lon": 0.031409611
+          },
+          {
+            "lat": 52.437616361,
+            "lon": 0.230296167
+          },
+          {
+            "lat": 52.3183333,
+            "lon": -0.0622222
+          },
+          {
+            "lat": 52.184446917,
+            "lon": 0.092394861
+          },
+          {
+            "lat": 52.184450167,
+            "lon": -0.036346472
+          },
+          {
+            "lat": 51.9389611,
+            "lon": -0.1298667
+          },
+          {
+            "lat": 51.9091139,
+            "lon": -0.2401778
+          },
+          {
+            "lat": 51.8005556,
+            "lon": -0.6411111
+          },
+          {
+            "lat": 51.897222222,
+            "lon": -0.760555556
+          },
+          {
+            "lat": 51.9833778,
+            "lon": -0.8675028
+          },
+          {
+            "lat": 52.0799,
+            "lon": -0.637397194
+          },
+          {
+            "lat": 52.190555611,
+            "lon": -0.372222194
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXMOL1",
+      "operational_stem": "EGPXMOL",
+      "name": "PRESTWICK MORAY LOW_1",
+      "local_type": "PCLA",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 61.0,
+            "lon": -5.5
+          },
+          {
+            "lat": 61.0,
+            "lon": 0.0
+          },
+          {
+            "lat": 61.0,
+            "lon": 0.0
+          },
+          {
+            "lat": 60.0,
+            "lon": 0.0
+          },
+          {
+            "lat": 57.0,
+            "lon": 5.0
+          },
+          {
+            "lat": 56.4172222,
+            "lon": 5.0
+          },
+          {
+            "lat": 57.1958333,
+            "lon": -2.3041667
+          },
+          {
+            "lat": 57.393611722,
+            "lon": -4.234451194
+          },
+          {
+            "lat": 57.529060667,
+            "lon": -4.200940722
+          },
+          {
+            "lat": 57.913664111,
+            "lon": -4.534442611
+          },
+          {
+            "lat": 58.02654575,
+            "lon": -4.291309417
+          },
+          {
+            "lat": 59.2772222,
+            "lon": -4.5
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT12CLE1",
+      "operational_stem": "EGTT12CLE",
+      "name": "SWANWICK AC S12_1",
+      "local_type": "LAG EAST",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 21500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL215",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.184446917,
+            "lon": 0.092394861
+          },
+          {
+            "lat": 52.318333333,
+            "lon": -0.062222222
+          },
+          {
+            "lat": 52.437616361,
+            "lon": 0.230296167
+          },
+          {
+            "lat": 52.432657222,
+            "lon": 0.67847125
+          },
+          {
+            "lat": 52.426177444,
+            "lon": 1.115912917
+          },
+          {
+            "lat": 52.419722222,
+            "lon": 1.471388889
+          },
+          {
+            "lat": 52.57,
+            "lon": 1.902777778
+          },
+          {
+            "lat": 52.478333333,
+            "lon": 2.570555556
+          },
+          {
+            "lat": 52.471950972,
+            "lon": 2.778681944
+          },
+          {
+            "lat": 51.950553167,
+            "lon": 2.356247
+          },
+          {
+            "lat": 51.938611111,
+            "lon": 1.850555556
+          },
+          {
+            "lat": 51.869731917,
+            "lon": 1.464781861
+          },
+          {
+            "lat": 52.120753056,
+            "lon": 0.862457167
+          },
+          {
+            "lat": 52.144266667,
+            "lon": 0.846311111
+          },
+          {
+            "lat": 52.205833333,
+            "lon": 0.805277778
+          },
+          {
+            "lat": 52.184444444,
+            "lon": 0.545
+          },
+          {
+            "lat": 52.184634528,
+            "lon": 0.236536472
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXSTF1",
+      "operational_stem": "EGPXSTF",
+      "name": "PRESTWICK STAFA_1",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 19500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL195",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.283925,
+            "lon": -2.2142639
+          },
+          {
+            "lat": 52.5480556,
+            "lon": -2.5030556
+          },
+          {
+            "lat": 52.697119833,
+            "lon": -2.630092306
+          },
+          {
+            "lat": 52.846111111,
+            "lon": -2.758055556
+          },
+          {
+            "lat": 53.0016667,
+            "lon": -2.7511111
+          },
+          {
+            "lat": 53.3569444,
+            "lon": -2.2622222
+          },
+          {
+            "lat": 52.8047222,
+            "lon": -1.7730556
+          },
+          {
+            "lat": 52.7466667,
+            "lon": -1.7194444
+          },
+          {
+            "lat": 52.5497222,
+            "lon": -1.5069444
+          },
+          {
+            "lat": 52.401666889,
+            "lon": -1.88083275
+          },
+          {
+            "lat": 52.287728056,
+            "lon": -2.168729806
+          },
+          {
+            "lat": 52.3009028,
+            "lon": -2.1877528
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXIOM3",
+      "operational_stem": "EGPXIOM",
+      "name": "PRESTWICK ISLE OF MAN_3",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 28500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL285",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 53.196985556,
+            "lon": -5.5
+          },
+          {
+            "lat": 53.186507139,
+            "lon": -5.1493835
+          },
+          {
+            "lat": 52.928333333,
+            "lon": -4.246388889
+          },
+          {
+            "lat": 52.910076972,
+            "lon": -3.448069889
+          },
+          {
+            "lat": 53.207358222,
+            "lon": -3.426656917
+          },
+          {
+            "lat": 53.3883333,
+            "lon": -3.4136111
+          },
+          {
+            "lat": 53.691024,
+            "lon": -3.459565389
+          },
+          {
+            "lat": 53.697313889,
+            "lon": -3.614725
+          },
+          {
+            "lat": 53.9100556,
+            "lon": -4.1280167
+          },
+          {
+            "lat": 53.9052778,
+            "lon": -4.3641667
+          },
+          {
+            "lat": 53.871163056,
+            "lon": -4.404008889
+          },
+          {
+            "lat": 53.7713889,
+            "lon": -4.52
+          },
+          {
+            "lat": 53.794916444,
+            "lon": -5.18590525
+          },
+          {
+            "lat": 53.804722222,
+            "lon": -5.5
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT22HRM6",
+      "operational_stem": "EGTT22HRM",
+      "name": "SWANWICK AC S22_6",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 34500,
+      "lower_limit_ft": 22500,
+      "raw_upper_limit": "FL345",
+      "raw_lower_limit": "FL225",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.0,
+            "lon": -2.0
+          },
+          {
+            "lat": 50.465,
+            "lon": -1.5444444
+          },
+          {
+            "lat": 50.270911889,
+            "lon": -1.678466167
+          },
+          {
+            "lat": 50.0,
+            "lon": -1.7169444
+          },
+          {
+            "lat": 50.0,
+            "lon": -1.7169444
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT17LYD2",
+      "operational_stem": "EGTT17LYD",
+      "name": "SWANWICK AC S17_2",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 35500,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL355",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.7713861,
+            "lon": 0.9805361
+          },
+          {
+            "lat": 50.949020361,
+            "lon": 1.032203583
+          },
+          {
+            "lat": 50.9784139,
+            "lon": 0.9651306
+          },
+          {
+            "lat": 51.0437667,
+            "lon": 0.8153861
+          },
+          {
+            "lat": 50.984473056,
+            "lon": 0.02338575
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT20HRW1",
+      "operational_stem": "EGTT20HRW",
+      "name": "SWANWICK AC S20_1",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.620095278,
+            "lon": -2.291911944
+          },
+          {
+            "lat": 50.663666667,
+            "lon": -2.516047222
+          },
+          {
+            "lat": 50.7497222,
+            "lon": -2.5186111
+          },
+          {
+            "lat": 50.829785278,
+            "lon": -2.554760833
+          },
+          {
+            "lat": 50.9286111,
+            "lon": -2.0
+          },
+          {
+            "lat": 51.2575,
+            "lon": -2.0
+          },
+          {
+            "lat": 51.2105556,
+            "lon": -1.6
+          },
+          {
+            "lat": 51.230546722,
+            "lon": -1.36633525
+          },
+          {
+            "lat": 51.071111111,
+            "lon": -1.433055556
+          },
+          {
+            "lat": 51.023055556,
+            "lon": -1.453055556
+          },
+          {
+            "lat": 50.983055556,
+            "lon": -1.469722222
+          },
+          {
+            "lat": 50.92,
+            "lon": -1.5130556
+          },
+          {
+            "lat": 50.829399167,
+            "lon": -1.577376389
+          },
+          {
+            "lat": 50.676423333,
+            "lon": -1.683761667
+          },
+          {
+            "lat": 50.670117222,
+            "lon": -2.266230833
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT23BRS2",
+      "operational_stem": "EGTT23BRS",
+      "name": "SWANWICK AC S23_2",
+      "local_type": "LAG WEST",
+      "airspace_class": "",
+      "upper_limit_ft": 26500,
+      "lower_limit_ft": 21500,
+      "raw_upper_limit": "FL265",
+      "raw_lower_limit": "FL215",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.797530167,
+            "lon": -1.693246278
+          },
+          {
+            "lat": 51.785065833,
+            "lon": -1.644934833
+          },
+          {
+            "lat": 51.733958694,
+            "lon": -1.490779222
+          },
+          {
+            "lat": 51.721944444,
+            "lon": -1.476944444
+          },
+          {
+            "lat": 51.662447139,
+            "lon": -1.446184361
+          },
+          {
+            "lat": 51.715997167,
+            "lon": -1.607229778
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT05BCN3",
+      "operational_stem": "EGTT05BCN",
+      "name": "SWANWICK AC S05_3",
+      "local_type": "LAG WEST",
+      "airspace_class": "",
+      "upper_limit_ft": 33500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL335",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.910053639,
+            "lon": -3.447180833
+          },
+          {
+            "lat": 52.906393583,
+            "lon": -3.310726611
+          },
+          {
+            "lat": 52.8925,
+            "lon": -2.837222222
+          },
+          {
+            "lat": 52.846111111,
+            "lon": -2.758055556
+          },
+          {
+            "lat": 52.696732611,
+            "lon": -2.629761056
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXTLS1",
+      "operational_stem": "EGPXTLS",
+      "name": "PRESTWICK TALLA SOUTH_1",
+      "local_type": "PCLA",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 55.7111111,
+            "lon": -4.1530556
+          },
+          {
+            "lat": 55.8163889,
+            "lon": -4.0213889
+          },
+          {
+            "lat": 55.893048083,
+            "lon": -2.825404
+          },
+          {
+            "lat": 55.6347222,
+            "lon": -2.8530556
+          },
+          {
+            "lat": 55.435,
+            "lon": -2.6152778
+          },
+          {
+            "lat": 55.352921417,
+            "lon": -2.3611665
+          },
+          {
+            "lat": 55.208244806,
+            "lon": -2.505195583
+          },
+          {
+            "lat": 55.149444444,
+            "lon": -3.0
+          },
+          {
+            "lat": 55.094049889,
+            "lon": -3.199467
+          },
+          {
+            "lat": 55.1844444,
+            "lon": -3.6447222
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT20HRW5",
+      "operational_stem": "EGTT20HRW",
+      "name": "SWANWICK AC S20_5",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 12500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL125",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.465,
+            "lon": -1.5444444
+          },
+          {
+            "lat": 50.5322222,
+            "lon": -1.7833333
+          },
+          {
+            "lat": 50.676423333,
+            "lon": -1.683761667
+          },
+          {
+            "lat": 50.6902139,
+            "lon": -1.3875944
+          },
+          {
+            "lat": 50.6166667,
+            "lon": -1.4390194
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT26LME3",
+      "operational_stem": "EGTT26LME",
+      "name": "SWANWICK AC S26_3",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 27500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL275",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.4541667,
+            "lon": 0.55
+          },
+          {
+            "lat": 51.1426583,
+            "lon": 0.5871694
+          },
+          {
+            "lat": 51.0437667,
+            "lon": 0.8153861
+          },
+          {
+            "lat": 50.9784139,
+            "lon": 0.9651306
+          },
+          {
+            "lat": 51.0181,
+            "lon": 1.3088222
+          },
+          {
+            "lat": 51.451163056,
+            "lon": 0.799462028
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT16DVR1",
+      "operational_stem": "EGTT16DVR",
+      "name": "SWANWICK AC S16_1",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 27500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL275",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.9250778,
+            "lon": 1.0867111
+          },
+          {
+            "lat": 50.904524222,
+            "lon": 1.466666667
+          },
+          {
+            "lat": 51.0181,
+            "lon": 1.3088222
+          },
+          {
+            "lat": 50.9784139,
+            "lon": 0.9651306
+          },
+          {
+            "lat": 50.949020361,
+            "lon": 1.032203583
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPX29G2",
+      "operational_stem": "EGPX29G",
+      "name": "PRESTWICK S29_2",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 54.25,
+            "lon": -2.166171667
+          },
+          {
+            "lat": 54.019015806,
+            "lon": -2.011243861
+          },
+          {
+            "lat": 54.018911833,
+            "lon": -2.018911833
+          },
+          {
+            "lat": 54.016111111,
+            "lon": -2.289655556
+          },
+          {
+            "lat": 54.0124,
+            "lon": -2.435752778
+          },
+          {
+            "lat": 54.002777778,
+            "lon": -2.808888889
+          },
+          {
+            "lat": 54.0,
+            "lon": -3.227081111
+          },
+          {
+            "lat": -357023.496645142,
+            "lon": 6011252.502836772
+          },
+          {
+            "lat": -388334.26478222036,
+            "lon": 6011232.774573976
+          },
+          {
+            "lat": 53.999822778,
+            "lon": -3.509750111
+          },
+          {
+            "lat": 54.049166667,
+            "lon": -3.517777778
+          },
+          {
+            "lat": 54.25,
+            "lon": -3.551388889
+          },
+          {
+            "lat": 54.25,
+            "lon": -3.551388889
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT05BCN1",
+      "operational_stem": "EGTT05BCN",
+      "name": "SWANWICK AC S05_1",
+      "local_type": "LAG WEST",
+      "airspace_class": "",
+      "upper_limit_ft": 35500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL355",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.654549472,
+            "lon": -3.548679889
+          },
+          {
+            "lat": 52.912509194,
+            "lon": -3.542193056
+          },
+          {
+            "lat": 52.910053639,
+            "lon": -3.447180833
+          },
+          {
+            "lat": 52.696732611,
+            "lon": -2.629761056
+          },
+          {
+            "lat": 52.5480556,
+            "lon": -2.5030556
+          },
+          {
+            "lat": 52.283924139,
+            "lon": -2.214264667
+          },
+          {
+            "lat": 52.090643333,
+            "lon": -2.514001222
+          },
+          {
+            "lat": 52.037436944,
+            "lon": -2.614692222
+          },
+          {
+            "lat": 52.000277778,
+            "lon": -2.783333333
+          },
+          {
+            "lat": 52.000277778,
+            "lon": -3.276388889
+          },
+          {
+            "lat": 52.003902361,
+            "lon": -3.593280556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT06BHD1",
+      "operational_stem": "EGTT06BHD",
+      "name": "SWANWICK AC S06_1",
+      "local_type": "LAG WEST",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.462881944,
+            "lon": -3.879642028
+          },
+          {
+            "lat": 51.353969417,
+            "lon": -3.712276917
+          },
+          {
+            "lat": 51.345521028,
+            "lon": -3.626907139
+          },
+          {
+            "lat": 51.2575,
+            "lon": -2.0
+          },
+          {
+            "lat": 51.1741667,
+            "lon": -2.0
+          },
+          {
+            "lat": 50.9286111,
+            "lon": -2.0
+          },
+          {
+            "lat": 50.829785278,
+            "lon": -2.554760833
+          },
+          {
+            "lat": 50.749722222,
+            "lon": -2.518611111
+          },
+          {
+            "lat": 50.663666667,
+            "lon": -2.516047222
+          },
+          {
+            "lat": 50.620095278,
+            "lon": -2.291911944
+          },
+          {
+            "lat": 50.295794444,
+            "lon": -2.457020278
+          },
+          {
+            "lat": 49.916094444,
+            "lon": -2.503080556
+          },
+          {
+            "lat": 49.621838611,
+            "lon": -4.161352361
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT18SFD3",
+      "operational_stem": "EGTT18SFD",
+      "name": "SWANWICK AC S18_3",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 29500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL295",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.4991472,
+            "lon": -0.5359028
+          },
+          {
+            "lat": 50.4369833,
+            "lon": 0.2521944
+          },
+          {
+            "lat": 50.5583694,
+            "lon": 0.5711361
+          },
+          {
+            "lat": 50.401339639,
+            "lon": 0.769785083
+          },
+          {
+            "lat": 50.0,
+            "lon": -0.25
+          },
+          {
+            "lat": 50.0,
+            "lon": -0.25
+          },
+          {
+            "lat": 50.0,
+            "lon": -0.5328194
+          },
+          {
+            "lat": 50.0,
+            "lon": -0.5328194
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT23BRS1",
+      "operational_stem": "EGTT23BRS",
+      "name": "SWANWICK AC S23_1",
+      "local_type": "LAG WEST",
+      "airspace_class": "",
+      "upper_limit_ft": 26500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL265",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.353969417,
+            "lon": -3.712276917
+          },
+          {
+            "lat": 51.938314778,
+            "lon": -3.597704278
+          },
+          {
+            "lat": 52.003902361,
+            "lon": -3.593280556
+          },
+          {
+            "lat": 52.0002778,
+            "lon": -3.2763889
+          },
+          {
+            "lat": 52.000277778,
+            "lon": -2.783333333
+          },
+          {
+            "lat": 52.037436944,
+            "lon": -2.614692222
+          },
+          {
+            "lat": 52.090643333,
+            "lon": -2.514001222
+          },
+          {
+            "lat": 52.283924139,
+            "lon": -2.214264667
+          },
+          {
+            "lat": 52.154481722,
+            "lon": -2.074269889
+          },
+          {
+            "lat": 51.994779972,
+            "lon": -1.902882694
+          },
+          {
+            "lat": 51.797530167,
+            "lon": -1.693246278
+          },
+          {
+            "lat": 51.703055556,
+            "lon": -1.593611111
+          },
+          {
+            "lat": 51.681944444,
+            "lon": -1.582777778
+          },
+          {
+            "lat": 51.618471556,
+            "lon": -1.563929722
+          },
+          {
+            "lat": 51.44,
+            "lon": -1.4925
+          },
+          {
+            "lat": 51.310277778,
+            "lon": -1.470277778
+          },
+          {
+            "lat": 51.218427667,
+            "lon": -1.508660972
+          },
+          {
+            "lat": 51.210555556,
+            "lon": -1.6
+          },
+          {
+            "lat": 51.2575,
+            "lon": -2.0
+          },
+          {
+            "lat": 51.345521028,
+            "lon": -3.626907139
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXSOL1",
+      "operational_stem": "EGPXSOL",
+      "name": "PRESTWICK SOLWAY_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 35500,
+      "lower_limit_ft": 25500,
+      "raw_upper_limit": "FL355",
+      "raw_lower_limit": "FL255",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 55.68414625,
+            "lon": -5.324883833
+          },
+          {
+            "lat": 55.598333333,
+            "lon": -3.496085861
+          },
+          {
+            "lat": 55.431118472,
+            "lon": -3.468906861
+          },
+          {
+            "lat": 54.986481167,
+            "lon": -2.550928444
+          },
+          {
+            "lat": 54.019984028,
+            "lon": -1.803234889
+          },
+          {
+            "lat": 54.019465722,
+            "lon": -1.977633
+          },
+          {
+            "lat": 54.018911833,
+            "lon": -2.018911833
+          },
+          {
+            "lat": 54.016111111,
+            "lon": -2.289655556
+          },
+          {
+            "lat": 54.0124,
+            "lon": -2.435752778
+          },
+          {
+            "lat": 54.002777778,
+            "lon": -2.808888889
+          },
+          {
+            "lat": 54.0,
+            "lon": -3.227081111
+          },
+          {
+            "lat": -357023.496645142,
+            "lon": 6011252.502836772
+          },
+          {
+            "lat": -372738.3715688375,
+            "lon": 6011251.850393238
+          },
+          {
+            "lat": 53.999994139,
+            "lon": -3.368963083
+          },
+          {
+            "lat": 55.163321222,
+            "lon": -5.078001306
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT19HRE4",
+      "operational_stem": "EGTT19HRE",
+      "name": "SWANWICK AC S19_4",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 34500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL345",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.6902139,
+            "lon": -1.3875944
+          },
+          {
+            "lat": 50.694133972,
+            "lon": -1.051960972
+          },
+          {
+            "lat": 50.616708333,
+            "lon": -1.064188889
+          },
+          {
+            "lat": 50.0,
+            "lon": -1.1580972
+          },
+          {
+            "lat": 50.0,
+            "lon": -1.1580972
+          },
+          {
+            "lat": 50.0,
+            "lon": -2.0
+          },
+          {
+            "lat": 50.0,
+            "lon": -2.0
+          },
+          {
+            "lat": 50.465,
+            "lon": -1.5444444
+          },
+          {
+            "lat": 50.6166667,
+            "lon": -1.4390194
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT22HRM7",
+      "operational_stem": "EGTT22HRM",
+      "name": "SWANWICK AC S22_7",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 17500,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "FL175",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.883541667,
+            "lon": -1.248822611
+          },
+          {
+            "lat": 50.92,
+            "lon": -0.9855556
+          },
+          {
+            "lat": 50.817376389,
+            "lon": -1.015811528
+          },
+          {
+            "lat": 50.824444444,
+            "lon": -1.287222222
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTTDTS2",
+      "operational_stem": "EGTTDTS",
+      "name": "SWANWICK AC S27 S32_2",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.697119833,
+            "lon": -2.630092306
+          },
+          {
+            "lat": 53.0086111,
+            "lon": -1.7936111
+          },
+          {
+            "lat": 52.100833306,
+            "lon": -0.970555611
+          },
+          {
+            "lat": 52.088723778,
+            "lon": -0.999012
+          },
+          {
+            "lat": 52.180141667,
+            "lon": -1.113788889
+          },
+          {
+            "lat": 52.438303472,
+            "lon": -1.387576389
+          },
+          {
+            "lat": 52.162811667,
+            "lon": -2.083248944
+          },
+          {
+            "lat": 52.2735722,
+            "lon": -2.2030306
+          },
+          {
+            "lat": 52.5480556,
+            "lon": -2.5030556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXRAW1",
+      "operational_stem": "EGPXRAW",
+      "name": "PRESTWICK RATHLIN WEST_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 25500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL255",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 54.9263889,
+            "lon": -5.285
+          },
+          {
+            "lat": 54.9541667,
+            "lon": -5.2583333
+          },
+          {
+            "lat": 55.1305556,
+            "lon": -5.1063889
+          },
+          {
+            "lat": 55.163321222,
+            "lon": -5.078001306
+          },
+          {
+            "lat": 55.68414625,
+            "lon": -5.324883833
+          },
+          {
+            "lat": 55.947387694,
+            "lon": -5.445275556
+          },
+          {
+            "lat": 56.585,
+            "lon": -10.0
+          },
+          {
+            "lat": 54.719930556,
+            "lon": -10.0
+          },
+          {
+            "lat": 54.649370583,
+            "lon": -9.555563667
+          },
+          {
+            "lat": 54.416666667,
+            "lon": -8.166666667
+          },
+          {
+            "lat": 54.055336306,
+            "lon": -6.202608944
+          },
+          {
+            "lat": 54.6405556,
+            "lon": -5.7186111
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT20HRW3",
+      "operational_stem": "EGTT20HRW",
+      "name": "SWANWICK AC S20_3",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 17500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL175",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.1880556,
+            "lon": -1.11
+          },
+          {
+            "lat": 50.927222222,
+            "lon": -0.931666667
+          },
+          {
+            "lat": 50.92,
+            "lon": -0.9855556
+          },
+          {
+            "lat": 50.883541667,
+            "lon": -1.248822611
+          },
+          {
+            "lat": 50.9277889,
+            "lon": -1.2200028
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXTNT1",
+      "operational_stem": "EGPXTNT",
+      "name": "PRESTWICK TRENT_1",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 19500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL195",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 53.3569444,
+            "lon": -2.2622222
+          },
+          {
+            "lat": 53.3988889,
+            "lon": -1.9986111
+          },
+          {
+            "lat": 53.356672361,
+            "lon": -1.534783528
+          },
+          {
+            "lat": 53.334109444,
+            "lon": -1.511781667
+          },
+          {
+            "lat": 53.308146944,
+            "lon": -1.485084306
+          },
+          {
+            "lat": 53.1713889,
+            "lon": -1.3452778
+          },
+          {
+            "lat": 52.836111139,
+            "lon": -1.006709361
+          },
+          {
+            "lat": 52.835749361,
+            "lon": -1.372609611
+          },
+          {
+            "lat": 52.835288889,
+            "lon": -1.518969444
+          },
+          {
+            "lat": 52.668460556,
+            "lon": -1.546987472
+          },
+          {
+            "lat": 52.5497222,
+            "lon": -1.5069444
+          },
+          {
+            "lat": 52.7466667,
+            "lon": -1.7194444
+          },
+          {
+            "lat": 52.8047222,
+            "lon": -1.7730556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXRAE2",
+      "operational_stem": "EGPXRAE",
+      "name": "PRESTWICK RATHLIN EAST_2",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 28500,
+      "lower_limit_ft": 25500,
+      "raw_upper_limit": "FL285",
+      "raw_lower_limit": "FL255",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 53.910055556,
+            "lon": -4.128016667
+          },
+          {
+            "lat": 53.796247583,
+            "lon": -3.475546
+          },
+          {
+            "lat": 53.691024,
+            "lon": -3.459565389
+          },
+          {
+            "lat": 53.697313889,
+            "lon": -3.614725
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT05BCN2",
+      "operational_stem": "EGTT05BCN",
+      "name": "SWANWICK AC S05_2",
+      "local_type": "LAG WEST",
+      "airspace_class": "",
+      "upper_limit_ft": 35500,
+      "lower_limit_ft": 26500,
+      "raw_upper_limit": "FL355",
+      "raw_lower_limit": "FL265",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.353969417,
+            "lon": -3.712276917
+          },
+          {
+            "lat": 51.938314778,
+            "lon": -3.597704278
+          },
+          {
+            "lat": 52.003902361,
+            "lon": -3.593280556
+          },
+          {
+            "lat": 52.0002778,
+            "lon": -3.2763889
+          },
+          {
+            "lat": 52.000277778,
+            "lon": -2.783333333
+          },
+          {
+            "lat": 52.037436944,
+            "lon": -2.614692222
+          },
+          {
+            "lat": 52.090643333,
+            "lon": -2.514001222
+          },
+          {
+            "lat": 52.283924139,
+            "lon": -2.214264667
+          },
+          {
+            "lat": 52.154481722,
+            "lon": -2.074269889
+          },
+          {
+            "lat": 51.994779972,
+            "lon": -1.902882694
+          },
+          {
+            "lat": 51.797530167,
+            "lon": -1.693246278
+          },
+          {
+            "lat": 51.6905556,
+            "lon": -2.0
+          },
+          {
+            "lat": 51.2575,
+            "lon": -2.0
+          },
+          {
+            "lat": 51.345521028,
+            "lon": -3.626907139
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT08STU1",
+      "operational_stem": "EGTT08STU",
+      "name": "SWANWICK AC S08_1",
+      "local_type": "LAG WEST",
+      "airspace_class": "",
+      "upper_limit_ft": 35500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL355",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.333333333,
+            "lon": -5.5
+          },
+          {
+            "lat": 51.665332889,
+            "lon": -6.783382
+          },
+          {
+            "lat": 51.650716139,
+            "lon": -6.594977278
+          },
+          {
+            "lat": 51.353969417,
+            "lon": -3.712276917
+          },
+          {
+            "lat": 51.938314778,
+            "lon": -3.597704278
+          },
+          {
+            "lat": 52.654549472,
+            "lon": -3.548679889
+          },
+          {
+            "lat": 52.912509194,
+            "lon": -3.542193056
+          },
+          {
+            "lat": 52.928333333,
+            "lon": -4.246388889
+          },
+          {
+            "lat": 53.186507139,
+            "lon": -5.1493835
+          },
+          {
+            "lat": 53.196985556,
+            "lon": -5.5
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXEE2",
+      "operational_stem": "EGPXEE",
+      "name": "PRESTWICK EAST_2",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 55.0,
+            "lon": -1.9167515
+          },
+          {
+            "lat": 55.0,
+            "lon": -0.645557111
+          },
+          {
+            "lat": 55.0,
+            "lon": -0.645557111
+          },
+          {
+            "lat": 54.028055556,
+            "lon": 0.455277778
+          },
+          {
+            "lat": 54.028888889,
+            "lon": 0.246311111
+          },
+          {
+            "lat": 54.029637194,
+            "lon": 0.100156056
+          },
+          {
+            "lat": 54.030235889,
+            "lon": -0.830236528
+          },
+          {
+            "lat": 54.022196806,
+            "lon": -1.582286194
+          },
+          {
+            "lat": 54.021066417,
+            "lon": -1.662161444
+          },
+          {
+            "lat": 54.020103944,
+            "lon": -1.743185556
+          },
+          {
+            "lat": 54.019465722,
+            "lon": -1.977633
+          },
+          {
+            "lat": 54.019015806,
+            "lon": -2.011243861
+          },
+          {
+            "lat": 54.25,
+            "lon": -2.166171667
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT35PEM1",
+      "operational_stem": "EGTT35PEM",
+      "name": "SWANWICK AC S35_1",
+      "local_type": "LAG WEST",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 35500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL355",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.928333333,
+            "lon": -4.246388889
+          },
+          {
+            "lat": 53.186507139,
+            "lon": -5.1493835
+          },
+          {
+            "lat": 53.196985556,
+            "lon": -5.5
+          },
+          {
+            "lat": 52.3333333,
+            "lon": -5.5
+          },
+          {
+            "lat": 51.665332889,
+            "lon": -6.783382
+          },
+          {
+            "lat": 51.650716139,
+            "lon": -6.594977278
+          },
+          {
+            "lat": 51.353969417,
+            "lon": -3.712276917
+          },
+          {
+            "lat": 51.345521028,
+            "lon": -3.626907139
+          },
+          {
+            "lat": 51.2575,
+            "lon": -2.0
+          },
+          {
+            "lat": 51.6905556,
+            "lon": -2.0
+          },
+          {
+            "lat": 51.797530167,
+            "lon": -1.693246278
+          },
+          {
+            "lat": 52.154481722,
+            "lon": -2.074269889
+          },
+          {
+            "lat": 52.5480556,
+            "lon": -2.5030556
+          },
+          {
+            "lat": 52.696732611,
+            "lon": -2.629761056
+          },
+          {
+            "lat": 52.910053639,
+            "lon": -3.447180833
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXGRP1",
+      "operational_stem": "EGPXGRP",
+      "name": "PRESTWICK GRAMPIAN_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 22500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL225",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 57.658211472,
+            "lon": -6.271990889
+          },
+          {
+            "lat": 57.442005278,
+            "lon": -4.187671639
+          },
+          {
+            "lat": 57.164444444,
+            "lon": -1.896388889
+          },
+          {
+            "lat": 56.245555556,
+            "lon": -1.552222222
+          },
+          {
+            "lat": 55.45,
+            "lon": -1.173055556
+          },
+          {
+            "lat": 55.598333333,
+            "lon": -3.496085861
+          },
+          {
+            "lat": 55.68414625,
+            "lon": -5.324883833
+          },
+          {
+            "lat": 57.252575667,
+            "lon": -6.068226
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT14CLW1",
+      "operational_stem": "EGTT14CLW",
+      "name": "SWANWICK AC S14_1",
+      "local_type": "LAG EAST",
+      "airspace_class": "",
+      "upper_limit_ft": 24500,
+      "lower_limit_ft": 21500,
+      "raw_upper_limit": "FL245",
+      "raw_lower_limit": "FL215",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.9386111,
+            "lon": 1.8505556
+          },
+          {
+            "lat": 51.950553167,
+            "lon": 2.356247
+          },
+          {
+            "lat": 51.5,
+            "lon": 2.0
+          },
+          {
+            "lat": 51.3833333,
+            "lon": 2.0
+          },
+          {
+            "lat": 51.408333333,
+            "lon": 1.611944444
+          },
+          {
+            "lat": 51.5069444,
+            "lon": 1.6180556
+          },
+          {
+            "lat": 51.8075,
+            "lon": 1.6119444
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXANT1",
+      "operational_stem": "EGPXANT",
+      "name": "PRESTWICK ANTRIM_1",
+      "local_type": "PCLA",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 54.905,
+            "lon": -5.5
+          },
+          {
+            "lat": 54.8416667,
+            "lon": -6.4116667
+          },
+          {
+            "lat": 54.6575,
+            "lon": -6.2158333
+          },
+          {
+            "lat": 54.465229083,
+            "lon": -6.386147889
+          },
+          {
+            "lat": 54.095250361,
+            "lon": -6.409691806
+          },
+          {
+            "lat": 53.9166667,
+            "lon": -5.5
+          },
+          {
+            "lat": 53.804722222,
+            "lon": -5.5
+          },
+          {
+            "lat": 53.794916444,
+            "lon": -5.18590525
+          },
+          {
+            "lat": 54.0,
+            "lon": -4.6794444
+          },
+          {
+            "lat": 54.545,
+            "lon": -3.5002778
+          },
+          {
+            "lat": 55.100833333,
+            "lon": -4.238611111
+          },
+          {
+            "lat": 55.167093944,
+            "lon": -4.750390722
+          },
+          {
+            "lat": 55.0577778,
+            "lon": -4.8455556
+          },
+          {
+            "lat": 55.1305556,
+            "lon": -5.1063889
+          },
+          {
+            "lat": 54.9541667,
+            "lon": -5.2583333
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT25LMW1",
+      "operational_stem": "EGTT25LMW",
+      "name": "SWANWICK AC S25_1",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 26500,
+      "lower_limit_ft": 21500,
+      "raw_upper_limit": "FL265",
+      "raw_lower_limit": "FL215",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.733958694,
+            "lon": -1.490779222
+          },
+          {
+            "lat": 51.785065833,
+            "lon": -1.644934833
+          },
+          {
+            "lat": 51.797530028,
+            "lon": -1.693246139
+          },
+          {
+            "lat": 51.893335333,
+            "lon": -1.794787944
+          },
+          {
+            "lat": 51.8906444,
+            "lon": -1.7071028
+          },
+          {
+            "lat": 51.8833333,
+            "lon": -1.4788889
+          },
+          {
+            "lat": 52.0,
+            "lon": -1.2072222
+          },
+          {
+            "lat": 51.9058333,
+            "lon": -1.0491667
+          },
+          {
+            "lat": 51.7219444,
+            "lon": -1.4769444
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXTNT4",
+      "operational_stem": "EGPXTNT",
+      "name": "PRESTWICK TRENT_4",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 19500,
+      "lower_limit_ft": 17500,
+      "raw_upper_limit": "FL195",
+      "raw_lower_limit": "FL175",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.756407333,
+            "lon": -0.927171556
+          },
+          {
+            "lat": 52.685134556,
+            "lon": -0.856356917
+          },
+          {
+            "lat": 52.480091,
+            "lon": -1.432259222
+          },
+          {
+            "lat": 52.549722222,
+            "lon": -1.506944444
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTTDTS4",
+      "operational_stem": "EGTTDTS",
+      "name": "SWANWICK AC S27 S32_4",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 26500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL265",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.797530167,
+            "lon": -1.693246278
+          },
+          {
+            "lat": 51.893335333,
+            "lon": -1.794787944
+          },
+          {
+            "lat": 51.8833333,
+            "lon": -1.4788889
+          },
+          {
+            "lat": 51.825,
+            "lon": -1.6133333
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT02LUE2",
+      "operational_stem": "EGTT02LUE",
+      "name": "SWANWICK AC S02_2",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 31500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL315",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.904524222,
+            "lon": 1.466666667
+          },
+          {
+            "lat": 51.0,
+            "lon": 1.466666667
+          },
+          {
+            "lat": 51.1166667,
+            "lon": 2.0
+          },
+          {
+            "lat": 51.3833333,
+            "lon": 2.0
+          },
+          {
+            "lat": 51.408333333,
+            "lon": 1.611944444
+          },
+          {
+            "lat": 51.4138139,
+            "lon": 1.5219583
+          },
+          {
+            "lat": 51.4316778,
+            "lon": 1.2175861
+          },
+          {
+            "lat": 51.4494444,
+            "lon": 0.9252778
+          },
+          {
+            "lat": 51.451163056,
+            "lon": 0.799462028
+          },
+          {
+            "lat": 51.0181,
+            "lon": 1.3088222
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXCNT",
+      "operational_stem": "EGPXCNT",
+      "name": "PRESTWICK CENTRAL_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 25500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL255",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 58.6666667,
+            "lon": -10.0
+          },
+          {
+            "lat": 57.252575667,
+            "lon": -6.068226
+          },
+          {
+            "lat": 56.267421222,
+            "lon": -5.593941472
+          },
+          {
+            "lat": 57.3333333,
+            "lon": -10.0
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT22HRM3",
+      "operational_stem": "EGTT22HRM",
+      "name": "SWANWICK AC S22_3",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 18500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL185",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.6166667,
+            "lon": -0.6605556
+          },
+          {
+            "lat": 50.4991472,
+            "lon": -0.5359028
+          },
+          {
+            "lat": 50.0,
+            "lon": -0.5328194
+          },
+          {
+            "lat": 50.0,
+            "lon": -0.5328194
+          },
+          {
+            "lat": 50.0,
+            "lon": -1.1580972
+          },
+          {
+            "lat": 50.0,
+            "lon": -1.1580972
+          },
+          {
+            "lat": 50.6167083,
+            "lon": -1.0641889
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT19HRE5",
+      "operational_stem": "EGTT19HRE",
+      "name": "SWANWICK AC S19_5",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 17500,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "FL175",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.9272222,
+            "lon": -0.9316667
+          },
+          {
+            "lat": 50.8710306,
+            "lon": -0.6453611
+          },
+          {
+            "lat": 50.6166667,
+            "lon": -0.6605556
+          },
+          {
+            "lat": 50.698038889,
+            "lon": -0.747222222
+          },
+          {
+            "lat": 50.8133333,
+            "lon": -0.8705556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT20HRW6",
+      "operational_stem": "EGTT20HRW",
+      "name": "SWANWICK AC S20_6",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.0,
+            "lon": -2.0
+          },
+          {
+            "lat": 49.973025917,
+            "lon": -2.163356972
+          },
+          {
+            "lat": 50.5322222,
+            "lon": -1.7833333
+          },
+          {
+            "lat": 50.465,
+            "lon": -1.5444444
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXIOM2",
+      "operational_stem": "EGPXIOM",
+      "name": "PRESTWICK ISLE OF MAN_2",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 19500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL195",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 54.25,
+            "lon": -3.5513889
+          },
+          {
+            "lat": 54.25,
+            "lon": -3.082225222
+          },
+          {
+            "lat": 54.25,
+            "lon": -3.082225222
+          },
+          {
+            "lat": 54.079346806,
+            "lon": -2.956917583
+          },
+          {
+            "lat": 53.654913611,
+            "lon": -2.650051639
+          },
+          {
+            "lat": 53.691024,
+            "lon": -3.459565389
+          },
+          {
+            "lat": 53.837936111,
+            "lon": -3.481902778
+          },
+          {
+            "lat": 53.887880556,
+            "lon": -3.489763889
+          },
+          {
+            "lat": 53.929991667,
+            "lon": -3.496405556
+          },
+          {
+            "lat": 53.999822889,
+            "lon": -3.509750111
+          },
+          {
+            "lat": 54.049166667,
+            "lon": -3.517777778
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT34DTN1",
+      "operational_stem": "EGTT34DTN",
+      "name": "SWANWICK AC S34_1",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 29500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL295",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 53.0086111,
+            "lon": -1.7936111
+          },
+          {
+            "lat": 53.1713889,
+            "lon": -1.3452778
+          },
+          {
+            "lat": 53.1116667,
+            "lon": -0.7741667
+          },
+          {
+            "lat": 53.0738889,
+            "lon": -0.7394444
+          },
+          {
+            "lat": 53.059310444,
+            "lon": -0.726120472
+          },
+          {
+            "lat": 52.605,
+            "lon": 0.306111111
+          },
+          {
+            "lat": 52.437616361,
+            "lon": 0.230296167
+          },
+          {
+            "lat": 52.3183333,
+            "lon": -0.0622222
+          },
+          {
+            "lat": 52.184446917,
+            "lon": 0.092394861
+          },
+          {
+            "lat": 52.041111111,
+            "lon": 0.256666667
+          },
+          {
+            "lat": 51.9389611,
+            "lon": -0.1298667
+          },
+          {
+            "lat": 51.9091139,
+            "lon": -0.2401778
+          },
+          {
+            "lat": 52.0799,
+            "lon": -0.6373972
+          },
+          {
+            "lat": 52.1609083,
+            "lon": -0.8283667
+          },
+          {
+            "lat": 52.1008333,
+            "lon": -0.9705556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTTDTS3",
+      "operational_stem": "EGTTDTS",
+      "name": "SWANWICK AC S27 S32_3",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 22500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL225",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.162811667,
+            "lon": -2.083248944
+          },
+          {
+            "lat": 52.438303472,
+            "lon": -1.387576389
+          },
+          {
+            "lat": 52.180141667,
+            "lon": -1.113788889
+          },
+          {
+            "lat": 52.088723778,
+            "lon": -0.999012
+          },
+          {
+            "lat": 52.0,
+            "lon": -1.207222222
+          },
+          {
+            "lat": 51.883333333,
+            "lon": -1.478888889
+          },
+          {
+            "lat": 51.893335333,
+            "lon": -1.794787944
+          },
+          {
+            "lat": 52.154481722,
+            "lon": -2.074269889
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT25LMW3",
+      "operational_stem": "EGTT25LMW",
+      "name": "SWANWICK AC S25_3",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 25500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL255",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.6166667,
+            "lon": -0.6605556
+          },
+          {
+            "lat": 50.698038889,
+            "lon": -0.747222222
+          },
+          {
+            "lat": 50.8133333,
+            "lon": -0.8705556
+          },
+          {
+            "lat": 50.9272222,
+            "lon": -0.9316667
+          },
+          {
+            "lat": 50.8710306,
+            "lon": -0.6453611
+          },
+          {
+            "lat": 51.1480556,
+            "lon": -0.1902778
+          },
+          {
+            "lat": 50.984473056,
+            "lon": 0.02338575
+          },
+          {
+            "lat": 50.909195139,
+            "lon": 0.121068833
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXMOH1",
+      "operational_stem": "EGPXMOH",
+      "name": "PRESTWICK MORAY HIGH_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 25500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL255",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 61.0,
+            "lon": -5.5
+          },
+          {
+            "lat": 61.0,
+            "lon": 0.0
+          },
+          {
+            "lat": 61.0,
+            "lon": 0.0
+          },
+          {
+            "lat": 60.0,
+            "lon": 0.0
+          },
+          {
+            "lat": 57.333378389,
+            "lon": 4.499500639
+          },
+          {
+            "lat": 56.601381639,
+            "lon": 3.60859775
+          },
+          {
+            "lat": 57.164444444,
+            "lon": -1.896388889
+          },
+          {
+            "lat": 57.442005278,
+            "lon": -4.187671639
+          },
+          {
+            "lat": 57.529722222,
+            "lon": -4.200833333
+          },
+          {
+            "lat": 59.2772222,
+            "lon": -4.5
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT16DVR2",
+      "operational_stem": "EGTT16DVR",
+      "name": "SWANWICK AC S16_2",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.9250778,
+            "lon": 1.0867111
+          },
+          {
+            "lat": 50.904524222,
+            "lon": 1.466666667
+          },
+          {
+            "lat": 50.6666667,
+            "lon": 1.4666667
+          },
+          {
+            "lat": 50.6621944,
+            "lon": 1.4547583
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT07WIR1",
+      "operational_stem": "EGTT07WIR",
+      "name": "SWANWICK AC S07_1",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 33500,
+      "lower_limit_ft": 28500,
+      "raw_upper_limit": "FL335",
+      "raw_lower_limit": "FL285",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 53.8047222,
+            "lon": -5.5
+          },
+          {
+            "lat": 53.196985556,
+            "lon": -5.5
+          },
+          {
+            "lat": 53.186507139,
+            "lon": -5.1493835
+          },
+          {
+            "lat": 52.928333333,
+            "lon": -4.246388889
+          },
+          {
+            "lat": 52.906393583,
+            "lon": -3.310726611
+          },
+          {
+            "lat": 52.8925,
+            "lon": -2.8372222
+          },
+          {
+            "lat": 52.8461111,
+            "lon": -2.7580556
+          },
+          {
+            "lat": 53.174711417,
+            "lon": -2.099206722
+          },
+          {
+            "lat": 53.2069444,
+            "lon": -1.9788889
+          },
+          {
+            "lat": 53.5288889,
+            "lon": -2.2833333
+          },
+          {
+            "lat": 53.666040056,
+            "lon": -2.886648194
+          },
+          {
+            "lat": 53.796247583,
+            "lon": -3.475546
+          },
+          {
+            "lat": 53.9100556,
+            "lon": -4.1280167
+          },
+          {
+            "lat": 53.9052778,
+            "lon": -4.3641667
+          },
+          {
+            "lat": 53.871163056,
+            "lon": -4.404008889
+          },
+          {
+            "lat": 53.7713889,
+            "lon": -4.52
+          },
+          {
+            "lat": 53.794916444,
+            "lon": -5.18590525
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT23BRS3",
+      "operational_stem": "EGTT23BRS",
+      "name": "SWANWICK AC S23_3",
+      "local_type": "LAG WEST",
+      "airspace_class": "",
+      "upper_limit_ft": 26500,
+      "lower_limit_ft": 15500,
+      "raw_upper_limit": "FL265",
+      "raw_lower_limit": "FL155",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.600121361,
+            "lon": -1.4147155
+          },
+          {
+            "lat": 51.601944444,
+            "lon": -1.429722222
+          },
+          {
+            "lat": 51.6111111,
+            "lon": -1.5030556
+          },
+          {
+            "lat": 51.618471556,
+            "lon": -1.563929722
+          },
+          {
+            "lat": 51.6819444,
+            "lon": -1.5827778
+          },
+          {
+            "lat": 51.703055556,
+            "lon": -1.593611111
+          },
+          {
+            "lat": 51.715997167,
+            "lon": -1.607229778
+          },
+          {
+            "lat": 51.662447139,
+            "lon": -1.446184361
+          },
+          {
+            "lat": 51.653055556,
+            "lon": -1.441388889
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXBDS1",
+      "operational_stem": "EGPXBDS",
+      "name": "PRESTWICK BORDERS_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 35500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL355",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 55.68414625,
+            "lon": -5.324883833
+          },
+          {
+            "lat": 55.598333333,
+            "lon": -3.496085861
+          },
+          {
+            "lat": 55.45,
+            "lon": -1.173055556
+          },
+          {
+            "lat": 55.099260528,
+            "lon": -0.760665639
+          },
+          {
+            "lat": 55.0,
+            "lon": -0.645557111
+          },
+          {
+            "lat": 54.028055556,
+            "lon": 0.455277778
+          },
+          {
+            "lat": 54.028888889,
+            "lon": 0.246311111
+          },
+          {
+            "lat": 54.030235889,
+            "lon": -0.830236528
+          },
+          {
+            "lat": 54.021066417,
+            "lon": -1.662161444
+          },
+          {
+            "lat": 54.020103944,
+            "lon": -1.743185556
+          },
+          {
+            "lat": 54.019465722,
+            "lon": -1.977633
+          },
+          {
+            "lat": 54.018911833,
+            "lon": -2.018911833
+          },
+          {
+            "lat": 54.016111111,
+            "lon": -2.289655556
+          },
+          {
+            "lat": 54.0124,
+            "lon": -2.435752778
+          },
+          {
+            "lat": 54.002777778,
+            "lon": -2.808888889
+          },
+          {
+            "lat": 54.0,
+            "lon": -3.227081111
+          },
+          {
+            "lat": -357023.496645142,
+            "lon": 6011252.502836772
+          },
+          {
+            "lat": -372738.3715688375,
+            "lon": 6011251.850393238
+          },
+          {
+            "lat": 53.999994139,
+            "lon": -3.368963083
+          },
+          {
+            "lat": 55.163321222,
+            "lon": -5.078001306
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT36EXE1",
+      "operational_stem": "EGTT36EXE",
+      "name": "SWANWICK AC S36_1",
+      "local_type": "LAG WEST",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 30500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL305",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.462881944,
+            "lon": -3.879642028
+          },
+          {
+            "lat": 49.621838611,
+            "lon": -4.161352361
+          },
+          {
+            "lat": 49.916094444,
+            "lon": -2.503080556
+          },
+          {
+            "lat": 50.295794444,
+            "lon": -2.457020278
+          },
+          {
+            "lat": 50.670117222,
+            "lon": -2.266230833
+          },
+          {
+            "lat": 50.673360944,
+            "lon": -2.000000028
+          },
+          {
+            "lat": 51.2575,
+            "lon": -2.0
+          },
+          {
+            "lat": 51.345521028,
+            "lon": -3.626907139
+          },
+          {
+            "lat": 51.353969417,
+            "lon": -3.712276917
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT26LME1",
+      "operational_stem": "EGTT26LME",
+      "name": "SWANWICK AC S26_1",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 21500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL215",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.4541667,
+            "lon": 0.55
+          },
+          {
+            "lat": 51.2927472,
+            "lon": 0.1569556
+          },
+          {
+            "lat": 51.2515389,
+            "lon": 0.0580833
+          },
+          {
+            "lat": 51.1480556,
+            "lon": -0.1902778
+          },
+          {
+            "lat": 51.218872694,
+            "lon": -0.266527611
+          },
+          {
+            "lat": 51.8456417,
+            "lon": -0.954225
+          },
+          {
+            "lat": 51.853055556,
+            "lon": -0.9625
+          },
+          {
+            "lat": 51.9058333,
+            "lon": -1.0491667
+          },
+          {
+            "lat": 52.0,
+            "lon": -1.2072222
+          },
+          {
+            "lat": 52.088723778,
+            "lon": -0.999012
+          },
+          {
+            "lat": 52.1008333,
+            "lon": -0.9705556
+          },
+          {
+            "lat": 51.9833778,
+            "lon": -0.8675028
+          },
+          {
+            "lat": 51.8972222,
+            "lon": -0.7605556
+          },
+          {
+            "lat": 51.8005556,
+            "lon": -0.6411111
+          },
+          {
+            "lat": 51.9091139,
+            "lon": -0.2401778
+          },
+          {
+            "lat": 51.9389611,
+            "lon": -0.1298667
+          },
+          {
+            "lat": 51.8397417,
+            "lon": -0.0354333
+          },
+          {
+            "lat": 51.8002778,
+            "lon": 0.0022222
+          },
+          {
+            "lat": 51.7044722,
+            "lon": 0.155075
+          },
+          {
+            "lat": 51.652222222,
+            "lon": 0.237777778
+          },
+          {
+            "lat": 51.575,
+            "lon": 0.36
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXTNT2",
+      "operational_stem": "EGPXTNT",
+      "name": "PRESTWICK TRENT_2",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 19500,
+      "lower_limit_ft": 11500,
+      "raw_upper_limit": "FL195",
+      "raw_lower_limit": "FL115",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.668460556,
+            "lon": -1.546987472
+          },
+          {
+            "lat": 52.801704972,
+            "lon": -0.972332583
+          },
+          {
+            "lat": 52.836111139,
+            "lon": -1.006709361
+          },
+          {
+            "lat": 52.8352889,
+            "lon": -1.5189694
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXHUE1",
+      "operational_stem": "EGPXHUE",
+      "name": "PRESTWICK HUMBER EAST_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 54.963,
+            "lon": 3.2305
+          },
+          {
+            "lat": 55.23474775,
+            "lon": 3.886031556
+          },
+          {
+            "lat": 55.047777778,
+            "lon": 4.0
+          },
+          {
+            "lat": 54.824166667,
+            "lon": 4.186111111
+          },
+          {
+            "lat": 54.645277778,
+            "lon": 4.333333333
+          },
+          {
+            "lat": 54.499946083,
+            "lon": 4.535908083
+          },
+          {
+            "lat": 53.174622222,
+            "lon": 3.366172222
+          },
+          {
+            "lat": 53.244747222,
+            "lon": 3.183961111
+          },
+          {
+            "lat": 53.303583917,
+            "lon": 2.733355306
+          },
+          {
+            "lat": 53.3838889,
+            "lon": 2.6683333
+          },
+          {
+            "lat": 54.028055556,
+            "lon": 0.455277778
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXGWS2",
+      "operational_stem": "EGPXGWS",
+      "name": "PRESTWICK GALLOWAY SOUTH_2",
+      "local_type": "PCLA",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 55.100833333,
+            "lon": -4.238611111
+          },
+          {
+            "lat": 55.0172222,
+            "lon": -3.4872222
+          },
+          {
+            "lat": 55.0,
+            "lon": -3.4697222
+          },
+          {
+            "lat": 54.8544444,
+            "lon": -3.3330556
+          },
+          {
+            "lat": 54.25,
+            "lon": -2.5572222
+          },
+          {
+            "lat": 54.25,
+            "lon": -2.5572222
+          },
+          {
+            "lat": 54.25,
+            "lon": -3.5513889
+          },
+          {
+            "lat": 54.25,
+            "lon": -3.5513889
+          },
+          {
+            "lat": 54.503054111,
+            "lon": -3.593055306
+          },
+          {
+            "lat": 54.545,
+            "lon": -3.5002778
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT20HRW2",
+      "operational_stem": "EGTT20HRW",
+      "name": "SWANWICK AC S20_2",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 15500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL155",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.983055556,
+            "lon": -1.469722222
+          },
+          {
+            "lat": 51.023055556,
+            "lon": -1.453055556
+          },
+          {
+            "lat": 51.071111111,
+            "lon": -1.433055556
+          },
+          {
+            "lat": 51.230546722,
+            "lon": -1.36633525
+          },
+          {
+            "lat": 51.1880556,
+            "lon": -1.11
+          },
+          {
+            "lat": 50.9277889,
+            "lon": -1.2200028
+          },
+          {
+            "lat": 50.824444444,
+            "lon": -1.287222222
+          },
+          {
+            "lat": 50.829399167,
+            "lon": -1.577376389
+          },
+          {
+            "lat": 50.92,
+            "lon": -1.5130556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT03LKS1",
+      "operational_stem": "EGTT03LKS",
+      "name": "SWANWICK AC S03_1",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 33500,
+      "lower_limit_ft": 28500,
+      "raw_upper_limit": "FL335",
+      "raw_lower_limit": "FL285",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 54.0,
+            "lon": -3.227081111
+          },
+          {
+            "lat": 54.002777778,
+            "lon": -2.808888889
+          },
+          {
+            "lat": 54.0124,
+            "lon": -2.435752778
+          },
+          {
+            "lat": 54.016111111,
+            "lon": -2.289655556
+          },
+          {
+            "lat": 54.018911833,
+            "lon": -2.018911833
+          },
+          {
+            "lat": 54.019465722,
+            "lon": -1.977633
+          },
+          {
+            "lat": 54.020103944,
+            "lon": -1.743185556
+          },
+          {
+            "lat": 54.021066417,
+            "lon": -1.662161444
+          },
+          {
+            "lat": 54.022196806,
+            "lon": -1.582286194
+          },
+          {
+            "lat": 53.944681583,
+            "lon": -1.503444056
+          },
+          {
+            "lat": 53.719877778,
+            "lon": -1.276733333
+          },
+          {
+            "lat": 53.31,
+            "lon": -0.956666667
+          },
+          {
+            "lat": 53.1116667,
+            "lon": -0.7741667
+          },
+          {
+            "lat": 53.141241722,
+            "lon": -1.053512667
+          },
+          {
+            "lat": 53.1713889,
+            "lon": -1.3452778
+          },
+          {
+            "lat": 53.0086111,
+            "lon": -1.7936111
+          },
+          {
+            "lat": 53.2069444,
+            "lon": -1.9788889
+          },
+          {
+            "lat": 53.5288889,
+            "lon": -2.2833333
+          },
+          {
+            "lat": 53.666040056,
+            "lon": -2.886648194
+          },
+          {
+            "lat": 53.796247583,
+            "lon": -3.475546
+          },
+          {
+            "lat": 53.837936111,
+            "lon": -3.481902778
+          },
+          {
+            "lat": 53.887880556,
+            "lon": -3.489763889
+          },
+          {
+            "lat": 53.929991667,
+            "lon": -3.496405556
+          },
+          {
+            "lat": 53.999822778,
+            "lon": -3.509750111
+          },
+          {
+            "lat": -388334.26478222036,
+            "lon": 6011232.774573976
+          },
+          {
+            "lat": -357023.496645142,
+            "lon": 6011252.502836772
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXEE1",
+      "operational_stem": "EGPXEE",
+      "name": "PRESTWICK EAST_1",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 28500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL285",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 54.030235889,
+            "lon": -0.830236528
+          },
+          {
+            "lat": 54.022196806,
+            "lon": -1.582286194
+          },
+          {
+            "lat": 54.021066417,
+            "lon": -1.662161444
+          },
+          {
+            "lat": 54.020103944,
+            "lon": -1.743185556
+          },
+          {
+            "lat": 54.019465722,
+            "lon": -1.977633
+          },
+          {
+            "lat": 54.019015806,
+            "lon": -2.011243861
+          },
+          {
+            "lat": 53.468880556,
+            "lon": -1.649605556
+          },
+          {
+            "lat": 53.334109444,
+            "lon": -1.511781667
+          },
+          {
+            "lat": 53.308146944,
+            "lon": -1.485084306
+          },
+          {
+            "lat": 53.1713889,
+            "lon": -1.3452778
+          },
+          {
+            "lat": 53.1116667,
+            "lon": -0.7741667
+          },
+          {
+            "lat": 53.0738889,
+            "lon": -0.7394444
+          },
+          {
+            "lat": 52.89,
+            "lon": 0.7719444
+          },
+          {
+            "lat": 53.4822222,
+            "lon": 0.9525
+          },
+          {
+            "lat": 53.5416667,
+            "lon": 0.8458333
+          },
+          {
+            "lat": 53.5941667,
+            "lon": 0.4655556
+          },
+          {
+            "lat": 54.029637194,
+            "lon": 0.100156056
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT15DVR2",
+      "operational_stem": "EGTT15DVR",
+      "name": "SWANWICK AC S15_2",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 27500,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL275",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.1426583,
+            "lon": 0.5871694
+          },
+          {
+            "lat": 51.4541667,
+            "lon": 0.55
+          },
+          {
+            "lat": 51.451163056,
+            "lon": 0.799462028
+          },
+          {
+            "lat": 51.0181,
+            "lon": 1.3088222
+          },
+          {
+            "lat": 50.904524222,
+            "lon": 1.466666667
+          },
+          {
+            "lat": 50.9250778,
+            "lon": 1.0867111
+          },
+          {
+            "lat": 50.949020361,
+            "lon": 1.032203583
+          },
+          {
+            "lat": 50.9537833,
+            "lon": 1.0213472
+          },
+          {
+            "lat": 50.9784139,
+            "lon": 0.9651306
+          },
+          {
+            "lat": 51.0437667,
+            "lon": 0.8153861
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT15DVR4",
+      "operational_stem": "EGTT15DVR",
+      "name": "SWANWICK AC S15_4",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 31500,
+      "lower_limit_ft": 13500,
+      "raw_upper_limit": "FL315",
+      "raw_lower_limit": "FL135",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.0,
+            "lon": 1.4666667
+          },
+          {
+            "lat": 51.2394444,
+            "lon": 1.5011111
+          },
+          {
+            "lat": 51.4138139,
+            "lon": 1.5219583
+          },
+          {
+            "lat": 51.408333333,
+            "lon": 1.611944444
+          },
+          {
+            "lat": 51.3833333,
+            "lon": 2.0
+          },
+          {
+            "lat": 51.1166667,
+            "lon": 2.0
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT12CLE4",
+      "operational_stem": "EGTT12CLE",
+      "name": "SWANWICK AC S12_4",
+      "local_type": "LAG EAST",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 24500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL245",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.184446917,
+            "lon": 0.092394861
+          },
+          {
+            "lat": 52.184634528,
+            "lon": 0.236536472
+          },
+          {
+            "lat": 52.184444444,
+            "lon": 0.545
+          },
+          {
+            "lat": 52.2058333,
+            "lon": 0.8052778
+          },
+          {
+            "lat": 52.144266667,
+            "lon": 0.846311111
+          },
+          {
+            "lat": 52.120753056,
+            "lon": 0.862457167
+          },
+          {
+            "lat": 51.869731917,
+            "lon": 1.464781861
+          },
+          {
+            "lat": 51.755266722,
+            "lon": 0.841250611
+          },
+          {
+            "lat": 51.7380139,
+            "lon": 0.6018389
+          },
+          {
+            "lat": 52.0411111,
+            "lon": 0.2566667
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXGWN1",
+      "operational_stem": "EGPXGWN",
+      "name": "PRESTWICK GALLOWAY NORTH_1",
+      "local_type": "PCLA",
+      "airspace_class": "",
+      "upper_limit_ft": 19500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL195",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 55.167093944,
+            "lon": -4.750390722
+          },
+          {
+            "lat": 55.100833333,
+            "lon": -4.238611111
+          },
+          {
+            "lat": 55.0172222,
+            "lon": -3.4872222
+          },
+          {
+            "lat": 55.1844444,
+            "lon": -3.6447222
+          },
+          {
+            "lat": 55.7111111,
+            "lon": -4.1530556
+          },
+          {
+            "lat": 55.8163889,
+            "lon": -4.0213889
+          },
+          {
+            "lat": 55.893048083,
+            "lon": -2.825404
+          },
+          {
+            "lat": 56.002222222,
+            "lon": -2.813611111
+          },
+          {
+            "lat": 56.1166667,
+            "lon": -2.9355556
+          },
+          {
+            "lat": 56.1166667,
+            "lon": -3.4938889
+          },
+          {
+            "lat": 56.0394444,
+            "lon": -4.0883333
+          },
+          {
+            "lat": 56.1166667,
+            "lon": -4.1527778
+          },
+          {
+            "lat": 56.2333333,
+            "lon": -4.1572222
+          },
+          {
+            "lat": 56.0,
+            "lon": -4.7333333
+          },
+          {
+            "lat": 55.8333333,
+            "lon": -5.0
+          },
+          {
+            "lat": 55.2530556,
+            "lon": -5.0
+          },
+          {
+            "lat": 55.203888889,
+            "lon": -5.042777778
+          },
+          {
+            "lat": 55.1305556,
+            "lon": -5.1063889
+          },
+          {
+            "lat": 55.0577778,
+            "lon": -4.8455556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT26LME2",
+      "operational_stem": "EGTT26LME",
+      "name": "SWANWICK AC S26_2",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 24500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL245",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.4541667,
+            "lon": 0.55
+          },
+          {
+            "lat": 51.451163056,
+            "lon": 0.799462028
+          },
+          {
+            "lat": 51.4494444,
+            "lon": 0.9252778
+          },
+          {
+            "lat": 51.7380139,
+            "lon": 0.6018389
+          },
+          {
+            "lat": 52.0411111,
+            "lon": 0.2566667
+          },
+          {
+            "lat": 51.938961111,
+            "lon": -0.129866667
+          },
+          {
+            "lat": 51.8397417,
+            "lon": -0.0354333
+          },
+          {
+            "lat": 51.8002778,
+            "lon": 0.0022222
+          },
+          {
+            "lat": 51.7044722,
+            "lon": 0.155075
+          },
+          {
+            "lat": 51.652222222,
+            "lon": 0.237777778
+          },
+          {
+            "lat": 51.575,
+            "lon": 0.36
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT17LYD4",
+      "operational_stem": "EGTT17LYD",
+      "name": "SWANWICK AC S17_4",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 35500,
+      "lower_limit_ft": 14500,
+      "raw_upper_limit": "FL355",
+      "raw_lower_limit": "FL145",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.7713861,
+            "lon": 0.9805361
+          },
+          {
+            "lat": 50.949020361,
+            "lon": 1.032203583
+          },
+          {
+            "lat": 50.9250778,
+            "lon": 1.0867111
+          },
+          {
+            "lat": 50.6621944,
+            "lon": 1.4547583
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXGWS1",
+      "operational_stem": "EGPXGWS",
+      "name": "PRESTWICK GALLOWAY SOUTH_1",
+      "local_type": "PCLA",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 55.167093944,
+            "lon": -4.750390722
+          },
+          {
+            "lat": 55.100833333,
+            "lon": -4.238611111
+          },
+          {
+            "lat": 55.0172222,
+            "lon": -3.4872222
+          },
+          {
+            "lat": 55.1844444,
+            "lon": -3.6447222
+          },
+          {
+            "lat": 55.7111111,
+            "lon": -4.1530556
+          },
+          {
+            "lat": 55.8163889,
+            "lon": -4.0213889
+          },
+          {
+            "lat": 55.893048083,
+            "lon": -2.825404
+          },
+          {
+            "lat": 56.0022222,
+            "lon": -2.8136111
+          },
+          {
+            "lat": 56.1166667,
+            "lon": -2.9355556
+          },
+          {
+            "lat": 56.1166667,
+            "lon": -3.4938889
+          },
+          {
+            "lat": 56.0394444,
+            "lon": -4.0883333
+          },
+          {
+            "lat": 56.1166667,
+            "lon": -4.1527778
+          },
+          {
+            "lat": 56.2333333,
+            "lon": -4.1572222
+          },
+          {
+            "lat": 56.0,
+            "lon": -4.7333333
+          },
+          {
+            "lat": 55.8333333,
+            "lon": -5.0
+          },
+          {
+            "lat": 55.2530556,
+            "lon": -5.0
+          },
+          {
+            "lat": 55.203888889,
+            "lon": -5.042777778
+          },
+          {
+            "lat": 55.1305556,
+            "lon": -5.1063889
+          },
+          {
+            "lat": 55.0577778,
+            "lon": -4.8455556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT28DTN1",
+      "operational_stem": "EGTT28DTN",
+      "name": "SWANWICK AC S28_1",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 29500,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL295",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 53.0086111,
+            "lon": -1.7936111
+          },
+          {
+            "lat": 53.1713889,
+            "lon": -1.3452778
+          },
+          {
+            "lat": 53.141241722,
+            "lon": -1.053512667
+          },
+          {
+            "lat": 53.004444444,
+            "lon": -1.011944444
+          },
+          {
+            "lat": 52.441919,
+            "lon": -0.458124444
+          },
+          {
+            "lat": 52.442347222,
+            "lon": -0.617102778
+          },
+          {
+            "lat": 52.190555611,
+            "lon": -0.372222194
+          },
+          {
+            "lat": 52.0799,
+            "lon": -0.637397194
+          },
+          {
+            "lat": 51.983377806,
+            "lon": -0.867502806
+          },
+          {
+            "lat": 52.100833306,
+            "lon": -0.970555611
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXN1",
+      "operational_stem": "EGPXN",
+      "name": "PRESTWICK NORTH_1",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 19500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL195",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 54.25,
+            "lon": -3.082225222
+          },
+          {
+            "lat": 54.25,
+            "lon": -2.166171667
+          },
+          {
+            "lat": 54.25,
+            "lon": -2.166171667
+          },
+          {
+            "lat": 53.4688806,
+            "lon": -1.6496056
+          },
+          {
+            "lat": 53.356672389,
+            "lon": -1.534783528
+          },
+          {
+            "lat": 53.3988889,
+            "lon": -1.9986111
+          },
+          {
+            "lat": 53.3569444,
+            "lon": -2.2622222
+          },
+          {
+            "lat": 53.655924944,
+            "lon": -2.671148139
+          },
+          {
+            "lat": 53.654913611,
+            "lon": -2.650051639
+          },
+          {
+            "lat": 54.079346806,
+            "lon": -2.956917583
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT17LYD1",
+      "operational_stem": "EGTT17LYD",
+      "name": "SWANWICK AC S17_1",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.0437667,
+            "lon": 0.8153861
+          },
+          {
+            "lat": 51.1426583,
+            "lon": 0.5871694
+          },
+          {
+            "lat": 51.1528194,
+            "lon": 0.5636028
+          },
+          {
+            "lat": 51.292747222,
+            "lon": 0.156955556
+          },
+          {
+            "lat": 51.251538889,
+            "lon": 0.058083333
+          },
+          {
+            "lat": 51.148055556,
+            "lon": -0.190277778
+          },
+          {
+            "lat": 50.984473056,
+            "lon": 0.02338575
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT12CLE5",
+      "operational_stem": "EGTT12CLE",
+      "name": "SWANWICK AC S12_5",
+      "local_type": "LAG EAST",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.605,
+            "lon": 0.306111111
+          },
+          {
+            "lat": 52.432657222,
+            "lon": 0.67847125
+          },
+          {
+            "lat": 52.437616361,
+            "lon": 0.230296167
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT15DVR1",
+      "operational_stem": "EGTT15DVR",
+      "name": "SWANWICK AC S15_1",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.2927472,
+            "lon": 0.1569556
+          },
+          {
+            "lat": 51.4541667,
+            "lon": 0.55
+          },
+          {
+            "lat": 51.1426583,
+            "lon": 0.5871694
+          },
+          {
+            "lat": 51.1528194,
+            "lon": 0.5636028
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT12CLE2",
+      "operational_stem": "EGTT12CLE",
+      "name": "SWANWICK AC S12_2",
+      "local_type": "LAG EAST",
+      "airspace_class": "",
+      "upper_limit_ft": 27500,
+      "lower_limit_ft": 24500,
+      "raw_upper_limit": "FL275",
+      "raw_lower_limit": "FL245",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.869731917,
+            "lon": 1.464781861
+          },
+          {
+            "lat": 51.8075,
+            "lon": 1.6119444
+          },
+          {
+            "lat": 51.755266722,
+            "lon": 0.841250611
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT26LME4",
+      "operational_stem": "EGTT26LME",
+      "name": "SWANWICK AC S26_4",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 25500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL255",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.0437667,
+            "lon": 0.8153861
+          },
+          {
+            "lat": 51.1426583,
+            "lon": 0.5871694
+          },
+          {
+            "lat": 51.4541667,
+            "lon": 0.55
+          },
+          {
+            "lat": 51.2927472,
+            "lon": 0.1569556
+          },
+          {
+            "lat": 51.2515389,
+            "lon": 0.0580833
+          },
+          {
+            "lat": 51.148055556,
+            "lon": -0.190277778
+          },
+          {
+            "lat": 50.984473056,
+            "lon": 0.02338575
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT24LUN1",
+      "operational_stem": "EGTT24LUN",
+      "name": "SWANWICK AC S24_1",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 30500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL305",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.174166667,
+            "lon": -2.0
+          },
+          {
+            "lat": 51.6905556,
+            "lon": -2.0
+          },
+          {
+            "lat": 51.797530028,
+            "lon": -1.693246139
+          },
+          {
+            "lat": 51.825,
+            "lon": -1.6133333
+          },
+          {
+            "lat": 51.8833333,
+            "lon": -1.4788889
+          },
+          {
+            "lat": 52.0,
+            "lon": -1.2072222
+          },
+          {
+            "lat": 51.9058333,
+            "lon": -1.0491667
+          },
+          {
+            "lat": 51.8530556,
+            "lon": -0.9625
+          },
+          {
+            "lat": 51.845641667,
+            "lon": -0.954225
+          },
+          {
+            "lat": 51.218872694,
+            "lon": -0.266527611
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXWAL1",
+      "operational_stem": "EGPXWAL",
+      "name": "PRESTWICK WALLASEY_1",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 19500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL195",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 53.691024,
+            "lon": -3.459565389
+          },
+          {
+            "lat": 53.655924944,
+            "lon": -2.671148139
+          },
+          {
+            "lat": 53.3569444,
+            "lon": -2.2622222
+          },
+          {
+            "lat": 53.0016667,
+            "lon": -2.7511111
+          },
+          {
+            "lat": 52.846111111,
+            "lon": -2.758055556
+          },
+          {
+            "lat": 52.8925,
+            "lon": -2.8372222
+          },
+          {
+            "lat": 52.906393583,
+            "lon": -3.310726611
+          },
+          {
+            "lat": 53.136830556,
+            "lon": -3.293302778
+          },
+          {
+            "lat": 53.207358222,
+            "lon": -3.426656917
+          },
+          {
+            "lat": 53.3883333,
+            "lon": -3.4136111
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT19HRE3",
+      "operational_stem": "EGTT19HRE",
+      "name": "SWANWICK AC S19_3",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 18500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL185",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.0,
+            "lon": -1.1580972
+          },
+          {
+            "lat": 50.0,
+            "lon": -0.5328194
+          },
+          {
+            "lat": 50.0,
+            "lon": -0.5328194
+          },
+          {
+            "lat": 50.4991472,
+            "lon": -0.5359028
+          },
+          {
+            "lat": 50.6166667,
+            "lon": -0.6605556
+          },
+          {
+            "lat": 50.6980389,
+            "lon": -0.7472222
+          },
+          {
+            "lat": 50.694133972,
+            "lon": -1.051960972
+          },
+          {
+            "lat": 50.6167083,
+            "lon": -1.0641889
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT22HRM4",
+      "operational_stem": "EGTT22HRM",
+      "name": "SWANWICK AC S22_4",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 34500,
+      "lower_limit_ft": 12500,
+      "raw_upper_limit": "FL345",
+      "raw_lower_limit": "FL125",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.6902139,
+            "lon": -1.3875944
+          },
+          {
+            "lat": 50.694133972,
+            "lon": -1.051960972
+          },
+          {
+            "lat": 50.6167083,
+            "lon": -1.0641889
+          },
+          {
+            "lat": 50.6166667,
+            "lon": -1.4390194
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXWES1",
+      "operational_stem": "EGPXWES",
+      "name": "PRESTWICK WESTCOAST_1",
+      "local_type": "PCLA",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 54.6575,
+            "lon": -6.215833333
+          },
+          {
+            "lat": 54.8416667,
+            "lon": -6.4116667
+          },
+          {
+            "lat": 54.905,
+            "lon": -5.5
+          },
+          {
+            "lat": 54.9541667,
+            "lon": -5.2583333
+          },
+          {
+            "lat": 55.1305556,
+            "lon": -5.1063889
+          },
+          {
+            "lat": 55.163321222,
+            "lon": -5.078001306
+          },
+          {
+            "lat": 55.203888889,
+            "lon": -5.042777778
+          },
+          {
+            "lat": 55.2530556,
+            "lon": -5.0
+          },
+          {
+            "lat": 55.8333333,
+            "lon": -5.0
+          },
+          {
+            "lat": 56.0,
+            "lon": -4.7333333
+          },
+          {
+            "lat": 56.2333333,
+            "lon": -4.1572222
+          },
+          {
+            "lat": 57.35871975,
+            "lon": -3.870249194
+          },
+          {
+            "lat": 57.393611722,
+            "lon": -4.234451194
+          },
+          {
+            "lat": 57.529060667,
+            "lon": -4.200940722
+          },
+          {
+            "lat": 57.752997222,
+            "lon": -4.394166667
+          },
+          {
+            "lat": 57.887853917,
+            "lon": -4.820850194
+          },
+          {
+            "lat": 57.972172222,
+            "lon": -5.091622222
+          },
+          {
+            "lat": 58.279119444,
+            "lon": -6.104777778
+          },
+          {
+            "lat": 59.3333333,
+            "lon": -10.0
+          },
+          {
+            "lat": 54.5666667,
+            "lon": -10.0
+          },
+          {
+            "lat": 54.649370583,
+            "lon": -9.555563667
+          },
+          {
+            "lat": 54.4166667,
+            "lon": -8.1666667
+          },
+          {
+            "lat": 54.095250361,
+            "lon": -6.409691806
+          },
+          {
+            "lat": 54.465229083,
+            "lon": -6.386147889
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT19HRE2",
+      "operational_stem": "EGTT19HRE",
+      "name": "SWANWICK AC S19_2",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 18500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL185",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.92,
+            "lon": -0.9855556
+          },
+          {
+            "lat": 50.9272222,
+            "lon": -0.9316667
+          },
+          {
+            "lat": 50.8133333,
+            "lon": -0.8705556
+          },
+          {
+            "lat": 50.6980389,
+            "lon": -0.7472222
+          },
+          {
+            "lat": 50.694133972,
+            "lon": -1.051960972
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT25LMW4",
+      "operational_stem": "EGTT25LMW",
+      "name": "SWANWICK AC S25_4",
+      "local_type": "LAG CENTRAL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 26500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL265",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.797530167,
+            "lon": -1.693246278
+          },
+          {
+            "lat": 51.785065833,
+            "lon": -1.644934833
+          },
+          {
+            "lat": 51.733958694,
+            "lon": -1.490779222
+          },
+          {
+            "lat": 51.721944444,
+            "lon": -1.476944444
+          },
+          {
+            "lat": 51.662447139,
+            "lon": -1.446184361
+          },
+          {
+            "lat": 51.653055556,
+            "lon": -1.441388889
+          },
+          {
+            "lat": 51.600121361,
+            "lon": -1.4147155
+          },
+          {
+            "lat": 51.5923375,
+            "lon": -1.3508325
+          },
+          {
+            "lat": 51.422619028,
+            "lon": -1.349956222
+          },
+          {
+            "lat": 51.271388889,
+            "lon": -1.349166667
+          },
+          {
+            "lat": 51.230546722,
+            "lon": -1.36633525
+          },
+          {
+            "lat": 51.218427667,
+            "lon": -1.508660972
+          },
+          {
+            "lat": 51.210555556,
+            "lon": -1.6
+          },
+          {
+            "lat": 51.2575,
+            "lon": -2.0
+          },
+          {
+            "lat": 51.690555556,
+            "lon": -2.0
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXRAE1",
+      "operational_stem": "EGPXRAE",
+      "name": "PRESTWICK RATHLIN EAST_1",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 25500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL255",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 55.163321222,
+            "lon": -5.078001306
+          },
+          {
+            "lat": 53.999994139,
+            "lon": -3.368963083
+          },
+          {
+            "lat": -372738.3715688375,
+            "lon": 6011251.850393238
+          },
+          {
+            "lat": -388334.26478222036,
+            "lon": 6011232.786930439
+          },
+          {
+            "lat": 53.999822889,
+            "lon": -3.509750111
+          },
+          {
+            "lat": 53.929991667,
+            "lon": -3.496405556
+          },
+          {
+            "lat": 53.887880556,
+            "lon": -3.489763889
+          },
+          {
+            "lat": 53.837936111,
+            "lon": -3.481902778
+          },
+          {
+            "lat": 53.796247583,
+            "lon": -3.475546
+          },
+          {
+            "lat": 53.9100556,
+            "lon": -4.1280167
+          },
+          {
+            "lat": 53.9052778,
+            "lon": -4.3641667
+          },
+          {
+            "lat": 53.871163056,
+            "lon": -4.404008889
+          },
+          {
+            "lat": 53.7713889,
+            "lon": -4.52
+          },
+          {
+            "lat": 53.794916444,
+            "lon": -5.18590525
+          },
+          {
+            "lat": 53.8047222,
+            "lon": -5.5
+          },
+          {
+            "lat": 53.9166667,
+            "lon": -5.5
+          },
+          {
+            "lat": 54.055336306,
+            "lon": -6.202608944
+          },
+          {
+            "lat": 54.6405556,
+            "lon": -5.7186111
+          },
+          {
+            "lat": 54.9263889,
+            "lon": -5.285
+          },
+          {
+            "lat": 54.9541667,
+            "lon": -5.2583333
+          },
+          {
+            "lat": 55.1305556,
+            "lon": -5.1063889
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT22HRM1",
+      "operational_stem": "EGTT22HRM",
+      "name": "SWANWICK AC S22_1",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 18500,
+      "lower_limit_ft": 12500,
+      "raw_upper_limit": "FL185",
+      "raw_lower_limit": "FL125",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.817376389,
+            "lon": -1.015811528
+          },
+          {
+            "lat": 50.8133333,
+            "lon": -0.8705556
+          },
+          {
+            "lat": 50.698038889,
+            "lon": -0.747222222
+          },
+          {
+            "lat": 50.6166667,
+            "lon": -0.6605556
+          },
+          {
+            "lat": 50.6167083,
+            "lon": -1.0641889
+          },
+          {
+            "lat": 50.694133972,
+            "lon": -1.051960972
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT22HRM2",
+      "operational_stem": "EGTT22HRM",
+      "name": "SWANWICK AC S22_2",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 12500,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "FL125",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.6902139,
+            "lon": -1.3875944
+          },
+          {
+            "lat": 50.824444444,
+            "lon": -1.287222222
+          },
+          {
+            "lat": 50.817376389,
+            "lon": -1.015811528
+          },
+          {
+            "lat": 50.694133972,
+            "lon": -1.051960972
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT15DVR3",
+      "operational_stem": "EGTT15DVR",
+      "name": "SWANWICK AC S15_3",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 31500,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL315",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.451163056,
+            "lon": 0.799462028
+          },
+          {
+            "lat": 51.4494444,
+            "lon": 0.9252778
+          },
+          {
+            "lat": 51.4316778,
+            "lon": 1.2175861
+          },
+          {
+            "lat": 51.4138139,
+            "lon": 1.5219583
+          },
+          {
+            "lat": 51.2394444,
+            "lon": 1.5011111
+          },
+          {
+            "lat": 51.0,
+            "lon": 1.4666667
+          },
+          {
+            "lat": 50.904524222,
+            "lon": 1.466666667
+          },
+          {
+            "lat": 51.0181,
+            "lon": 1.3088222
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTTDTS1",
+      "operational_stem": "EGTTDTS",
+      "name": "SWANWICK AC S27 S32_1",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 28500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL285",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 52.8461111,
+            "lon": -2.7580556
+          },
+          {
+            "lat": 53.174711417,
+            "lon": -2.099206722
+          },
+          {
+            "lat": 53.2069444,
+            "lon": -1.9788889
+          },
+          {
+            "lat": 53.0086111,
+            "lon": -1.7936111
+          },
+          {
+            "lat": 52.697119833,
+            "lon": -2.630092306
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT17LYD5",
+      "operational_stem": "EGTT17LYD",
+      "name": "SWANWICK AC S17_5",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 14500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL145",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.401339611,
+            "lon": 0.769785083
+          },
+          {
+            "lat": 50.6621944,
+            "lon": 1.4547583
+          },
+          {
+            "lat": 50.7713861,
+            "lon": 0.9805361
+          },
+          {
+            "lat": 50.7052083,
+            "lon": 0.9613806
+          },
+          {
+            "lat": 50.5583694,
+            "lon": 0.5711361
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT22HRM8",
+      "operational_stem": "EGTT22HRM",
+      "name": "SWANWICK AC S22_8",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 18500,
+      "lower_limit_ft": 17500,
+      "raw_upper_limit": "FL185",
+      "raw_lower_limit": "FL175",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.92,
+            "lon": -0.9855556
+          },
+          {
+            "lat": 50.927222222,
+            "lon": -0.931666667
+          },
+          {
+            "lat": 50.8133333,
+            "lon": -0.8705556
+          },
+          {
+            "lat": 50.817376389,
+            "lon": -1.015811528
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT18SFD2",
+      "operational_stem": "EGTT18SFD",
+      "name": "SWANWICK AC S18_2",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 29500,
+      "lower_limit_ft": 17500,
+      "raw_upper_limit": "FL295",
+      "raw_lower_limit": "FL175",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.909195139,
+            "lon": 0.121068833
+          },
+          {
+            "lat": 50.5583694,
+            "lon": 0.5711361
+          },
+          {
+            "lat": 50.4369833,
+            "lon": 0.2521944
+          },
+          {
+            "lat": 50.4991472,
+            "lon": -0.5359028
+          },
+          {
+            "lat": 50.6166667,
+            "lon": -0.6605556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT20HRW7",
+      "operational_stem": "EGTT20HRW",
+      "name": "SWANWICK AC S20_7",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 49.973025917,
+            "lon": -2.163356972
+          },
+          {
+            "lat": 49.916094444,
+            "lon": -2.503080556
+          },
+          {
+            "lat": 50.295794444,
+            "lon": -2.457020278
+          },
+          {
+            "lat": 50.620095278,
+            "lon": -2.291911944
+          },
+          {
+            "lat": 50.670117222,
+            "lon": -2.266230833
+          },
+          {
+            "lat": 50.676423333,
+            "lon": -1.683761667
+          },
+          {
+            "lat": 50.5322222,
+            "lon": -1.7833333
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT13CLW2",
+      "operational_stem": "EGTT13CLW",
+      "name": "SWANWICK AC S13_2",
+      "local_type": "LAG EAST",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 27500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL275",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.8075,
+            "lon": 1.611944444
+          },
+          {
+            "lat": 51.755266722,
+            "lon": 0.841250611
+          },
+          {
+            "lat": 51.9386111,
+            "lon": 1.8505556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT28DTN4",
+      "operational_stem": "EGTT28DTN",
+      "name": "SWANWICK AC S28_4",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 29500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL295",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 53.141241722,
+            "lon": -1.053512667
+          },
+          {
+            "lat": 53.111666667,
+            "lon": -0.774166667
+          },
+          {
+            "lat": 53.073888889,
+            "lon": -0.739444444
+          },
+          {
+            "lat": 53.059310444,
+            "lon": -0.726120472
+          },
+          {
+            "lat": 52.605,
+            "lon": 0.306111111
+          },
+          {
+            "lat": 52.437616361,
+            "lon": 0.230296167
+          },
+          {
+            "lat": 52.439258111,
+            "lon": 0.031409611
+          },
+          {
+            "lat": 52.441919,
+            "lon": -0.458124444
+          },
+          {
+            "lat": 53.004444444,
+            "lon": -1.011944444
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXHLN1",
+      "operational_stem": "EGPXHLN",
+      "name": "PRESTWICK HEBRIDES LOW_1",
+      "local_type": "PCLA",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 61.0,
+            "lon": -10.0
+          },
+          {
+            "lat": 59.333333333,
+            "lon": -10.0
+          },
+          {
+            "lat": 58.279119444,
+            "lon": -6.104777778
+          },
+          {
+            "lat": 57.972172222,
+            "lon": -5.091622222
+          },
+          {
+            "lat": 57.752997222,
+            "lon": -4.394166667
+          },
+          {
+            "lat": 57.913664111,
+            "lon": -4.534442611
+          },
+          {
+            "lat": 58.02654575,
+            "lon": -4.291309417
+          },
+          {
+            "lat": 59.2772222,
+            "lon": -4.5
+          },
+          {
+            "lat": 61.0,
+            "lon": -5.5
+          },
+          {
+            "lat": 61.0,
+            "lon": -5.5
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPX29G1",
+      "operational_stem": "EGPX29G",
+      "name": "PRESTWICK S29_1",
+      "local_type": "LAG NORTH",
+      "airspace_class": "",
+      "upper_limit_ft": 28500,
+      "lower_limit_ft": 19500,
+      "raw_upper_limit": "FL285",
+      "raw_lower_limit": "FL195",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": -388334.26478222036,
+            "lon": 6011232.774573976
+          },
+          {
+            "lat": -357023.496645142,
+            "lon": 6011252.502836772
+          },
+          {
+            "lat": 54.0,
+            "lon": -3.227081111
+          },
+          {
+            "lat": 54.002777778,
+            "lon": -2.808888889
+          },
+          {
+            "lat": 54.0124,
+            "lon": -2.435752778
+          },
+          {
+            "lat": 54.016111111,
+            "lon": -2.289655556
+          },
+          {
+            "lat": 54.018911833,
+            "lon": -2.018911833
+          },
+          {
+            "lat": 54.019015806,
+            "lon": -2.011243861
+          },
+          {
+            "lat": 53.468880556,
+            "lon": -1.649605556
+          },
+          {
+            "lat": 53.356672361,
+            "lon": -1.534783528
+          },
+          {
+            "lat": 53.334109444,
+            "lon": -1.511781667
+          },
+          {
+            "lat": 53.308146944,
+            "lon": -1.485084306
+          },
+          {
+            "lat": 53.1713889,
+            "lon": -1.3452778
+          },
+          {
+            "lat": 53.0086111,
+            "lon": -1.7936111
+          },
+          {
+            "lat": 52.697119833,
+            "lon": -2.630092306
+          },
+          {
+            "lat": 52.846111111,
+            "lon": -2.758055556
+          },
+          {
+            "lat": 52.8925,
+            "lon": -2.8372222
+          },
+          {
+            "lat": 52.906393583,
+            "lon": -3.310726611
+          },
+          {
+            "lat": 52.910076972,
+            "lon": -3.448069889
+          },
+          {
+            "lat": 53.207358194,
+            "lon": -3.426656917
+          },
+          {
+            "lat": 53.3883333,
+            "lon": -3.4136111
+          },
+          {
+            "lat": 53.691024,
+            "lon": -3.459565389
+          },
+          {
+            "lat": 53.837936111,
+            "lon": -3.481902778
+          },
+          {
+            "lat": 53.887880556,
+            "lon": -3.489763889
+          },
+          {
+            "lat": 53.929991667,
+            "lon": -3.496405556
+          },
+          {
+            "lat": 53.999822778,
+            "lon": -3.509750111
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT20HRW4",
+      "operational_stem": "EGTT20HRW",
+      "name": "SWANWICK AC S20_4",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 12500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL125",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.6902139,
+            "lon": -1.3875944
+          },
+          {
+            "lat": 50.676423333,
+            "lon": -1.683761667
+          },
+          {
+            "lat": 50.829399167,
+            "lon": -1.577376389
+          },
+          {
+            "lat": 50.824444444,
+            "lon": -1.287222222
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT11NOR1",
+      "operational_stem": "EGTT11NOR",
+      "name": "SWANWICK AC S11_1",
+      "local_type": "LAG EAST",
+      "airspace_class": "",
+      "upper_limit_ft": 66000,
+      "lower_limit_ft": 35500,
+      "raw_upper_limit": "FL660",
+      "raw_lower_limit": "FL355",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 53.059310444,
+            "lon": -0.726120472
+          },
+          {
+            "lat": 53.073888889,
+            "lon": -0.739444444
+          },
+          {
+            "lat": 53.111666667,
+            "lon": -0.774166667
+          },
+          {
+            "lat": 53.31,
+            "lon": -0.956666667
+          },
+          {
+            "lat": 53.719877778,
+            "lon": -1.276733333
+          },
+          {
+            "lat": 53.944681583,
+            "lon": -1.503444056
+          },
+          {
+            "lat": 54.022196806,
+            "lon": -1.582286194
+          },
+          {
+            "lat": 54.030235889,
+            "lon": -0.830236528
+          },
+          {
+            "lat": 54.029637194,
+            "lon": 0.100156056
+          },
+          {
+            "lat": 54.028888889,
+            "lon": 0.246311111
+          },
+          {
+            "lat": 54.028055556,
+            "lon": 0.455277778
+          },
+          {
+            "lat": 53.3838889,
+            "lon": 2.6683333
+          },
+          {
+            "lat": 53.303583917,
+            "lon": 2.733355306
+          },
+          {
+            "lat": 53.244747222,
+            "lon": 3.183961111
+          },
+          {
+            "lat": 53.174622222,
+            "lon": 3.366172222
+          },
+          {
+            "lat": 52.471950972,
+            "lon": 2.778681944
+          },
+          {
+            "lat": 52.4783333,
+            "lon": 2.5705556
+          },
+          {
+            "lat": 52.57,
+            "lon": 1.902777778
+          },
+          {
+            "lat": 52.419722222,
+            "lon": 1.471388889
+          },
+          {
+            "lat": 52.426177444,
+            "lon": 1.115912917
+          },
+          {
+            "lat": 52.432657222,
+            "lon": 0.67847125
+          },
+          {
+            "lat": 52.605,
+            "lon": 0.306111111
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXTLN1",
+      "operational_stem": "EGPXTLN",
+      "name": "PRESTWICK TALLA NORTH_1",
+      "local_type": "PCLA",
+      "airspace_class": "",
+      "upper_limit_ft": 19500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL195",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 55.1844444,
+            "lon": -3.6447222
+          },
+          {
+            "lat": 55.094049889,
+            "lon": -3.199467
+          },
+          {
+            "lat": 55.149444444,
+            "lon": -3.0
+          },
+          {
+            "lat": 55.208244806,
+            "lon": -2.505195583
+          },
+          {
+            "lat": 55.352921417,
+            "lon": -2.3611665
+          },
+          {
+            "lat": 55.435,
+            "lon": -2.6152778
+          },
+          {
+            "lat": 55.6347222,
+            "lon": -2.8530556
+          },
+          {
+            "lat": 55.893048083,
+            "lon": -2.825404
+          },
+          {
+            "lat": 55.8163889,
+            "lon": -4.0213889
+          },
+          {
+            "lat": 55.7111111,
+            "lon": -4.1530556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT28DTN3",
+      "operational_stem": "EGTT28DTN",
+      "name": "SWANWICK AC S28_3",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 29500,
+      "lower_limit_ft": 24500,
+      "raw_upper_limit": "FL295",
+      "raw_lower_limit": "FL245",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.9389611,
+            "lon": -0.1298667
+          },
+          {
+            "lat": 52.184450167,
+            "lon": -0.036346472
+          },
+          {
+            "lat": 52.184446917,
+            "lon": 0.092394861
+          },
+          {
+            "lat": 52.0411111,
+            "lon": 0.2566667
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXTAY1",
+      "operational_stem": "EGPXTAY",
+      "name": "PRESTWICK TAY_1",
+      "local_type": "PCLA",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 57.35871975,
+            "lon": -3.870249194
+          },
+          {
+            "lat": 56.2333333,
+            "lon": -4.1572222
+          },
+          {
+            "lat": 56.1166667,
+            "lon": -4.1527778
+          },
+          {
+            "lat": 56.0394444,
+            "lon": -4.0883333
+          },
+          {
+            "lat": 56.1166667,
+            "lon": -3.4938889
+          },
+          {
+            "lat": 56.1166667,
+            "lon": -2.9355556
+          },
+          {
+            "lat": 56.0022222,
+            "lon": -2.8136111
+          },
+          {
+            "lat": 55.893048083,
+            "lon": -2.825404
+          },
+          {
+            "lat": 55.6347222,
+            "lon": -2.8530556
+          },
+          {
+            "lat": 55.435,
+            "lon": -2.6152778
+          },
+          {
+            "lat": 55.352921417,
+            "lon": -2.3611665
+          },
+          {
+            "lat": 55.208244806,
+            "lon": -2.505195583
+          },
+          {
+            "lat": 54.9066667,
+            "lon": -2.4027778
+          },
+          {
+            "lat": 55.0,
+            "lon": -1.9167515
+          },
+          {
+            "lat": 55.0,
+            "lon": -1.9167515
+          },
+          {
+            "lat": 55.0,
+            "lon": -0.645557111
+          },
+          {
+            "lat": 55.0,
+            "lon": -0.645557111
+          },
+          {
+            "lat": 55.099260528,
+            "lon": -0.760665639
+          },
+          {
+            "lat": 55.45,
+            "lon": -1.173055556
+          },
+          {
+            "lat": 56.245555556,
+            "lon": -1.552222222
+          },
+          {
+            "lat": 57.164328583,
+            "lon": -1.896344389
+          },
+          {
+            "lat": 57.1958333,
+            "lon": -2.3041667
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT18SFD1",
+      "operational_stem": "EGTT18SFD",
+      "name": "SWANWICK AC S18_1",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 25500,
+      "lower_limit_ft": 17500,
+      "raw_upper_limit": "FL255",
+      "raw_lower_limit": "FL175",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.8710306,
+            "lon": -0.6453611
+          },
+          {
+            "lat": 51.1480556,
+            "lon": -0.1902778
+          },
+          {
+            "lat": 50.984473056,
+            "lon": 0.02338575
+          },
+          {
+            "lat": 50.909195139,
+            "lon": 0.121068833
+          },
+          {
+            "lat": 50.6166667,
+            "lon": -0.6605556
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT21HRL2",
+      "operational_stem": "EGTT21HRL",
+      "name": "SWANWICK AC S21_2",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 19500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL195",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.0,
+            "lon": -2.0
+          },
+          {
+            "lat": 49.973025917,
+            "lon": -2.163356972
+          },
+          {
+            "lat": 50.5322222,
+            "lon": -1.7833333
+          },
+          {
+            "lat": 50.465,
+            "lon": -1.5444444
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGPXTYNFIS",
+      "operational_stem": "EGPXTYNFIS",
+      "name": "PRESTWICK TYNE FIS",
+      "local_type": "PCUA",
+      "airspace_class": "",
+      "upper_limit_ft": 19500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL195",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 56.601381667,
+            "lon": 3.608597778
+          },
+          {
+            "lat": 56.417222222,
+            "lon": 5.0
+          },
+          {
+            "lat": 55.5,
+            "lon": 5.0
+          },
+          {
+            "lat": 55.429753083,
+            "lon": 3.765946028
+          },
+          {
+            "lat": 55.854444444,
+            "lon": 3.5
+          },
+          {
+            "lat": 56.509722222,
+            "lon": 3.5
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTT22HRM5",
+      "operational_stem": "EGTT22HRM",
+      "name": "SWANWICK AC S22_5",
+      "local_type": "LAG CHANNEL",
+      "airspace_class": "",
+      "upper_limit_ft": 34500,
+      "lower_limit_ft": 0,
+      "raw_upper_limit": "FL345",
+      "raw_lower_limit": "0",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 50.6166667,
+            "lon": -1.4390194
+          },
+          {
+            "lat": 50.465,
+            "lon": -1.5444444
+          },
+          {
+            "lat": 50.270911889,
+            "lon": -1.678466167
+          },
+          {
+            "lat": 50.0,
+            "lon": -1.7169444
+          },
+          {
+            "lat": 50.0,
+            "lon": -1.7169444
+          },
+          {
+            "lat": 50.0,
+            "lon": -1.1580972
+          },
+          {
+            "lat": 50.0,
+            "lon": -1.1580972
+          },
+          {
+            "lat": 50.6167083,
+            "lon": -1.0641889
+          }
+        ]
+      }
+    },
+    {
+      "designator": "EGTTDTS5",
+      "operational_stem": "EGTTDTS",
+      "name": "SWANWICK AC S27 S32_5",
+      "local_type": "LAG LAKES",
+      "airspace_class": "",
+      "upper_limit_ft": 30500,
+      "lower_limit_ft": 26500,
+      "raw_upper_limit": "FL305",
+      "raw_lower_limit": "FL265",
+      "geometry": {
+        "type": "polygon",
+        "vertices": [
+          {
+            "lat": 51.733958694,
+            "lon": -1.490779222
+          },
+          {
+            "lat": 51.785065833,
+            "lon": -1.644934833
+          },
+          {
+            "lat": 51.797530028,
+            "lon": -1.693246139
+          },
+          {
+            "lat": 51.825,
+            "lon": -1.6133333
+          },
+          {
+            "lat": 51.8833333,
+            "lon": -1.4788889
+          },
+          {
+            "lat": 52.0,
+            "lon": -1.2072222
+          },
+          {
+            "lat": 52.088723778,
+            "lon": -0.999012
+          },
+          {
+            "lat": 52.1008333,
+            "lon": -0.9705556
+          },
+          {
+            "lat": 51.9833778,
+            "lon": -0.8675028
+          },
+          {
+            "lat": 51.9058333,
+            "lon": -1.0491667
+          },
+          {
+            "lat": 51.7219444,
+            "lon": -1.4769444
+          }
+        ]
+      }
+    }
+  ],
+  "warnings": [
+    "Stem collision: EGTT02LUE maps to 3 designators: EGTT02LUE1, EGTT02LUE2, EGTT02LUE3. All bands kept under the stem key.",
+    "Stem collision: EGTT13CLW maps to 2 designators: EGTT13CLW1, EGTT13CLW2. All bands kept under the stem key.",
+    "Stem collision: EGTT34DTN maps to 2 designators: EGTT34DTN1, EGTT34DTN2. All bands kept under the stem key.",
+    "Stem collision: EGTT19HRE maps to 5 designators: EGTT19HRE1, EGTT19HRE2, EGTT19HRE3, EGTT19HRE4, EGTT19HRE5. All bands kept under the stem key.",
+    "Stem collision: EGTT10NOR maps to 2 designators: EGTT10NOR1, EGTT10NOR2. All bands kept under the stem key.",
+    "Stem collision: EGPXTNT maps to 4 designators: EGPXTNT1, EGPXTNT2, EGPXTNT3, EGPXTNT4. All bands kept under the stem key.",
+    "Stem collision: EGPXIOM maps to 3 designators: EGPXIOM1, EGPXIOM2, EGPXIOM3. All bands kept under the stem key.",
+    "Stem collision: EGTT23BRS maps to 5 designators: EGTT23BRS1, EGTT23BRS2, EGTT23BRS3, EGTT23BRS4, EGTT23BRS5. All bands kept under the stem key.",
+    "Stem collision: EGTT21HRL maps to 3 designators: EGTT21HRL1, EGTT21HRL2, EGTT21HRL3. All bands kept under the stem key.",
+    "Stem collision: EGTT01LUW maps to 2 designators: EGTT01LUW1, EGTT01LUW2. All bands kept under the stem key.",
+    "Stem collision: EGPXTLS maps to 2 designators: EGPXTLS1, EGPXTLS2. All bands kept under the stem key.",
+    "Stem collision: EGTT25LMW maps to 4 designators: EGTT25LMW1, EGTT25LMW2, EGTT25LMW3, EGTT25LMW4. All bands kept under the stem key.",
+    "Stem collision: EGTT12CLE maps to 5 designators: EGTT12CLE1, EGTT12CLE2, EGTT12CLE3, EGTT12CLE4, EGTT12CLE5. All bands kept under the stem key.",
+    "Stem collision: EGTT17LYD maps to 5 designators: EGTT17LYD1, EGTT17LYD2, EGTT17LYD3, EGTT17LYD4, EGTT17LYD5. All bands kept under the stem key.",
+    "Stem collision: EGTT28DTN maps to 4 designators: EGTT28DTN1, EGTT28DTN2, EGTT28DTN3, EGTT28DTN4. All bands kept under the stem key.",
+    "Stem collision: EGTT22HRM maps to 8 designators: EGTT22HRM1, EGTT22HRM2, EGTT22HRM3, EGTT22HRM4, EGTT22HRM5, EGTT22HRM6, EGTT22HRM7, EGTT22HRM8. All bands kept under the stem key.",
+    "Stem collision: EGTT20HRW maps to 7 designators: EGTT20HRW1, EGTT20HRW2, EGTT20HRW3, EGTT20HRW4, EGTT20HRW5, EGTT20HRW6, EGTT20HRW7. All bands kept under the stem key.",
+    "Stem collision: EGTT05BCN maps to 3 designators: EGTT05BCN1, EGTT05BCN2, EGTT05BCN3. All bands kept under the stem key.",
+    "Stem collision: EGTT26LME maps to 4 designators: EGTT26LME1, EGTT26LME2, EGTT26LME3, EGTT26LME4. All bands kept under the stem key.",
+    "Stem collision: EGTT16DVR maps to 2 designators: EGTT16DVR1, EGTT16DVR2. All bands kept under the stem key.",
+    "Stem collision: EGPX29G maps to 2 designators: EGPX29G1, EGPX29G2. All bands kept under the stem key.",
+    "Stem collision: EGTT18SFD maps to 3 designators: EGTT18SFD1, EGTT18SFD2, EGTT18SFD3. All bands kept under the stem key.",
+    "Stem collision: EGTTDTS maps to 5 designators: EGTTDTS1, EGTTDTS2, EGTTDTS3, EGTTDTS4, EGTTDTS5. All bands kept under the stem key.",
+    "Stem collision: EGPXRAE maps to 2 designators: EGPXRAE1, EGPXRAE2. All bands kept under the stem key.",
+    "Stem collision: EGPXEE maps to 2 designators: EGPXEE1, EGPXEE2. All bands kept under the stem key.",
+    "Stem collision: EGPXGWS maps to 2 designators: EGPXGWS1, EGPXGWS2. All bands kept under the stem key.",
+    "Stem collision: EGTT15DVR maps to 4 designators: EGTT15DVR1, EGTT15DVR2, EGTT15DVR3, EGTT15DVR4. All bands kept under the stem key."
+  ]
+}
