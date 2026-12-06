@@ -1,0 +1,622 @@
+{
+  "tag": "srd-cf-004-eg2269-nirif-evtol",
+  "timestamp": "20261002-065145",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2610\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2610\\Routes.csv.pre-srd-cf-004-eg2269-nirif-evtol.20261002-065145.bak",
+  "removal_spec": "data\\local\\2610\\tmp\\match_eg2269.json",
+  "rows_before": 32344,
+  "rows_after": 32283,
+  "removed_count": 61,
+  "removed_rows": [
+    {
+      "ADEP/Entry": "EGBJ",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT BCN P4 FELCA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113  "
+    },
+    {
+      "ADEP/Entry": "EGBJ",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT BCN P4 FELCA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113  "
+    },
+    {
+      "ADEP/Entry": "EGBJ",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT BCN P4 FELCA L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGBJ",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT BCN P4 FELCA L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "195",
+      "Max": "245",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT FOXLA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113   - 168"
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 ICTAM T421 DIDZA N14 BIBPE DCT OKTAD DCT MEDOG DCT PEMOB DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 127  "
+    },
+    {
+      "ADEP/Entry": "EGGW",
+      "SID": "RODNI",
+      "Min": "MC",
+      "Max": "195",
+      "Route": "N27 ICTAM L179 SAWPE Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGHH",
+      "SID": "",
+      "Min": "245",
+      "Max": "345",
+      "Route": "DCT SAM Q41 PEPIS Y321 NUBRI N14 HEKXA Q63 OZZIL DCT ARPAK DCT FELCA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113  "
+    },
+    {
+      "ADEP/Entry": "EGHH",
+      "SID": "",
+      "Min": "245",
+      "Max": "345",
+      "Route": "DCT SAM Q41 PEPIS Y321 NUBRI N14 HEKXA Q63 OZZIL DCT ARPAK DCT MEDOG DCT KRAGY DCT PEMOB DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 127  "
+    },
+    {
+      "ADEP/Entry": "EGHH",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT BCN P4 FELCA L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGHH",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT SAM Q41 PEPIS Y321 NUBRI N14 HEKXA Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGHI",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT SAM Q41 PEPIS Y321 NUBRI N14 HEKXA Q63 OZZIL DCT ARPAK DCT FELCA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113  "
+    },
+    {
+      "ADEP/Entry": "EGHI",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT SAM Q41 PEPIS Y321 NUBRI N14 HEKXA Q63 OZZIL DCT ARPAK DCT MEDOG DCT KRAGY DCT PEMOB DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 127  "
+    },
+    {
+      "ADEP/Entry": "EGHI",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT SAM Q41 PEPIS Y321 NUBRI N14 HEKXA Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGJJ",
+      "SID": "SKERY",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L22 EMWIP P16 FIMCA DCT TOJAQ DCT UNFIT DCT PENWU DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113  "
+    },
+    {
+      "ADEP/Entry": "EGJJ",
+      "SID": "SKERY",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "L22 EMWIP P16 FIMCA N22 BHD N864 TIGWE L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "195",
+      "Max": "245",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 BIBPE L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT FOXLA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113   - 168"
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM T421 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT PEMOB DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 127  "
+    },
+    {
+      "ADEP/Entry": "EGKB",
+      "SID": "",
+      "Min": "MC",
+      "Max": "195",
+      "Route": "DCT DET N601 BPK DCT SAXBI N27 ICTAM L179 SAWPE Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKK",
+      "SID": "KENET",
+      "Min": "195",
+      "Max": "245",
+      "Route": "DCT OKSAW L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKK",
+      "SID": "NOVMA",
+      "Min": "195",
+      "Max": "245",
+      "Route": "L620 NIBDA N14 BIBPE L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKK",
+      "SID": "IMVUR",
+      "Min": "195",
+      "Max": "245",
+      "Route": "N63 VOUGA N14 BIBPE L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKK",
+      "SID": "KENET",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT FOXLA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113   - 168"
+    },
+    {
+      "ADEP/Entry": "EGKK",
+      "SID": "KENET",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT PEMOB DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 127  "
+    },
+    {
+      "ADEP/Entry": "EGKK",
+      "SID": "NOVMA",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L620 NIBDA N14 BIBPE DCT OKTAD DCT MEDOG DCT FOXLA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113   - 168"
+    },
+    {
+      "ADEP/Entry": "EGKK",
+      "SID": "NOVMA",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L620 NIBDA N14 BIBPE DCT OKTAD DCT MEDOG DCT PEMOB DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 127  "
+    },
+    {
+      "ADEP/Entry": "EGKK",
+      "SID": "IMVUR",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N63 VOUGA N14 BIBPE DCT OKTAD DCT MEDOG DCT FOXLA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113   - 168"
+    },
+    {
+      "ADEP/Entry": "EGKK",
+      "SID": "IMVUR",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N63 VOUGA N14 BIBPE DCT OKTAD DCT MEDOG DCT PEMOB DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 127  "
+    },
+    {
+      "ADEP/Entry": "EGKK",
+      "SID": "NOVMA",
+      "Min": "MC",
+      "Max": "195",
+      "Route": "L620 NIBDA N14 HEKXA Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGKK",
+      "SID": "IMVUR",
+      "Min": "MC",
+      "Max": "195",
+      "Route": "N63 VOUGA N14 HEKXA Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "195",
+      "Max": "245",
+      "Route": "N27 HEN N84 DIDZA L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT FOXLA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113   - 168"
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT PEMOB DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 127  "
+    },
+    {
+      "ADEP/Entry": "EGLC",
+      "SID": "SAXBI",
+      "Min": "MC",
+      "Max": "195",
+      "Route": "N27 HEN N84 DIDZA P86 SAWPE Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "195",
+      "Max": "245",
+      "Route": "L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT FOXLA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113   - 168"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT PEMOB DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 127  "
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT FOXLA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113   - 168"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT PEMOB DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 127  "
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "CPT",
+      "Min": "MC",
+      "Max": "195",
+      "Route": "Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "195",
+      "Max": "245",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT FOXLA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113   - 168"
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT PEMOB DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 127  "
+    },
+    {
+      "ADEP/Entry": "EGMC",
+      "SID": "",
+      "Min": "MC",
+      "Max": "195",
+      "Route": "DCT EVNAS DCT LAM L10 BPK DCT SAXBI N27 HEN N84 DIDZA P86 SAWPE Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "195",
+      "Max": "245",
+      "Route": "M183 SILVA P86 DIDZA L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "245",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT FOXLA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113   - 168"
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "245",
+      "Max": "660",
+      "Route": "M183 SILVA P86 DIDZA N14 OKSAW DCT BIBPE DCT OKTAD DCT MEDOG DCT PEMOB DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 127  "
+    },
+    {
+      "ADEP/Entry": "EGSS",
+      "SID": "NUGBO",
+      "Min": "MC",
+      "Max": "195",
+      "Route": "M183 SILVA P86 SAWPE Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTE",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT EXMOR DCT BCN P4 FELCA L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGTK",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT CONKO Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGVA",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT CONKO Q63 OZZIL N80 ARPAK DCT FELCA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113  "
+    },
+    {
+      "ADEP/Entry": "EGVA",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT CONKO Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGVN",
+      "SID": "",
+      "Min": "245",
+      "Max": "660",
+      "Route": "DCT CONKO Q63 OZZIL N80 ARPAK DCT FELCA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113  "
+    },
+    {
+      "ADEP/Entry": "EGVN",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT CONKO Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGVN",
+      "SID": "",
+      "Min": "MC",
+      "Max": "245",
+      "Route": "DCT CONKO Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "195",
+      "Max": "245",
+      "Route": "L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT FOXLA DCT NICXI DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 113   - 168"
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "245",
+      "Max": "660",
+      "Route": "L9 DIDZA N14 OKTAD DCT MEDOG DCT PEMOB DCT EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": "Notes: 127  "
+    },
+    {
+      "ADEP/Entry": "EGWU",
+      "SID": "CPT",
+      "Min": "MC",
+      "Max": "195",
+      "Route": "Q63 OZZIL N80 ARPAK L9 NICXI N546 EVTOL N12 NIRIF",
+      "STAR": "NIRIF1L",
+      "ADES/Exit": "EIDW",
+      "Remarks": ""
+    }
+  ]
+}
