@@ -5,6 +5,7 @@
 **Expires:** 2026-10-29  
 **Archived:** 2026-10-11 12:19:15 UTC  
 **Archived by:** jkino  
+**Backfilled:** 2026-12-06, the eight `Routes.srd-cf-*.json` curation audit files (the archiver skipped them until airac-archiver `fee8e54`)  
 
 ## Files
 
@@ -23,6 +24,14 @@
 | `Notes.csv` | `9c5f5fde8dacb466c93e2bf49163d136d3150dafb61b3d7406610cf855ce28e6` |
 | `RAD_2610_v1_11.xlsx` | `de9e48f4dd6b4ff399852d809bf50acc19b8960878f49d55c7280734e5fdc3fa` |
 | `Routes.csv` | `8ba8b15713ddcb9300bb507917a9e9d1ce3208076759b4dfaa3a5c17d2a87b99` |
+| `Routes.srd-cf-002-confirmed-rad-denial-family.20261002-065120.json` | `459a373ece37809cb21fe3fc65d82a808208d4ba8514003259e74817a80d3f2b` |
+| `Routes.srd-cf-003-eg2983-dublin-group-q63-entry.20261002-065131.json` | `004fc11f5bcbcdb7591fc63204bae1dd624811ae16b265c63a87b794522832dd` |
+| `Routes.srd-cf-004-eg2269-nirif-evtol.20261002-065145.json` | `48abd43a5382567a7e1d84d512a2d5eb44bbf33fd087b36050afd54bac990cd3` |
+| `Routes.srd-cf-005-illegal-ats-batli-y250-oboxa.20261002-065201.json` | `6f641f9c1fa6b6e0dd61728fda2224752d8a293efbb3a6b980f1dd449fae1979` |
+| `Routes.srd-cf-006-medog-dct-vatry-infeasible.20261002-065219.json` | `3dd324e3622cebd2fed676fcd21fb68e118bcf339a2ea17dfb9098b7cb4c0cee` |
+| `Routes.srd-cf-007-pemob-m17-vatry-repair.20261002-065235.json` | `8ddc50499c400aeac6ad2b88fc4d2fb88bdffb2cad259f38cce5aa45d49e4e59` |
+| `Routes.srd-cf-008-annex2a-city-pair-cap.20261002-065342.json` | `464375a128d94167b88d214620f0fb93633fb5fae7afe059f3798abc3ed82948` |
+| `Routes.srd-cf-009-vfp60-eg2444-removal.20261002-070032.json` | `7078617ff608226f316e43db9430e2362e43e042ce33a0214b34e43122eb9173` |
 | `UK_2026_10.sct` | `06a621aa650a58969a14631687c224aa441abefbd28fafeab945da76b5d3c079` |
 | `ad2/EG-AD-2.EGAA-en-GB.html` | `ae2a1c93e3ca55488e64b9da1398a33b0f2c59f3932e873f24989e6c9b67527d` |
 | `ad2/EG-AD-2.EGAB-en-GB.html` | `d4f852bda49a0301b1ee8391b15fa197113d2c681e36c687d917bcd6359a4a3a` |
