@@ -1,0 +1,33 @@
+{
+  "tag": "srd-cf-012-eg5512-egss-bky-max-fl075",
+  "timestamp": "20261225-083152",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2613\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2613\\Routes.csv.pre-srd-cf-012-eg5512-egss-bky-max-fl075.20261225-083152.bak",
+  "edit_spec": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2613\\tmp\\cf012_edit_2613.json",
+  "rows_total": 32160,
+  "applied_count": 1,
+  "applied_edits": [
+    {
+      "before": {
+        "ADEP/Entry": "EGSS",
+        "SID": "",
+        "Min": "MC",
+        "Max": "155",
+        "Route": "DCT BKY DCT",
+        "STAR": "",
+        "ADES/Exit": "EGSH",
+        "Remarks": ""
+      },
+      "after": {
+        "ADEP/Entry": "EGSS",
+        "SID": "",
+        "Min": "MC",
+        "Max": "75",
+        "Route": "DCT BKY DCT",
+        "STAR": "",
+        "ADES/Exit": "EGSH",
+        "Remarks": ""
+      }
+    }
+  ]
+}
