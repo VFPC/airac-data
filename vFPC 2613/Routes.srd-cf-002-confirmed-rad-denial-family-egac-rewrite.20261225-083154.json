@@ -1,0 +1,52 @@
+{
+  "tag": "srd-cf-002-confirmed-rad-denial-family-egac-rewrite",
+  "timestamp": "20261225-083154",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2613\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2613\\Routes.csv.pre-srd-cf-002-confirmed-rad-denial-family-egac-rewrite.20261225-083154.bak",
+  "removal_spec": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2613\\tmp\\cf002b_remove_2613.json",
+  "rows_before": 32082,
+  "rows_after": 32078,
+  "removed_count": 4,
+  "removed_rows": [
+    {
+      "ADEP/Entry": "EGAC",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT PEPOD Q38 MAKUX DCT SOSIM Q38 MALUD L15 RISLA N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 453"
+    },
+    {
+      "ADEP/Entry": "EGAC",
+      "SID": "",
+      "Min": "285",
+      "Max": "315",
+      "Route": "DCT RINGA Q39 ETIGA DCT INKOB Q39 NOMSU UQ4 WAL N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1C",
+      "ADES/Exit": "EGFF",
+      "Remarks": "Notes: 453 - 503"
+    },
+    {
+      "ADEP/Entry": "EGAC",
+      "SID": "",
+      "Min": "255",
+      "Max": "285",
+      "Route": "DCT PEPOD Q38 MAKUX DCT SOSIM Q38 MALUD L15 RISLA N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 453"
+    },
+    {
+      "ADEP/Entry": "EGAC",
+      "SID": "",
+      "Min": "285",
+      "Max": "315",
+      "Route": "DCT RINGA Q39 ETIGA DCT INKOB Q39 NOMSU UQ4 WAL N862 KARNO DCT ALHUP DCT LUCSA N862 WEVBE",
+      "STAR": "WEVBE1B",
+      "ADES/Exit": "EGGD",
+      "Remarks": "Notes: 453 - 503"
+    }
+  ]
+}

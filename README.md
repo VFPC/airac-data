@@ -55,6 +55,7 @@ archive PR** (vFPC-Hub cycle template, Step 15).
 | 2610 | 2026-10-01 | `out.2610.1.json`: `2610.1`, 2026-10-02; `out.2610.2.json`: `2610.2`, 2026-10-11 | |
 | 2611 | 2026-10-29 | Not uploaded; 2610.2 stayed live | `out.2611.json` (`2611`), archived only |
 | 2612 | 2026-11-26 | `out.2612.json`: `2612`, 2026-11-27 | |
+| 2613 | 2026-12-24 | `out.2613.json`: `2613`, 2026-12-25 | |
 
 Sources for the older rows: each cycle's `curation_notes.md` and the
 vFPC-Hub butler records (`project_status.md`, `session_status_summary.md`).

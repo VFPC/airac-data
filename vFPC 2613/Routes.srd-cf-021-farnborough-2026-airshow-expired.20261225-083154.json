@@ -1,0 +1,652 @@
+{
+  "tag": "srd-cf-021-farnborough-2026-airshow-expired",
+  "timestamp": "20261225-083154",
+  "routes_csv": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2613\\Routes.csv",
+  "backup": "C:\\Users\\jkino\\Desktop\\vFPC files\\Historical Files\\vFPC 2613\\Routes.csv.pre-srd-cf-021-farnborough-2026-airshow-expired.20261225-083154.bak",
+  "removal_spec": "C:\\Users\\jkino\\Documents\\GitHub\\vFPC-Hub\\data\\local\\2613\\tmp\\cf021_remove_2613.json",
+  "rows_before": 32146,
+  "rows_after": 32082,
+  "removed_count": 64,
+  "removed_rows": [
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT FONZU DCT LEDGO DCT",
+      "STAR": "",
+      "ADES/Exit": "ADARA",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT FONZU DCT LESLU DCT",
+      "STAR": "",
+      "ADES/Exit": "ADARA",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "ADARA",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT FONZU DCT LEDGO DCT",
+      "STAR": "",
+      "ADES/Exit": "ADARA",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT FONZU DCT LESLU DCT",
+      "STAR": "",
+      "ADES/Exit": "ADARA",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "ADARA",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT",
+      "STAR": "",
+      "ADES/Exit": "AMPOP",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT",
+      "STAR": "",
+      "ADES/Exit": "AMPOP",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT",
+      "STAR": "",
+      "ADES/Exit": "ARKIL",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT",
+      "STAR": "",
+      "ADES/Exit": "ARKIL",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "BEDRA",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "BEDRA",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT FONZU DCT LESLU DCT",
+      "STAR": "",
+      "ADES/Exit": "DINIM",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT ARKIL DCT",
+      "STAR": "",
+      "ADES/Exit": "DINIM",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "DINIM",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT FONZU DCT LESLU DCT",
+      "STAR": "",
+      "ADES/Exit": "DINIM",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT ARKIL DCT",
+      "STAR": "",
+      "ADES/Exit": "DINIM",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "DINIM",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT FONZU DCT CANZI L38 SAMON DCT ERTER",
+      "STAR": "ERTER1R",
+      "ADES/Exit": "EICK",
+      "Remarks": "Notes: 524 - 519"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT FONZU DCT CANZI L38 SAMON DCT ERTER",
+      "STAR": "ERTER1R",
+      "ADES/Exit": "EICK",
+      "Remarks": "Notes: 524 - 519"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT",
+      "STAR": "",
+      "ADES/Exit": "GAPLI",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT",
+      "STAR": "",
+      "ADES/Exit": "GAPLI",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "KOGAD",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT LULOX DCT",
+      "STAR": "",
+      "ADES/Exit": "KOGAD",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "KOGAD",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT LULOX DCT",
+      "STAR": "",
+      "ADES/Exit": "KOGAD",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "LASNO",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "LASNO",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT FONZU DCT",
+      "STAR": "",
+      "ADES/Exit": "LEDGO",
+      "Remarks": "Notes: 524 - 453 - 518"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT FONZU DCT",
+      "STAR": "",
+      "ADES/Exit": "LEDGO",
+      "Remarks": "Notes: 524 - 453 - 518"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT FONZU DCT",
+      "STAR": "",
+      "ADES/Exit": "LESLU",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT FONZU DCT",
+      "STAR": "",
+      "ADES/Exit": "LESLU",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT FONZU DCT LEDGO DCT",
+      "STAR": "",
+      "ADES/Exit": "LIMRI",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT FONZU DCT LESLU DCT",
+      "STAR": "",
+      "ADES/Exit": "LIMRI",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT MOPAT DCT",
+      "STAR": "",
+      "ADES/Exit": "LIMRI",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT FONZU DCT LEDGO DCT",
+      "STAR": "",
+      "ADES/Exit": "LIMRI",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT FONZU DCT LESLU DCT",
+      "STAR": "",
+      "ADES/Exit": "LIMRI",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT MOPAT DCT",
+      "STAR": "",
+      "ADES/Exit": "LIMRI",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT",
+      "STAR": "",
+      "ADES/Exit": "LULOX",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT",
+      "STAR": "",
+      "ADES/Exit": "LULOX",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT",
+      "STAR": "",
+      "ADES/Exit": "MOPAT",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT PEWBI DCT",
+      "STAR": "",
+      "ADES/Exit": "MOPAT",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT",
+      "STAR": "",
+      "ADES/Exit": "MOPAT",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT PEWBI DCT",
+      "STAR": "",
+      "ADES/Exit": "MOPAT",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "OMOKO",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "OMOKO",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT FONZU DCT LESLU DCT",
+      "STAR": "",
+      "ADES/Exit": "RODEL",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT ARKIL DCT",
+      "STAR": "",
+      "ADES/Exit": "RODEL",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "RODEL",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT FONZU DCT LESLU DCT",
+      "STAR": "",
+      "ADES/Exit": "RODEL",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT ARKIL DCT",
+      "STAR": "",
+      "ADES/Exit": "RODEL",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "RODEL",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT ARKIL DCT",
+      "STAR": "",
+      "ADES/Exit": "SOMAX",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "SOMAX",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT LULOX DCT",
+      "STAR": "",
+      "ADES/Exit": "SOMAX",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT ARKIL DCT",
+      "STAR": "",
+      "ADES/Exit": "SOMAX",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "SOMAX",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT LULOX DCT",
+      "STAR": "",
+      "ADES/Exit": "SOMAX",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT",
+      "STAR": "",
+      "ADES/Exit": "TALIG",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT",
+      "STAR": "",
+      "ADES/Exit": "TALIG",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "TAMEL",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT JOZMA DCT GAPLI DCT",
+      "STAR": "",
+      "ADES/Exit": "TAMEL",
+      "Remarks": "Notes: 524 - 453"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GOGSI",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N621 SAM N19 ADKIK DCT FONZU DCT LESLU DCT",
+      "STAR": "",
+      "ADES/Exit": "TOBOR",
+      "Remarks": "Notes: 524"
+    },
+    {
+      "ADEP/Entry": "EGLL",
+      "SID": "GASGU",
+      "Min": "245",
+      "Max": "660",
+      "Route": "N866 SAM N19 ADKIK DCT FONZU DCT LESLU DCT",
+      "STAR": "",
+      "ADES/Exit": "TOBOR",
+      "Remarks": "Notes: 524"
+    }
+  ]
+}
